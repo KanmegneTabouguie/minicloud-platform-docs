@@ -1,16 +1,15 @@
 # GitLab Pages — self-publishes the Docusaurus docs on GitLab, independent of GitHub Pages.
 # Runs on the GitLab mirror (andrelair-platform-group/minicloud-platform-docs) so the dochub stays
 # publishable even when the GitHub account / GitHub Pages is unavailable (provider-independence).
-# Serves at: https://andrelair-platform-group.gitlab.io/minicloud-platform-docs/
-# (baseUrl stays /minicloud-platform-docs/ — the GitLab project path matches the repo name, so the
-#  same build works for GitHub Pages AND GitLab Pages. A custom domain at root would set DOCS_BASE_URL=/.)
+# Serves at the custom domain: https://docs.devandre.sbs  (root → baseUrl=/).
+# (The gitlab.io/minicloud-platform-docs/ path is secondary and not used once the custom domain is live.)
 image: node:20
 
 pages:
   stage: deploy
   script:
     - npm ci
-    - DOCS_URL="https://andrelair-platform-group.gitlab.io" npm run build
+    - DOCS_URL="https://docs.devandre.sbs" DOCS_BASE_URL="/" npm run build
     - mv build public                       # GitLab Pages serves the `public/` artifact
   artifacts:
     paths:
