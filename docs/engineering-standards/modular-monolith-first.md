@@ -56,8 +56,8 @@ a service — one deployable, schema-per-module, a CLOSED boundary enforced in C
 and **hexagonal internals** (a framework-pure domain, ports & adapters) so the business logic survives the
 tech. It layers L1→L3 tests + an ArchUnit purity guard, and the build fails on a cross-module tap or a
 framework import in the domain. As-built + ERD + API:
-[`ktayl-core/docs/complaints/as-built.md`](https://github.com/andrelair-platform/ktayl-core/blob/main/docs/complaints/as-built.md)
-(see also [ADR-013 — hexagonal domain independence](https://github.com/andrelair-platform/ktayl-core/blob/main/docs/architecture/adr/ADR-013-hexagonal-domain-independence.md)).
+[`ktayl-core/docs/complaints/as-built.md`](https://github.com/KanmegneTabouguie/ktayl-core/blob/main/docs/complaints/as-built.md)
+(see also [ADR-013 — hexagonal domain independence](https://github.com/KanmegneTabouguie/ktayl-core/blob/main/docs/architecture/adr/ADR-013-hexagonal-domain-independence.md)).
 
 ## Full ADR
 

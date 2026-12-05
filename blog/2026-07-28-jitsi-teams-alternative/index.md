@@ -606,4 +606,4 @@ For the current use case — a 5-node bare-metal cluster serving a team of under
 
 ---
 
-The full configuration lives in the [minicloud-gitops](https://github.com/andrelair-platform/minicloud-gitops) repository under `helm-values/jitsi-values.yaml` and `manifests/jitsi/`.
+The full configuration lives in the [minicloud-gitops](https://github.com/KanmegneTabouguie/minicloud-gitops) repository under `helm-values/jitsi-values.yaml` and `manifests/jitsi/`.

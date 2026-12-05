@@ -11,7 +11,7 @@ sidebar_label: AI Act Gate
 > cases carry the same regulatory weight." It is the insurance-FDE differentiator: a generic AI engineer
 > ships a model; here we ship a model **with a proportionate, by-design control set and audit evidence**.
 
-**Where it fits:** a control in the [compliance-by-design method](https://andrelair-platform.github.io/minicloud-platform-docs/insurance-platform/enterprise-architecture-blueprint) (the regulatory tail of the discovery chain), owned by AI Platform (#4) + Regulatory & Compliance (#15). It **reuses infrastructure already deployed** — Langfuse (logging/monitoring), the [Model Governance Matrix](./model-governance-matrix) (the system card), Presidio (data governance/PII). Rule: `bmad-compliance.md` *The regulatory layer*.
+**Where it fits:** a control in the [compliance-by-design method](https://kanmegnetabouguie.github.io/minicloud-platform-docs/insurance-platform/enterprise-architecture-blueprint) (the regulatory tail of the discovery chain), owned by AI Platform (#4) + Regulatory & Compliance (#15). It **reuses infrastructure already deployed** — Langfuse (logging/monitoring), the [Model Governance Matrix](./model-governance-matrix) (the system card), Presidio (data governance/PII). Rule: `bmad-compliance.md` *The regulatory layer*.
 
 ## 1. The four risk tiers
 

@@ -283,7 +283,7 @@ catalog:
   locations:
     ...
     - type: url
-      target: https://raw.githubusercontent.com/andrelair-platform/minicloud-backstage/main/templates/wrapper-service/template.yaml   # go-service retired 2026-11-13
+      target: https://raw.githubusercontent.com/KanmegneTabouguie/minicloud-backstage/main/templates/wrapper-service/template.yaml   # go-service retired 2026-11-13
 ```
 
 The `backstage-github-secret` Kubernetes Secret was created in the `backstage` namespace with the GITOPS_TOKEN value (stored in Vault at `secret/platform/ci-secrets.gitops-token` and patched into `secret/platform/backstage.github-token`):

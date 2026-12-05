@@ -8,7 +8,7 @@ sidebar_label: C4 System Design (Platform)
 
 > The platform's **solution-architecture model** — *the platform is made of **these** components, working
 > together like **this***. Modelled once as a [Structurizr](https://structurizr.com) DSL
-> ([`workspace.dsl`](https://github.com/andrelair-platform/minicloud-platform-docs/blob/main/diagrams/structurizr/workspace.dsl))
+> ([`workspace.dsl`](https://github.com/KanmegneTabouguie/minicloud-platform-docs/blob/main/diagrams/structurizr/workspace.dsl))
 > and rendered to [C4-model](https://c4model.com) diagrams — diagram-as-code, so it never drifts.
 > **Every relationship is verified against the GitOps manifests** (no invented edges).
 
@@ -131,7 +131,7 @@ Alertmanager → SES email.
 [![Observability flow — telemetry + alerting](/img/c4/structurizr-ObservabilityFlow.svg)](/img/c4/structurizr-ObservabilityFlow.svg)
 
 > Further subsystem views are cheap to add — the model already holds the elements; just add a
-> `component`/`dynamic` view to [`workspace.dsl`](https://github.com/andrelair-platform/minicloud-platform-docs/blob/main/diagrams/structurizr/workspace.dsl).
+> `component`/`dynamic` view to [`workspace.dsl`](https://github.com/KanmegneTabouguie/minicloud-platform-docs/blob/main/diagrams/structurizr/workspace.dsl).
 
 ---
 
@@ -146,7 +146,7 @@ Alertmanager → SES email.
 
 ## Maintaining it
 
-Edit [`diagrams/structurizr/workspace.dsl`](https://github.com/andrelair-platform/minicloud-platform-docs/blob/main/diagrams/structurizr/workspace.dsl),
+Edit [`diagrams/structurizr/workspace.dsl`](https://github.com/KanmegneTabouguie/minicloud-platform-docs/blob/main/diagrams/structurizr/workspace.dsl),
 run `make c4` (Structurizr CLI → PlantUML → SVG, via Docker), commit the refreshed SVGs — a CI workflow
 also regenerates on change. This is the single source of truth for the platform's C4 views; the
 [capability map / technology topology / physical view](../developer-platform/29-production-stack-architecture.md)

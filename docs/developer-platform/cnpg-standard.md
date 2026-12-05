@@ -59,5 +59,5 @@ kubectl -n langfuse get scheduledbackup,backups.postgresql.cnpg.io  # daily sche
 
 The decision, the step-by-step migration runbook (incl. the peer-auth / 18→17 restore gotchas), and the
 remaining-debt list live in the GitOps ADR:
-[**`docs/cnpg-standard.md`**](https://github.com/andrelair-platform/minicloud-gitops/blob/main/docs/cnpg-standard.md).
+[**`docs/cnpg-standard.md`**](https://github.com/KanmegneTabouguie/minicloud-gitops/blob/main/docs/cnpg-standard.md).
 Backup/restore operations: [Database backup](../backup-dr/database-backup).

@@ -144,7 +144,7 @@ metadata:
   annotations:
     backstage.io/kubernetes-id: vault      # matches server.extraLabels
     argocd/app-name: vault                 # ArgoCD app name
-    github.com/project-slug: andrelair-platform/minicloud-gitops
+    github.com/project-slug: KanmegneTabouguie/minicloud-gitops
 spec:
   type: service
   lifecycle: production

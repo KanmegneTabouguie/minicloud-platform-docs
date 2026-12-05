@@ -101,7 +101,7 @@ Pour un projet dont le but est de démontrer des compétences en platform engine
 
 Quatre sessions SSH conviennent pour un amorçage unique. Mais après que le cluster était en route et que `minicloud-ansible` s'est établi comme couche d'automatisation, l'étape naturelle suivante était d'écrire un playbook capable de reproduire l'installation complète de zéro — pour que la prochaine reconstruction du cluster prenne une commande, pas quatre.
 
-Le playbook se trouve à `playbooks/install-k3s.yml` dans [minicloud-ansible](https://github.com/andrelair-platform/minicloud-ansible). Il a trois plays :
+Le playbook se trouve à `playbooks/install-k3s.yml` dans [minicloud-ansible](https://github.com/KanmegneTabouguie/minicloud-ansible). Il a trois plays :
 
 **Play 1 — Plan de contrôle (`set-hog`) :**  
 Installe le serveur k3s, attend que le port 6443 soit prêt, attend que le nœud atteigne l'état `Ready`, puis lit le token de jonction dans une variable Ansible.

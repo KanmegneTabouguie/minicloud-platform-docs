@@ -433,7 +433,7 @@ The chart version (`1.56.0`) was explicitly pinned too — same logic, no surpri
 
 **Where the pinned values file lives:**
 
-Mirrored to [`minicloud-ansible/helm-values/ollama-values.yaml`](https://github.com/andrelair-platform/minicloud-ansible/blob/main/helm-values/ollama-values.yaml) so it survives a controller wipe. Same pattern as `backstage-values.yaml`. Ollama is not in `minicloud-gitops` (direct Helm install, not yet ArgoCD-managed).
+Mirrored to [`minicloud-ansible/helm-values/ollama-values.yaml`](https://github.com/KanmegneTabouguie/minicloud-ansible/blob/main/helm-values/ollama-values.yaml) so it survives a controller wipe. Same pattern as `backstage-values.yaml`. Ollama is not in `minicloud-gitops` (direct Helm install, not yet ArgoCD-managed).
 
 **Cluster-wide audit pattern:**
 

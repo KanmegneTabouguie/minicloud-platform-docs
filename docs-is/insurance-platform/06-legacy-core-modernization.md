@@ -25,7 +25,7 @@ frozen legacy core, and the full modernization pattern runs on dev:
 | **C — CDC (Debezium → NATS)** | **Debezium Server** tails the MySQL binlog → **NATS JetStream** stream `CLAIMS_CDC` (`claims-cdc.globalcore.*`), zero legacy change. | A live FNOL emits a `gc_claim` CDC event on the bus within &lt;1s. |
 | **D — CQRS read-model** | An in-process **CDC projector** (durable JetStream consumer) projects claim changes into a **CNPG Postgres** read-model; `GET /api/claims/{id}` reads that (eventually consistent), while commands keep authoritative read-your-writes via the legacy (ADR-008). | `GET` reads from the read-model; a fresh FNOL is reflected in &lt;2s; unknown → 404. |
 
-**Detailed design + decisions:** [`ktayl-claims/docs/architecture/adr`](https://github.com/andrelair-platform/ktayl-claims/blob/main/docs/architecture/adr/000-index.md)
+**Detailed design + decisions:** [`ktayl-claims/docs/architecture/adr`](https://github.com/KanmegneTabouguie/ktayl-claims/blob/main/docs/architecture/adr/000-index.md)
 (ADR-001 strangler · ADR-002 legacy=MySQL simulated · ADR-003 SOAP+CDC · ADR-004/008 CQRS read-model). The
 "on Oracle" wording in §2–§3 below is the superseded earlier plan.
 

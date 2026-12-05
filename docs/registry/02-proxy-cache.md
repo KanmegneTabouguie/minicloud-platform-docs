@@ -63,7 +63,7 @@ Developer pushes code   ──► GitHub  (andrelair-platform/platform-demo)
                        ghcr.io/andrelair-platform/platform-demo:<sha>
                               │
                               ▼  (gitops bump commits new SHA)
-                       andrelair-platform/minicloud-gitops
+                       KanmegneTabouguie/minicloud-gitops
                               │
                               ▼  (ArgoCD reconciles)
                        k8s Deployment manifest references the new SHA

@@ -35,4 +35,4 @@ standalone `npm run db:migrate` is the reference shape) — keeps "migration mat
 removes migration from the app process, and avoids the ArgoCD PreSync-Job-wedge class.
 
 **Decision of record (the ADR):**
-[`minicloud-gitops/docs/migrations-on-boot.md`](https://github.com/andrelair-platform/minicloud-gitops/blob/main/docs/migrations-on-boot.md).
+[`minicloud-gitops/docs/migrations-on-boot.md`](https://github.com/KanmegneTabouguie/minicloud-gitops/blob/main/docs/migrations-on-boot.md).

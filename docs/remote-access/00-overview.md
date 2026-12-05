@@ -102,7 +102,7 @@ Cloudflare → share specific UIs with teammates or access from locked-down devi
 
 This is the practical "what do I install on my MacBook to actually use this platform" guide. Three tiers, each builds on the previous. **Stop after whichever tier you need** — most casual use only needs Tier 1.
 
-> **Prerequisite for ALL tiers:** the MAAS controller (ThinkPad X390) must be powered on. It's the Tailscale tunnel endpoint, NAT gateway, MAAS provisioner, and SSH jump host. Nothing reachable until it boots. See the [main-controller boot sequence in CLAUDE.md](https://github.com/andrelair-platform/minicloud-platform-docs).
+> **Prerequisite for ALL tiers:** the MAAS controller (ThinkPad X390) must be powered on. It's the Tailscale tunnel endpoint, NAT gateway, MAAS provisioner, and SSH jump host. Nothing reachable until it boots. See the [main-controller boot sequence in CLAUDE.md](https://github.com/KanmegneTabouguie/minicloud-platform-docs).
 
 ### Tier 1 — Browser access (~15 min, minimum viable)
 

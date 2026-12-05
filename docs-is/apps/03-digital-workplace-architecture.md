@@ -15,7 +15,7 @@ sidebar_label: 🗂 Digital Workplace (M365 alt)
 ## The architecture principle — browser-first, data-server-side, identity-enforced
 
 The whole workplace follows one constraint, now codified as an auto-loaded platform rule
-([`.claude/rules/workplace-architecture.md`](https://github.com/andrelair-platform/minicloud-gitops/blob/main/.claude/rules/workplace-architecture.md))
+([`.claude/rules/workplace-architecture.md`](https://github.com/KanmegneTabouguie/minicloud-gitops/blob/main/.claude/rules/workplace-architecture.md))
 so **every new user-facing app inherits it**:
 
 > **The enterprise operates a browser-first BYOD workplace. Employee endpoints are considered

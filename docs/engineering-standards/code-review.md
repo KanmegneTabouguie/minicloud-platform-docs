@@ -9,7 +9,7 @@ sidebar_label: 🔍 Code Review
 :::note Map + pointer
 How we review a change — adapted from **[Google's Engineering Practices — "How to do a code review"](https://google.github.io/eng-practices/review/reviewer/)**
 and mapped onto this platform's real review machinery. The decision of record is the rule
-[`.claude/rules/code-review.md`](https://github.com/andrelair-platform/minicloud-gitops/blob/main/.claude/rules/code-review.md);
+[`.claude/rules/code-review.md`](https://github.com/KanmegneTabouguie/minicloud-gitops/blob/main/.claude/rules/code-review.md);
 this page is its published map.
 :::
 

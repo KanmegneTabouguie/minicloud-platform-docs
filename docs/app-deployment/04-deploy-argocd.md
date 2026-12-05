@@ -64,7 +64,7 @@ A single-source Helm `Application` (the golden path — no kustomize, no multi-s
 
 ```yaml
 source:
-  repoURL: https://github.com/andrelair-platform/minicloud-gitops.git
+  repoURL: https://github.com/KanmegneTabouguie/minicloud-gitops.git
   targetRevision: main
   path: services/ktayl-policy-service/helm     # the wrapper chart dir
   helm:
@@ -191,12 +191,12 @@ spec:
           - $values/helm-values/minicloud-1/tempo-values.yaml   # ← OUR config
 
     # 2️⃣ THE VALUES SOURCE — our gitops repo, exposed as "$values"
-    - repoURL: https://github.com/andrelair-platform/minicloud-gitops.git
+    - repoURL: https://github.com/KanmegneTabouguie/minicloud-gitops.git
       targetRevision: main
       ref: values                              # makes $values resolve to this checkout
 
     # 3️⃣ (optional) OUR EXTRA RAW MANIFESTS alongside the chart
-    - repoURL: https://github.com/andrelair-platform/minicloud-gitops.git
+    - repoURL: https://github.com/KanmegneTabouguie/minicloud-gitops.git
       targetRevision: main
       path: platform/observability/tempo       # e.g. 01-networkpolicy.yaml
   destination:
@@ -470,7 +470,7 @@ spec:
           - $values/apps/myapp/values-staging.yaml
 
     # Source 2: Values files from GitOps repo
-    - repoURL: https://github.com/andrelair-platform/minicloud-gitops.git
+    - repoURL: https://github.com/KanmegneTabouguie/minicloud-gitops.git
       targetRevision: main
       ref: values
 

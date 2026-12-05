@@ -456,7 +456,7 @@ echo "<token-value>" > ~/.authentik-api-token && chmod 600 ~/.authentik-api-toke
 ~/minicloud-ktaylorganisation/ansible/scripts/authentik-apps-create.sh
 ```
 
-Script source: [`minicloud-ansible/scripts/authentik-apps-create.sh`](https://github.com/andrelair-platform/minicloud-ansible/blob/main/scripts/authentik-apps-create.sh).
+Script source: [`minicloud-ansible/scripts/authentik-apps-create.sh`](https://github.com/KanmegneTabouguie/minicloud-ansible/blob/main/scripts/authentik-apps-create.sh).
 
 What it does:
 1. Verifies the API token via `/api/v3/core/users/me/`
@@ -559,7 +559,7 @@ Even in "Forward auth (domain level)" mode where ONE provider conceptually cover
 
 The actual model is: ONE app holds the provider (the "anchor"), the OTHER apps exist as **catalog tiles without a provider field**. The auth flow doesn't care which app the user requests — the NGINX `auth_request` middleware calls the Outpost (bound to the provider) regardless. The "provider on app" is only meaningful for the Authentik user-dashboard launcher links.
 
-The script in [`authentik-apps-create.sh`](https://github.com/andrelair-platform/minicloud-ansible/blob/main/scripts/authentik-apps-create.sh) detects which app is currently the anchor and creates the rest as naked catalog entries.
+The script in [`authentik-apps-create.sh`](https://github.com/KanmegneTabouguie/minicloud-ansible/blob/main/scripts/authentik-apps-create.sh) detects which app is currently the anchor and creates the rest as naked catalog entries.
 
 #### Gotcha 8: F5 NGINX requires `enableSnippets: true` (off by default)
 

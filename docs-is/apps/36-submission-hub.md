@@ -55,4 +55,4 @@ Route no longer just records locally — it **hands the ROUTED submission off to
 
 **Prod acceptance (live):** from `ktayl-core-prod`, the `ktayl-core-uw-m2m` client mints a token and `POST /v1/submissions` against **underwriting-prod** returns **`201`** (a real UW submission created); the same call **without** a bearer returns **`401`** — proving the handoff is authenticated and auth is enforced. Prod is on `ktayl-core:604c7d3`, 2/2, `Synced/Healthy`.
 
-Module source: [`ktayl-core`](https://github.com/andrelair-platform/ktayl-core) (`src/main/java/com/ktayl/core/submission`). The modular-monolith rationale lives in `ktayl-core/docs` (ADR-004..011).
+Module source: [`ktayl-core`](https://github.com/KanmegneTabouguie/ktayl-core) (`src/main/java/com/ktayl/core/submission`). The modular-monolith rationale lives in `ktayl-core/docs` (ADR-004..011).

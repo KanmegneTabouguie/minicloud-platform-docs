@@ -32,7 +32,7 @@ sources:
     helm:
       valueFiles:
         - $values/helm-values/vault-values.yaml
-  - repoURL: https://github.com/andrelair-platform/minicloud-gitops.git
+  - repoURL: https://github.com/KanmegneTabouguie/minicloud-gitops.git
     targetRevision: main
     ref: values
 ```

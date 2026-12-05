@@ -7,7 +7,7 @@ sidebar_label: Kargo Promotion
 
 > **What:** Kargo automates moving a verified container artifact from `dev` to `prod`
 > across the GitOps overlays — the one thing Argo CD does *not* do.
-> **Detail with the code:** [`manifests/kargo/README.md`](https://github.com/andrelair-platform/minicloud-gitops/tree/main/manifests/kargo)
+> **Detail with the code:** [`manifests/kargo/README.md`](https://github.com/KanmegneTabouguie/minicloud-gitops/tree/main/manifests/kargo)
 > + the `.claude/rules/gitops.md` *Multi-stage promotion — Kargo* section.
 
 :::note Updated model (2026-09)

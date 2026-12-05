@@ -11,7 +11,7 @@ Python **modular-monolith** service (FastAPI) that owns the **underwriting lifec
 
 Board **#12** (Insurance LOB). The full lifecycle + the workbench are **LIVE on dev** (dev-only by a need-first decision; prod is deliberately parked behind the Authentik auth gate).
 
-**Full documentation (in-repo):** [github.com/andrelair-platform/ktayl-underwriting](https://github.com/andrelair-platform/ktayl-underwriting) — see [Solution Architecture](https://github.com/andrelair-platform/ktayl-underwriting/blob/main/docs/architecture/solution-architecture.md), [ADR log](https://github.com/andrelair-platform/ktayl-underwriting/blob/main/docs/architecture/adr/000-index.md), [Threat model](https://github.com/andrelair-platform/ktayl-underwriting/blob/main/docs/architecture/threat-model.md), [NFR register](https://github.com/andrelair-platform/ktayl-underwriting/blob/main/docs/architecture/nfr-register.md), and [UX DESIGN / EXPERIENCE](https://github.com/andrelair-platform/ktayl-underwriting/tree/main/docs/ux).
+**Full documentation (in-repo):** [github.com/KanmegneTabouguie/ktayl-underwriting](https://github.com/KanmegneTabouguie/ktayl-underwriting) — see [Solution Architecture](https://github.com/KanmegneTabouguie/ktayl-underwriting/blob/main/docs/architecture/solution-architecture.md), [ADR log](https://github.com/KanmegneTabouguie/ktayl-underwriting/blob/main/docs/architecture/adr/000-index.md), [Threat model](https://github.com/KanmegneTabouguie/ktayl-underwriting/blob/main/docs/architecture/threat-model.md), [NFR register](https://github.com/KanmegneTabouguie/ktayl-underwriting/blob/main/docs/architecture/nfr-register.md), and [UX DESIGN / EXPERIENCE](https://github.com/KanmegneTabouguie/ktayl-underwriting/tree/main/docs/ux).
 See also the [Underwriting FDE Playbook](./underwriting-fde-playbook) for the domain + regulatory framing.
 
 ---
@@ -21,7 +21,7 @@ See also the [Underwriting FDE Playbook](./underwriting-fde-playbook) for the do
 | In scope | Out of scope |
 |---|---|
 | Submission intake + local counterparty (ADR-002) | Master data (MDM #20 — parked) |
-| Appetite / eligibility (accept · refer · decline + reason codes) | Claims ([ktayl-claims](https://github.com/andrelair-platform/ktayl-claims) #11) |
+| Appetite / eligibility (accept · refer · decline + reason codes) | Claims ([ktayl-claims](https://github.com/KanmegneTabouguie/ktayl-claims) #11) |
 | Rating — versioned, immutable rate tables → explainable premium | Policy admin / billing (Policy Service + ERPNext) |
 | Bind → create/submit/activate a policy in the PAS + `bound-risk` event | Reinsurance / actuarial (downstream consumers) |
 | Underwriter workbench (triage referrals, price, bind) | Autonomous AI action (assistive + human-verified only, ADR-003) |

@@ -198,10 +198,10 @@ sources:
     helm:
       valueFiles:
         - $values/helm-values/nextcloud-values.yaml
-  - repoURL: https://github.com/andrelair-platform/minicloud-gitops.git
+  - repoURL: https://github.com/KanmegneTabouguie/minicloud-gitops.git
     targetRevision: main
     ref: values                # $values reference
-  - repoURL: https://github.com/andrelair-platform/minicloud-gitops.git
+  - repoURL: https://github.com/KanmegneTabouguie/minicloud-gitops.git
     targetRevision: main
     path: manifests/nextcloud  # raw YAML directory
 ```

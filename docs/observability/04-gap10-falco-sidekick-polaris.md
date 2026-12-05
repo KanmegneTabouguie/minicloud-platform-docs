@@ -119,7 +119,7 @@ sources:
     helm:
       valueFiles:
         - $values/helm-values/polaris-values.yaml
-  - repoURL: https://github.com/andrelair-platform/minicloud-ansible.git
+  - repoURL: https://github.com/KanmegneTabouguie/minicloud-ansible.git
     targetRevision: main
     ref: values
 ```

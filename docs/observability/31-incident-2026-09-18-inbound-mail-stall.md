@@ -88,8 +88,8 @@ by pattern-matching "mail broken → restore the volume."
 | # | Change | PR |
 |---|---|---|
 | 1 | Uncordon the healthy `fast-skunk` → ArgoCD `server` + `repo-server` schedule; git-sync restored | (ops) |
-| 2 | **ses-inbound: filter recipients to `LOCAL_DOMAINS`** (default `devandre.sbs`) before injecting — external addresses SES already delivered are dropped, killing the `550` storm | [#1165](https://github.com/andrelair-platform/minicloud-gitops/pull/1165) |
-| 3 | **Rate-limit-aware backoff** — on a transient `452`, back off `RATE_LIMIT_BACKOFF`=60s so Stalwart's window drains and delivery self-paces under the limit; **drop poison-pill messages** whose local recipient is permanently refused (`550 mailbox does not exist`) instead of retrying forever | [#1167](https://github.com/andrelair-platform/minicloud-gitops/pull/1167) |
+| 2 | **ses-inbound: filter recipients to `LOCAL_DOMAINS`** (default `devandre.sbs`) before injecting — external addresses SES already delivered are dropped, killing the `550` storm | [#1165](https://github.com/KanmegneTabouguie/minicloud-gitops/pull/1165) |
+| 3 | **Rate-limit-aware backoff** — on a transient `452`, back off `RATE_LIMIT_BACKOFF`=60s so Stalwart's window drains and delivery self-paces under the limit; **drop poison-pill messages** whose local recipient is permanently refused (`550 mailbox does not exist`) instead of retrying forever | [#1167](https://github.com/KanmegneTabouguie/minicloud-gitops/pull/1167) |
 | 4 | Pod-template `ses-inbound/injector-version` annotation so a ConfigMap-script change rolls the pod (the running process doesn't re-read the mounted file) | #1165/#1167 |
 
 Stalwart's safe posture is unchanged — it still refuses open relay

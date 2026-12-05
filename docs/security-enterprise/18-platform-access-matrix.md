@@ -11,7 +11,7 @@ sidebar_label: Platform Access Matrix
 > It is **NOT** the source of truth for the roles themselves.
 >
 > **The source of truth is `ktayl-iam`** (Access Governance / IGA, board #17). Its catalog models
-> `application → role → authentik_group_ref` and its [Access Role & Tier Model (IGA-02)](https://github.com/andrelair-platform/ktayl-iam/blob/main/docs/access-role-model.md)
+> `application → role → authentik_group_ref` and its [Access Role & Tier Model (IGA-02)](https://github.com/KanmegneTabouguie/ktayl-iam/blob/main/docs/access-role-model.md)
 > defines the personas, groups and the entitlement matrix. Authentik is the runtime **enforcement point**
 > (the OIDC `groups` claim / forward-auth); ktayl-iam is the **governance** system that runs
 > request → approval → provision and writes the Authentik groups. This page implements that model at the
@@ -63,7 +63,7 @@ app policy, not an in-app role. Pretending otherwise is the trap; this page is h
 
 ## The roles → Authentik groups (ktayl-iam canonical — do not invent new names)
 
-The engineering personas are ktayl-iam's [access-role-model §2](https://github.com/andrelair-platform/ktayl-iam/blob/main/docs/access-role-model.md).
+The engineering personas are ktayl-iam's [access-role-model §2](https://github.com/KanmegneTabouguie/ktayl-iam/blob/main/docs/access-role-model.md).
 Graded native-RBAC tools add a **per-app group**; `ktayl-engineering` is the umbrella "any engineer"
 group that gates the binary tools.
 
@@ -84,7 +84,7 @@ group that gates the binary tools.
 
 `full` = admin-equivalent · `edit`/`sync`/`promote` = operate · `read`/`view` = read-only · `—` = no access.
 **(N)** = native RBAC · **(G)** = SSO-gate (binary: reach or not). Columns are the ktayl-iam personas; the
-entitlement truth is [access-role-model §3](https://github.com/andrelair-platform/ktayl-iam/blob/main/docs/access-role-model.md) — this table adds the **enforcement mechanism**.
+entitlement truth is [access-role-model §3](https://github.com/KanmegneTabouguie/ktayl-iam/blob/main/docs/access-role-model.md) — this table adds the **enforcement mechanism**.
 
 | Tool | class | Admin (`ktayl-admin`) | DevOps (`ktayl-devops`) | Developer (`ktayl-developer`) | SRE (`ktayl-sre`) |
 |---|---|---|---|---|---|
@@ -138,7 +138,7 @@ that is the honest ceiling until/unless the tool grows real RBAC. No per-tool gr
 **Pre-reqs (one-time, owned by ktayl-iam / Authentik):** create the Authentik groups the catalog names
 (`ktayl-devops`, `ktayl-developer`, `ktayl-sre`, `ktayl-engineering`, and the per-app `ktayl-<app>-<level>`)
 — until the S005 sync engine does this automatically, membership is set by hand (the
-[access-role-model §5 interim](https://github.com/andrelair-platform/ktayl-iam/blob/main/docs/access-role-model.md)).
+[access-role-model §5 interim](https://github.com/KanmegneTabouguie/ktayl-iam/blob/main/docs/access-role-model.md)).
 Attach each app's **groups scope-mapping** where a native-RBAC tool needs the claim (as was done for Backstage).
 Then each wave is independent and reversible.
 
@@ -174,4 +174,4 @@ created for exactly this — the reusable primitive for verifying any tool's acc
 - **Need-first** — don't mint a per-tool reach group or a `Security` role before a real second user.
 
 Related: [SSO (Authentik)](./02-sso-authentik.md) · [IAM Hardening](./11-iam-hardening.md) ·
-[RBAC Audit](./16-rbac-audit.md) · [ktayl-iam access-role-model (SoR)](https://github.com/andrelair-platform/ktayl-iam/blob/main/docs/access-role-model.md).
+[RBAC Audit](./16-rbac-audit.md) · [ktayl-iam access-role-model (SoR)](https://github.com/KanmegneTabouguie/ktayl-iam/blob/main/docs/access-role-model.md).

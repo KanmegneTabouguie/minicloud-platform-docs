@@ -85,7 +85,7 @@ minicloud-rag-eval/
 └── .github/workflows/ci.yml # build → push GHCR → cosign sign → gitops bump
 ```
 
-**Image registry:** `ghcr.io/andrelair-platform/minicloud-rag-eval:<sha>-amd64`
+**Image registry:** `ghcr.io/KanmegneTabouguie/minicloud-rag-eval:<sha>-amd64`
 
 ML/data images go to GHCR (not Harbor) because Cloudflare Tunnel caps request body size at ~100MB and ML images are typically 500MB–1GB.
 
@@ -171,7 +171,7 @@ spec:
   template:
     spec:
       containers:
-        - image: ghcr.io/andrelair-platform/minicloud-rag-eval:<sha>-amd64
+        - image: ghcr.io/KanmegneTabouguie/minicloud-rag-eval:<sha>-amd64
           env:
             - name: EVAL_MODE
               value: offline
@@ -196,7 +196,7 @@ spec:
       template:
         spec:
           containers:
-            - image: ghcr.io/andrelair-platform/minicloud-rag-eval:<sha>-amd64
+            - image: ghcr.io/KanmegneTabouguie/minicloud-rag-eval:<sha>-amd64
               env:
                 - name: EVAL_MODE
                   value: online

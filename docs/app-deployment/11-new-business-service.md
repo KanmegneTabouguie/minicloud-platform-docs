@@ -84,17 +84,17 @@ closest reference** that already has every platform wire done, and reuse its str
 
 | Your stack | Reference service (clone its shape) |
 |---|---|
-| **Python / FastAPI** | [`ktayl-underwriting`](https://github.com/andrelair-platform/ktayl-underwriting) (backend + a Next.js workbench — dual-workload) |
+| **Python / FastAPI** | [`ktayl-underwriting`](https://github.com/KanmegneTabouguie/ktayl-underwriting) (backend + a Next.js workbench — dual-workload) |
 | **Go** | [`ktayl-policy-service`](https://github.com/andrelair-platform/ktayl-policy-service) |
-| **Java / Spring** | [`ktayl-core`](https://github.com/andrelair-platform/ktayl-core) |
-| **Express / NestJS (TS)** | [`retrieva-backend`](https://github.com/andrelair-platform/retrieva-backend) |
+| **Java / Spring** | [`ktayl-core`](https://github.com/KanmegneTabouguie/ktayl-core) |
+| **Express / NestJS (TS)** | [`retrieva-backend`](https://github.com/retrieva-app/retrieva-backend) |
 
 Create your repo and seed it from the reference (you want its *structure*, not its git history):
 
 ```bash
 # example: a new Python/FastAPI service called "billing"
 gh repo create andrelair-platform/ktayl-billing --public
-git clone https://github.com/andrelair-platform/ktayl-underwriting ktayl-billing-seed
+git clone https://github.com/KanmegneTabouguie/ktayl-underwriting ktayl-billing-seed
 cd ktayl-billing-seed && rm -rf .git          # drop the reference's history
 # rename the reference's name everywhere in the CODE repo, then push to your new repo:
 grep -rl 'underwriting' . | xargs sed -i '' 's/underwriting/billing/g'   # macOS sed; Linux: sed -i '...'
@@ -115,7 +115,7 @@ Bring the repo to the house standard **before** merging its first story (referen
   ```bash
   gh api repos/andrelair-platform/<repo> --method PATCH \
     -f description="<one sentence, mentions the stack>" \
-    -f homepage="https://andrelair-platform.github.io/<repo>/"
+    -f homepage="https://kanmegnetabouguie.github.io/<repo>/"
   gh api repos/andrelair-platform/<repo>/topics --method PUT \
     -f 'names[]=python' -f 'names[]=kubernetes' -f 'names[]=microservice' -f 'names[]=insurance'
   ```
@@ -206,7 +206,7 @@ Business services live under `apps/is/…`, not `apps/platform/…`. The **real*
 spec:
   project: minicloud-platform
   source:
-    repoURL: https://github.com/andrelair-platform/minicloud-gitops.git
+    repoURL: https://github.com/KanmegneTabouguie/minicloud-gitops.git
     targetRevision: main
     path: services/ktayl-billing/helm
     helm:

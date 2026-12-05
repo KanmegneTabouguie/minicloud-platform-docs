@@ -10,10 +10,10 @@ sidebar_label: BMAD Operating Model
 > intent → planning → implementation → review — scaled to the size and risk of the work.
 > **Map, not library:** this page summarizes + links. The **authoritative** rules live with the
 > code in `minicloud-gitops/.claude/rules/` (auto-loaded every session):
-> [`bmad-compliance.md`](https://github.com/andrelair-platform/minicloud-gitops/blob/main/.claude/rules/bmad-compliance.md)
-> (paths + artefact chain + gates), [`bmad.md`](https://github.com/andrelair-platform/minicloud-gitops/blob/main/.claude/rules/bmad.md)
-> (per-product sync + tools), [`agile-execution.md`](https://github.com/andrelair-platform/minicloud-gitops/blob/main/.claude/rules/agile-execution.md)
-> (hierarchy), [`project-governance.md`](https://github.com/andrelair-platform/minicloud-gitops/blob/main/.claude/rules/project-governance.md)
+> [`bmad-compliance.md`](https://github.com/KanmegneTabouguie/minicloud-gitops/blob/main/.claude/rules/bmad-compliance.md)
+> (paths + artefact chain + gates), [`bmad.md`](https://github.com/KanmegneTabouguie/minicloud-gitops/blob/main/.claude/rules/bmad.md)
+> (per-product sync + tools), [`agile-execution.md`](https://github.com/KanmegneTabouguie/minicloud-gitops/blob/main/.claude/rules/agile-execution.md)
+> (hierarchy), [`project-governance.md`](https://github.com/KanmegneTabouguie/minicloud-gitops/blob/main/.claude/rules/project-governance.md)
 > (roles/RACI). For *how to author + sync a sprint*, see [BMAD Workflow](./bmad-workflow.md).
 
 ## The one-line model

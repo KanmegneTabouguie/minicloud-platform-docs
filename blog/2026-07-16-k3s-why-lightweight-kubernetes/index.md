@@ -101,7 +101,7 @@ For a project where the goal is to demonstrate platform engineering skills — n
 
 Four SSH sessions is fine for a one-time bootstrap. But after the cluster was up and `minicloud-ansible` was established as the automation layer, the natural next step was to write a playbook that can reproduce the full install from scratch — so the next cluster rebuild takes one command, not four.
 
-The playbook lives at `playbooks/install-k3s.yml` in [minicloud-ansible](https://github.com/andrelair-platform/minicloud-ansible). It has three plays:
+The playbook lives at `playbooks/install-k3s.yml` in [minicloud-ansible](https://github.com/KanmegneTabouguie/minicloud-ansible). It has three plays:
 
 **Play 1 — Control plane (`set-hog`):**  
 Installs the k3s server, waits for port 6443 to be ready, waits for the node to reach `Ready` state, then reads the join token into an Ansible variable.

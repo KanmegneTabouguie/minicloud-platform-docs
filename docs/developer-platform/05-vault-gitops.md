@@ -74,7 +74,7 @@ spec:
       helm:
         valueFiles:
           - $values/helm-values/vault-values.yaml
-    - repoURL: https://github.com/andrelair-platform/minicloud-ansible.git
+    - repoURL: https://github.com/KanmegneTabouguie/minicloud-ansible.git
       targetRevision: main
       ref: values
   destination:

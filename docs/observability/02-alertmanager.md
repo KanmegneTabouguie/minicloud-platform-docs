@@ -309,7 +309,7 @@ spec:
             description: |
               Podinfo's deployment shows 0 available replicas for over
               2 minutes. The service is currently unreachable.
-            runbook_url: "https://andrelair-platform.github.io/minicloud-platform-docs/docs/observability/alertmanager#podinfoavailabilitylost"
+            runbook_url: "https://kanmegnetabouguie.github.io/minicloud-platform-docs/docs/observability/alertmanager#podinfoavailabilitylost"
 ```
 
 ### The metric I almost got wrong

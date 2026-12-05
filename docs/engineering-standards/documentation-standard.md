@@ -11,10 +11,10 @@ This is the **single view** of the platform's whole documentation system — the
 taxonomy (Product · Architecture · Developer · API · Quality · Operations · Security/Compliance ·
 Business/Lifecycle · AI) **mapped onto the homes that already exist here**, path-gated like the delivery
 paths. The decision of record is the rule
-[`.claude/rules/documentation-standard.md`](https://github.com/andrelair-platform/minicloud-gitops/blob/main/.claude/rules/documentation-standard.md);
+[`.claude/rules/documentation-standard.md`](https://github.com/KanmegneTabouguie/minicloud-gitops/blob/main/.claude/rules/documentation-standard.md);
 this page is its published map. Companion: the writing **discipline** (docs-as-map, verified-reality, the
 Definition-of-Done gate) lives in
-[`documentation.md`](https://github.com/andrelair-platform/minicloud-gitops/blob/main/.claude/rules/documentation.md).
+[`documentation.md`](https://github.com/KanmegneTabouguie/minicloud-gitops/blob/main/.claude/rules/documentation.md).
 :::
 
 ## Two axes first (don't flatten them)
@@ -57,9 +57,9 @@ answers the question that separates mature engineering from "it works on my mach
 > *If `SEC-001` changes tomorrow, which components, tests, pipelines and docs must change?*
 
 Template:
-[`docs/templates/traceability-matrix.md`](https://github.com/andrelair-platform/minicloud-gitops/blob/main/docs/templates/traceability-matrix.md).
+[`docs/templates/traceability-matrix.md`](https://github.com/KanmegneTabouguie/minicloud-gitops/blob/main/docs/templates/traceability-matrix.md).
 **Worked reference (real IDs, real tests, real CI):**
-[`ktayl-core/docs/traceability-matrix.md`](https://github.com/andrelair-platform/ktayl-core/blob/main/docs/traceability-matrix.md)
+[`ktayl-core/docs/traceability-matrix.md`](https://github.com/KanmegneTabouguie/ktayl-core/blob/main/docs/traceability-matrix.md)
 — note it also *surfaces the requirements not yet tested*, which is precisely the point of the exercise.
 
 ### Fleet — products with a traceability matrix (auto-indexed)
@@ -73,14 +73,14 @@ its *untested* requirements.
 {/* TRACE-INDEX:START */}
 | Product | Traceability matrix (click through) |
 |---|---|
-| **ktayl-core** | [`docs/traceability-matrix.md`](https://github.com/andrelair-platform/ktayl-core/blob/main/docs/traceability-matrix.md) |
+| **ktayl-core** | [`docs/traceability-matrix.md`](https://github.com/KanmegneTabouguie/ktayl-core/blob/main/docs/traceability-matrix.md) |
 {/* TRACE-INDEX:END */}
 
 ## New practice 2 — the canonical per-product `docs/` skeleton
 
 One reconciled layout (SA artefact set + the category checklist, platform concerns linked not copied), so
 products stop varying. Full tree:
-[`docs/templates/product-docs-skeleton.md`](https://github.com/andrelair-platform/minicloud-gitops/blob/main/docs/templates/product-docs-skeleton.md).
+[`docs/templates/product-docs-skeleton.md`](https://github.com/KanmegneTabouguie/minicloud-gitops/blob/main/docs/templates/product-docs-skeleton.md).
 Reference products: **ktayl-core** (plain `docs/`) and **retrieva** (Docusaurus).
 
 ### The template set (source of truth in GitOps)
@@ -89,10 +89,10 @@ The reusable docs templates all live in `minicloud-gitops/docs/templates/`:
 
 | Template | Use it for | Source |
 |---|---|---|
-| **Product docs skeleton** | the canonical per-product `docs/` layout | [`product-docs-skeleton.md`](https://github.com/andrelair-platform/minicloud-gitops/blob/main/docs/templates/product-docs-skeleton.md) |
-| **SDD template** | the assembled System Design Document (SA artefact #1) for a Path-C product | [`sdd-template.md`](https://github.com/andrelair-platform/minicloud-gitops/blob/main/docs/templates/sdd-template.md) |
-| **Traceability matrix** | requirement ID → component → test → pipeline → evidence | [`traceability-matrix.md`](https://github.com/andrelair-platform/minicloud-gitops/blob/main/docs/templates/traceability-matrix.md) |
-| **Software-evaluation scorecard** | the weighted adopt-a-tool decision matrix | [`software-evaluation-scorecard.md`](https://github.com/andrelair-platform/minicloud-gitops/blob/main/docs/templates/software-evaluation-scorecard.md) |
+| **Product docs skeleton** | the canonical per-product `docs/` layout | [`product-docs-skeleton.md`](https://github.com/KanmegneTabouguie/minicloud-gitops/blob/main/docs/templates/product-docs-skeleton.md) |
+| **SDD template** | the assembled System Design Document (SA artefact #1) for a Path-C product | [`sdd-template.md`](https://github.com/KanmegneTabouguie/minicloud-gitops/blob/main/docs/templates/sdd-template.md) |
+| **Traceability matrix** | requirement ID → component → test → pipeline → evidence | [`traceability-matrix.md`](https://github.com/KanmegneTabouguie/minicloud-gitops/blob/main/docs/templates/traceability-matrix.md) |
+| **Software-evaluation scorecard** | the weighted adopt-a-tool decision matrix | [`software-evaluation-scorecard.md`](https://github.com/KanmegneTabouguie/minicloud-gitops/blob/main/docs/templates/software-evaluation-scorecard.md) |
 
 ## How a developer uses this
 

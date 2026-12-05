@@ -8,7 +8,7 @@ sidebar_label: Service Readiness Scorecard
 
 > **Self-service answer to "is my repo on the golden path / production-ready?"** — auto-generated from
 > every org repo's git tree, never hand-curated. It surfaces the server-side standards (the
-> [standardize-new-repo](https://github.com/andrelair-platform/minicloud-gitops/blob/main/.claude/rules/conventions.md)
+> [standardize-new-repo](https://github.com/KanmegneTabouguie/minicloud-gitops/blob/main/.claude/rules/conventions.md)
 > baseline + the golden-path delivery signals) as one at-a-glance view. The **5th self-maintaining index**
 > on this site, alongside the [Decision Records](./decision-records.md) (ADR), ERD, and traceability indexes.
 

@@ -99,7 +99,7 @@ npx @backstage/create-app@latest minicloud-backstage
 #   - Database: PostgreSQL (matches our deployed Postgres)
 cd minicloud-backstage
 git init && git add -A && git commit -m "initial scaffold from @backstage/create-app"
-gh repo create andrelair-platform/minicloud-backstage --private --source=. --remote=origin
+gh repo create KanmegneTabouguie/minicloud-backstage --private --source=. --remote=origin
 git push -u origin main
 ```
 
@@ -540,7 +540,7 @@ The simplest path for Phase 24 Day 1: skip the in-cluster build (Stage 6 deferre
 ## Done When
 
 ```text
-Stage 1 ✔ Custom Backstage repo scaffolded, pushed to andrelair-platform/minicloud-backstage
+Stage 1 ✔ Custom Backstage repo scaffolded, pushed to KanmegneTabouguie/minicloud-backstage
 Stage 2 ✔ apis.ts fixed; yarn dev shows NO NotImplementedError
 Stage 3 ✔ Kubernetes plugin live on Component pages
 Stage 4 ✔ ArgoCD plugin shows sync/health

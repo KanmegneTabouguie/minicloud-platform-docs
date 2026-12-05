@@ -42,7 +42,7 @@ ktayl-claims (ACL over the frozen Oracle legacy)              ktayl-core (claims
 
 | Decision | Choice | Ref |
 |---|---|---|
-| Ownership split | **workflow in ktayl-claims · GL-only seam in ktayl-core**, one-way async event | [ADR-021](https://github.com/andrelair-platform/ktayl-core/blob/main/docs/architecture/adr/ADR-021-claims-gl-seam.md) |
+| Ownership split | **workflow in ktayl-claims · GL-only seam in ktayl-core**, one-way async event | [ADR-021](https://github.com/KanmegneTabouguie/ktayl-core/blob/main/docs/architecture/adr/ADR-021-claims-gl-seam.md) |
 | Emission | **CDC-driven** (the projector computes the reserve/settlement movement) — not the command path | ADR-021 |
 | GL | **adopt ERPNext** — balanced Journal Entries (never rebuild a ledger) | BILL-014 pattern |
 | Controls | **four-eyes** (approver ≠ requester) + **SoD** on payments (request ≠ approve ≠ execute) + large-loss review | ADR-021 |

@@ -59,7 +59,7 @@ sources:
       releaseName: vault
       valueFiles:
         - $values/helm-values/vault-values.yaml    # ref to second source
-  - repoURL: https://github.com/andrelair-platform/minicloud-gitops.git
+  - repoURL: https://github.com/KanmegneTabouguie/minicloud-gitops.git
     targetRevision: main
     ref: values                                    # named reference
 ```

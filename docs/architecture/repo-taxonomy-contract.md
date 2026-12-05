@@ -8,7 +8,7 @@ sidebar_label: 🗂️ Repo taxonomy contract
 
 :::note Map + pointer — the contract of record is in the repo
 Summary + pointer page. The authoritative, **enforced** contract is
-[`ARCHITECTURE.md`](https://github.com/andrelair-platform/minicloud-gitops/blob/main/ARCHITECTURE.md) at
+[`ARCHITECTURE.md`](https://github.com/KanmegneTabouguie/minicloud-gitops/blob/main/ARCHITECTURE.md) at
 the repo root — it stays with the code because the **guard hook + CI reference it by name** as the rule
 they enforce. This page is the discoverable map entry. Snapshot: **2026-11-13**.
 :::
@@ -62,4 +62,4 @@ adding to the entropy, not the existing state.
 
 The canonical tree, the per-directory contract table, the FREEZE details, and the (completed) migration
 playbook are all in the repo:
-[**`ARCHITECTURE.md`**](https://github.com/andrelair-platform/minicloud-gitops/blob/main/ARCHITECTURE.md).
+[**`ARCHITECTURE.md`**](https://github.com/KanmegneTabouguie/minicloud-gitops/blob/main/ARCHITECTURE.md).

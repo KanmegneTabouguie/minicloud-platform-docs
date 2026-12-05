@@ -11,7 +11,7 @@ A **platform capability of minicloud** — the shared, domain-agnostic data engi
 today, but the platform is independent of the business — change the organisation or the domain and it lives
 on. **Live** in the `data-platform` namespace (deployed from the Platform pillar
 `minicloud-gitops/platform/…`, not `is/`); this page is the map, the **[Workflow page](./data-platform-workflow)**
-has the depth. Decisions: [ADR-006..011](https://github.com/andrelair-platform/ktayl-data-platform/tree/main/docs/architecture/adr).
+has the depth. Decisions: [ADR-006..011](https://github.com/KanmegneTabouguie/ktayl-data-platform/tree/main/docs/architecture/adr).
 
 *minicloud **provides** the engine (**Platform**, the data twin of the [AI Platform](../ai-ml/12-ai-gateway.md));
 ktayl **consumes** it (**IS**). The insurance data products (`policy_portfolio` + dashboards) are the
@@ -66,7 +66,7 @@ kubectl --context minicloud get deploy dagster -n data-platform
 ```
 
 GitOps: `minicloud-gitops/platform/data/data-platform/`. Code: the
-[`ktayl-data-platform`](https://github.com/andrelair-platform/ktayl-data-platform) repo (dlt sources, the
+[`ktayl-data-platform`](https://github.com/KanmegneTabouguie/ktayl-data-platform) repo (dlt sources, the
 dbt project, the Cube model, the Dagster definitions).
 
 ---
@@ -120,8 +120,8 @@ ADRs:
 Doctrine throughout: **thin vertical slices per live source, need-first** — not a big OLAP cluster
 up-front. These capabilities remain on the shelf with explicit **re-adoption triggers** (e.g. CDC when
 tables get large / near-real-time is needed) in the standing
-[ADR-011 deferred-capability register](https://github.com/andrelair-platform/ktayl-data-platform/blob/main/docs/architecture/adr/ADR-011-right-sizing-deferred-capability-triggers.md);
-the [ADRs](https://github.com/andrelair-platform/ktayl-data-platform/tree/main/docs/architecture/adr) hold the full context.
+[ADR-011 deferred-capability register](https://github.com/KanmegneTabouguie/ktayl-data-platform/blob/main/docs/architecture/adr/ADR-011-right-sizing-deferred-capability-triggers.md);
+the [ADRs](https://github.com/KanmegneTabouguie/ktayl-data-platform/tree/main/docs/architecture/adr) hold the full context.
 
 ---
 

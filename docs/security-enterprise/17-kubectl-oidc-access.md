@@ -322,11 +322,11 @@ is distinct from the removed direct OIDC user binding.
 
 ### Change evidence
 
-- [`minicloud-ansible#25`](https://github.com/andrelair-platform/minicloud-ansible/pull/25) — durable K3s OIDC authenticator
+- [`minicloud-ansible#25`](https://github.com/KanmegneTabouguie/minicloud-ansible/pull/25) — durable K3s OIDC authenticator
 - [`minicloud-ops#24`](https://github.com/andrelair-platform/minicloud-ops/pull/24) — Authentik Kubernetes access groups and claim mapping
-- [`minicloud-gitops#1991`](https://github.com/andrelair-platform/minicloud-gitops/pull/1991) — group-based Kubernetes RBAC
-- [`minicloud-ansible#26`](https://github.com/andrelair-platform/minicloud-ansible/pull/26) — Ansible CI and post-restart Gatekeeper checks
-- [`minicloud-gitops#1992`](https://github.com/andrelair-platform/minicloud-gitops/pull/1992) — removal of the temporary direct-user binding
+- [`minicloud-gitops#1991`](https://github.com/KanmegneTabouguie/minicloud-gitops/pull/1991) — group-based Kubernetes RBAC
+- [`minicloud-ansible#26`](https://github.com/KanmegneTabouguie/minicloud-ansible/pull/26) — Ansible CI and post-restart Gatekeeper checks
+- [`minicloud-gitops#1992`](https://github.com/KanmegneTabouguie/minicloud-gitops/pull/1992) — removal of the temporary direct-user binding
 
 ---
 

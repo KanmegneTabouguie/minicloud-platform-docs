@@ -515,7 +515,7 @@ gh api /orgs/andrelair-platform/secret-scanning/alerts \
   --jq '.[] | select(.state=="open") | {repo: .repository.name, type: .secret_type}'
 
 # List Dependabot PRs waiting for review
-gh pr list --repo andrelair-platform/minicloud-ansible \
+gh pr list --repo KanmegneTabouguie/minicloud-ansible \
   --author app/dependabot --json title,createdAt,url
 ```
 

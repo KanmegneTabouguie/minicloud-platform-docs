@@ -11,7 +11,7 @@ sidebar_label: Delivery Workflow
 > charts + single ArgoCD Helm source), verified on `platform-demo`. [Kargo Promotion](./kargo-promotion)
 > goes deep on promotion mechanics; [Third-Party Charts](./third-party-charts) covers upstream Helm
 > tools (Grafana/Vault/…), which follow a different (no-promotion) path.
-> **Chart internals:** the [Helm golden-path ADR](https://github.com/andrelair-platform/minicloud-gitops/blob/main/docs/helm-golden-path.md)
+> **Chart internals:** the [Helm golden-path ADR](https://github.com/KanmegneTabouguie/minicloud-gitops/blob/main/docs/helm-golden-path.md)
 > and `.claude/rules/gitops.md` (*Helm golden path — GAP wrapper-chart*).
 
 ## Two repositories, two responsibilities
@@ -133,7 +133,7 @@ This stack is deliberately **mixed**, and that is the point of a two-stage Kargo
 | Environment | Model | Why |
 |---|---|---|
 | **dev** | **Continuous *Deployment*** | Kargo auto-promotes new Freight to dev (`ProjectConfig: stage dev, autoPromotionEnabled: true`), the dev PR auto-merges (`kargo-automerge.yml`), ArgoCD syncs — **no human** between a green `main` build and a running dev pod. |
-| **prod** | **Continuous *Delivery*** | Kargo opens a PR; the solo maintainer reviews and merges after required checks pass. Freight must be [verified in dev](./kargo-promotion) **and** the live [QA gate](https://github.com/andrelair-platform/minicloud-gitops/blob/main/.claude/rules/qa-gate.md) must pass. |
+| **prod** | **Continuous *Delivery*** | Kargo opens a PR; the solo maintainer reviews and merges after required checks pass. Freight must be [verified in dev](./kargo-promotion) **and** the live [QA gate](https://github.com/KanmegneTabouguie/minicloud-gitops/blob/main/.claude/rules/qa-gate.md) must pass. |
 
 This remains continuous *delivery*: Kargo proposes the exact production diff, and the maintainer makes
 the release decision by reviewing and merging the PR. GitHub requires the always-on `merge-gate`; relevant
@@ -180,7 +180,7 @@ services/<svc>/helm/
 
 One Helm render, **one ArgoCD source** — no kustomize, no multi-source `$values`, no separate
 satellites source. The app's `values.yaml` is the **deployment contract**; the library chart is the
-platform **golden path**. See the [ADR](https://github.com/andrelair-platform/minicloud-gitops/blob/main/docs/helm-golden-path.md)
+platform **golden path**. See the [ADR](https://github.com/KanmegneTabouguie/minicloud-gitops/blob/main/docs/helm-golden-path.md)
 for the chart's config surface and hardened defaults.
 
 ## The three control points
@@ -211,7 +211,7 @@ ArgoCD reconciles on a timer (`timeout.reconciliation`), so a merge to `main` us
 
 Full decision, the SSA `configs.cm` gotcha (a `kubectl patch` + controller restart is needed to apply a
 reconciliation-timeout change), and verification: the
-**[ArgoCD instant-sync ADR](https://github.com/andrelair-platform/minicloud-gitops/blob/main/docs/argocd-webhook-instant-sync.md)**.
+**[ArgoCD instant-sync ADR](https://github.com/KanmegneTabouguie/minicloud-gitops/blob/main/docs/argocd-webhook-instant-sync.md)**.
 
 ## Verified end-to-end
 
@@ -257,4 +257,4 @@ EOF
 ## Related
 
 - [Third-Party Charts](./third-party-charts) · [Kargo Promotion](./kargo-promotion) · [Helm vs Kustomize](./helm-vs-kustomize) · [Argo Rollouts](./argo-rollouts) · [KEDA scale-to-zero](./keda-cron-scale-to-zero)
-- Deployment repo: [`services/_template-helm/`](https://github.com/andrelair-platform/minicloud-gitops/tree/main/services/_template-helm) (scaffold) · [Helm golden-path ADR](https://github.com/andrelair-platform/minicloud-gitops/blob/main/docs/helm-golden-path.md) · [ArgoCD instant-sync ADR](https://github.com/andrelair-platform/minicloud-gitops/blob/main/docs/argocd-webhook-instant-sync.md)
+- Deployment repo: [`services/_template-helm/`](https://github.com/KanmegneTabouguie/minicloud-gitops/tree/main/services/_template-helm) (scaffold) · [Helm golden-path ADR](https://github.com/KanmegneTabouguie/minicloud-gitops/blob/main/docs/helm-golden-path.md) · [ArgoCD instant-sync ADR](https://github.com/KanmegneTabouguie/minicloud-gitops/blob/main/docs/argocd-webhook-instant-sync.md)

@@ -186,7 +186,7 @@ bs_catalog api          # all APIs
 bs_catalog location     # all catalog Locations
 ```
 
-The function is stashed durably in [`minicloud-ansible/scripts/bs-catalog.sh`](https://github.com/andrelair-platform/minicloud-ansible/blob/main/scripts/bs-catalog.sh) so it survives a controller wipe and is usable from any machine with the CA cert.
+The function is stashed durably in [`minicloud-ansible/scripts/bs-catalog.sh`](https://github.com/KanmegneTabouguie/minicloud-ansible/blob/main/scripts/bs-catalog.sh) so it survives a controller wipe and is usable from any machine with the CA cert.
 
 **The pin to `1.51.2` is kept** because the drift-control value is real and orthogonal to the visible UI error. The pinning lesson generalizes (and uncovered 2 more `:latest` references in Phase 3 + Phase 19). What was wrong was the specific claim that a tag-level fix exists for this bug.
 
@@ -219,7 +219,7 @@ Pin every result to a specific version. Use a renovate-bot or Dependabot equival
 
 ### Where the pinned values file lives
 
-The `backstage-values.yaml` is **not** in `minicloud-gitops` (Backstage is Helm-installed, not yet ArgoCD-managed). To survive a controller wipe, the file is mirrored into the [`minicloud-ansible` repo](https://github.com/andrelair-platform/minicloud-ansible) under `helm-values/backstage-values.yaml`. Migration to ArgoCD-managed Helm is a future phase — it requires preserving the live Postgres StatefulSet + 1 GiB PVC through the cut-over, which is non-trivial and deserves its own focused work block.
+The `backstage-values.yaml` is **not** in `minicloud-gitops` (Backstage is Helm-installed, not yet ArgoCD-managed). To survive a controller wipe, the file is mirrored into the [`minicloud-ansible` repo](https://github.com/KanmegneTabouguie/minicloud-ansible) under `helm-values/backstage-values.yaml`. Migration to ArgoCD-managed Helm is a future phase — it requires preserving the live Postgres StatefulSet + 1 GiB PVC through the cut-over, which is non-trivial and deserves its own focused work block.
 
 ---
 
@@ -313,13 +313,13 @@ backstage:
         - allow: [Component, System, API, Resource, Location]
       locations:
         - type: url
-          target: https://raw.githubusercontent.com/andrelair-platform/minicloud-platform-docs/main/catalog-info.yaml
+          target: https://raw.githubusercontent.com/KanmegneTabouguie/minicloud-platform-docs/main/catalog-info.yaml
         - type: url
-          target: https://raw.githubusercontent.com/andrelair-platform/minicloud-ansible/main/catalog-info.yaml
+          target: https://raw.githubusercontent.com/KanmegneTabouguie/minicloud-ansible/main/catalog-info.yaml
         - type: url
-          target: https://raw.githubusercontent.com/andrelair-platform/minicloud-opentofu/main/catalog-info.yaml
+          target: https://raw.githubusercontent.com/KanmegneTabouguie/minicloud-opentofu/main/catalog-info.yaml
         - type: url
-          target: https://raw.githubusercontent.com/andrelair-platform/minicloud-gitops/main/catalog-info.yaml
+          target: https://raw.githubusercontent.com/KanmegneTabouguie/minicloud-gitops/main/catalog-info.yaml
         - type: url
           target: https://raw.githubusercontent.com/andrelair-platform/platform-demo/main/catalog-info.yaml
 
@@ -462,11 +462,11 @@ metadata:
   name: minicloud-platform-docs
   description: Docusaurus 3 documentation site
   annotations:
-    backstage.io/source-location: url:https://github.com/andrelair-platform/minicloud-platform-docs
-    github.com/project-slug: andrelair-platform/minicloud-platform-docs
+    backstage.io/source-location: url:https://github.com/KanmegneTabouguie/minicloud-platform-docs
+    github.com/project-slug: KanmegneTabouguie/minicloud-platform-docs
   tags: [documentation, docusaurus]
   links:
-    - { url: https://andrelair-platform.github.io/minicloud-platform-docs/, title: Live docs site }
+    - { url: https://kanmegnetabouguie.github.io/minicloud-platform-docs/, title: Live docs site }
 spec:
   type: documentation
   lifecycle: production
@@ -591,7 +591,7 @@ NotAllowedError: The guest provider cannot be used outside of a development envi
 
 Phase 18 ran the off-the-shelf Backstage image with guest auth. Phase 24 replaced both:
 
-- **Custom image** built from `andrelair-platform/minicloud-backstage` — TypeScript monorepo compiled on CI, pushed to Harbor, cosign-signed, auto-bumped via GPG-signed gitops commit.
+- **Custom image** built from `KanmegneTabouguie/minicloud-backstage` — TypeScript monorepo compiled on CI, pushed to Harbor, cosign-signed, auto-bumped via GPG-signed gitops commit.
 - **Authentik OIDC** — replaces guest auth. User signs in via the platform's central SSO; identity is resolved against a real catalog User entity.
 
 ---
@@ -656,7 +656,7 @@ backstage:
         - allow: [Component, System, API, Resource, Location, User, Group]
       locations:
         - type: url
-          target: https://raw.githubusercontent.com/andrelair-platform/minicloud-gitops/main/catalog-info.yaml
+          target: https://raw.githubusercontent.com/KanmegneTabouguie/minicloud-gitops/main/catalog-info.yaml
         # ... (one entry per repo)
 ```
 
@@ -729,7 +729,7 @@ kind: Group
 metadata:
   name: andrelair-platform
   annotations:
-    backstage.io/source-location: url:https://github.com/andrelair-platform/minicloud-gitops
+    backstage.io/source-location: url:https://github.com/KanmegneTabouguie/minicloud-gitops
 spec:
   type: team
   profile:
@@ -741,7 +741,7 @@ kind: User
 metadata:
   name: kanmegnea
   annotations:
-    backstage.io/source-location: url:https://github.com/andrelair-platform/minicloud-gitops
+    backstage.io/source-location: url:https://github.com/KanmegneTabouguie/minicloud-gitops
 spec:
   profile:
     displayName: AndreLair

@@ -106,7 +106,7 @@ The BuildKit **container** driver runs in its own network namespace and does **n
 | `MINICLOUD_CA_CERT` | Contents of `~/minicloud-ca.crt` on Mac |
 | `HARBOR_USER` | `admin` |
 | `HARBOR_PASSWORD` | `ssh controller 'cat ~/.harbor-admin'` |
-| `GITOPS_TOKEN` | GitHub PAT with `repo` scope on `andrelair-platform/minicloud-gitops` |
+| `GITOPS_TOKEN` | GitHub PAT with `repo` scope on `KanmegneTabouguie/minicloud-gitops` |
 | `GPG_PRIVATE_KEY` | `gpg --armor --export-secret-keys FD6D39D681DEFA34` |
 
 ---

@@ -30,7 +30,7 @@ GitHub Actions
     │  go test ./...
     │  buildx → push to ghcr.io/andrelair-platform/platform-demo:<git-sha>
     │  GitHub Contents API → bump image tag in
-    │     andrelair-platform/minicloud-gitops/manifests/platform-demo/00-deployment.yaml
+    │     KanmegneTabouguie/minicloud-gitops/manifests/platform-demo/00-deployment.yaml
     ▼
 ArgoCD (Phase 12)
     │  detects gitops change within ~3 min

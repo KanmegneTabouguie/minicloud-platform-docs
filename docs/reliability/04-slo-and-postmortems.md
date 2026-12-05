@@ -21,15 +21,15 @@ Complements the [Chaos Game Days](./chaos-mesh) and the [DR runbook](../backup-d
 
 | Document | What it holds | Source (click through) |
 |---|---|---|
-| **SLO register** | per-service SLIs/SLOs, error budgets, RTO/RPO, the standing failure-scenario catalog | [`docs/reliability/slo-register.md`](https://github.com/andrelair-platform/minicloud-gitops/blob/main/docs/reliability/slo-register.md) |
-| **Postmortem template** | the blameless structure every incident/Game Day write-up follows | [`docs/reliability/postmortem-template.md`](https://github.com/andrelair-platform/minicloud-gitops/blob/main/docs/reliability/postmortem-template.md) |
+| **SLO register** | per-service SLIs/SLOs, error budgets, RTO/RPO, the standing failure-scenario catalog | [`docs/reliability/slo-register.md`](https://github.com/KanmegneTabouguie/minicloud-gitops/blob/main/docs/reliability/slo-register.md) |
+| **Postmortem template** | the blameless structure every incident/Game Day write-up follows | [`docs/reliability/postmortem-template.md`](https://github.com/KanmegneTabouguie/minicloud-gitops/blob/main/docs/reliability/postmortem-template.md) |
 
 ## Signed postmortems
 
 | Date | Incident | Source |
 |---|---|---|
-| 2026-10-17 | Chaos Game Day — CNPG primary-kill failover + NATS pod-kill (no data loss) | [`.../2026-10-17-chaos-gameday-db-nats.md`](https://github.com/andrelair-platform/minicloud-gitops/blob/main/docs/reliability/postmortems/2026-10-17-chaos-gameday-db-nats.md) |
-| 2026-10-17 | CNPG DR restore — the WAL-gap "WAL ends before end of online backup" | [`.../2026-10-17-cnpg-dr-restore-wal-gap.md`](https://github.com/andrelair-platform/minicloud-gitops/blob/main/docs/reliability/postmortems/2026-10-17-cnpg-dr-restore-wal-gap.md) |
+| 2026-10-17 | Chaos Game Day — CNPG primary-kill failover + NATS pod-kill (no data loss) | [`.../2026-10-17-chaos-gameday-db-nats.md`](https://github.com/KanmegneTabouguie/minicloud-gitops/blob/main/docs/reliability/postmortems/2026-10-17-chaos-gameday-db-nats.md) |
+| 2026-10-17 | CNPG DR restore — the WAL-gap "WAL ends before end of online backup" | [`.../2026-10-17-cnpg-dr-restore-wal-gap.md`](https://github.com/KanmegneTabouguie/minicloud-gitops/blob/main/docs/reliability/postmortems/2026-10-17-cnpg-dr-restore-wal-gap.md) |
 
 ## Discipline
 

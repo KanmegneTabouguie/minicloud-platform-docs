@@ -1,14 +1,14 @@
 # Mini Cloud Platform — Documentation
 
-[![Live site](https://img.shields.io/badge/docs-live-blue)](https://andrelair-platform.github.io/minicloud-platform-docs/)
+[![Live site](https://img.shields.io/badge/docs-live-blue)](https://kanmegnetabouguie.github.io/minicloud-platform-docs/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Docusaurus](https://img.shields.io/badge/Docusaurus-3.10-green)](https://docusaurus.io)
 
 > **Complete bare-metal enterprise infrastructure** — built from scratch with MAAS, k3s, ArgoCD, GitOps, a full data layer, and an enterprise security layer.
 
-**Live site:** [https://andrelair-platform.github.io/minicloud-platform-docs/](https://andrelair-platform.github.io/minicloud-platform-docs/)
+**Live site:** [https://kanmegnetabouguie.github.io/minicloud-platform-docs/](https://kanmegnetabouguie.github.io/minicloud-platform-docs/)
 
-**Part of the [andrelair-platform](https://github.com/andrelair-platform) GitHub organization** — see also: [minicloud-ansible](https://github.com/andrelair-platform/minicloud-ansible) · [minicloud-opentofu](https://github.com/andrelair-platform/minicloud-opentofu) · [minicloud-gitops](https://github.com/andrelair-platform/minicloud-gitops) · [platform-demo](https://github.com/andrelair-platform/platform-demo)
+**Part of the [andrelair-platform](https://github.com/andrelair-platform) GitHub organization** — see also: [minicloud-ansible](https://github.com/KanmegneTabouguie/minicloud-ansible) · [minicloud-opentofu](https://github.com/KanmegneTabouguie/minicloud-opentofu) · [minicloud-gitops](https://github.com/KanmegneTabouguie/minicloud-gitops) · [platform-demo](https://github.com/andrelair-platform/platform-demo)
 
 ---
 
@@ -158,7 +158,7 @@ The site deploys automatically to GitHub Pages on every push to `main` via GitHu
 ```
 git push origin main
   → GitHub Actions: npm ci → npm run build → deploy to Pages
-  → Live at https://andrelair-platform.github.io/minicloud-platform-docs/
+  → Live at https://kanmegnetabouguie.github.io/minicloud-platform-docs/
 ```
 
 No manual deploy step needed.

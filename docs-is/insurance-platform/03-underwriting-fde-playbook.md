@@ -11,7 +11,7 @@ tags: [how-to]
 > business works, where the pain is, and where software + AI deliver measurable value. This page is the
 > **map**; the **full detail lives with the code** in the product repo.
 
-**📖 Full playbook →** [`ktayl-underwriting/docs/fde-underwriting-playbook.md`](https://github.com/andrelair-platform/ktayl-underwriting/blob/main/docs/fde-underwriting-playbook.md)
+**📖 Full playbook →** [`ktayl-underwriting/docs/fde-underwriting-playbook.md`](https://github.com/KanmegneTabouguie/ktayl-underwriting/blob/main/docs/fde-underwriting-playbook.md)
 
 **Domain:** Underwriting workbench (#2) + Pricing (#3) in the [EA Blueprint](./enterprise-architecture-blueprint) · **Board:** [#12](https://github.com/orgs/andrelair-platform/projects/12) · **Initiative:** Insurance LOB
 

@@ -27,7 +27,7 @@ Sprint 3 (2026-08-11). Extends ERP-1 to production-grade e-invoicing: a custom E
 
 ## Architecture — Option C (open-webui model)
 
-`minicloud-erpnext` is an **image build repo only**, not a deployment repo. This mirrors [`minicloud-open-webui`](https://github.com/andrelair-platform/minicloud-open-webui): application artifacts live in the image repo, all cluster state (Helm values, ArgoCD Apps, ExternalSecrets, Ingress, Quota) stays in `minicloud-gitops`.
+`minicloud-erpnext` is an **image build repo only**, not a deployment repo. This mirrors [`minicloud-open-webui`](https://github.com/KanmegneTabouguie/minicloud-open-webui): application artifacts live in the image repo, all cluster state (Helm values, ArgoCD Apps, ExternalSecrets, Ingress, Quota) stays in `minicloud-gitops`.
 
 ```
 minicloud-erpnext/             ← image artifacts only

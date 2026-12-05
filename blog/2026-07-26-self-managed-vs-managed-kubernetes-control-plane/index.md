@@ -213,4 +213,4 @@ Being able to say "I ran the control plane myself" is not about the homelab. It 
 
 ---
 
-*minicloud is an ongoing bare-metal Kubernetes platform project. The full architecture, runbooks, and phase-by-phase documentation are at [andrelair-platform.github.io/minicloud-platform-docs](https://andrelair-platform.github.io/minicloud-platform-docs).*
+*minicloud is an ongoing bare-metal Kubernetes platform project. The full architecture, runbooks, and phase-by-phase documentation are at [kanmegnetabouguie.github.io/minicloud-platform-docs](https://kanmegnetabouguie.github.io/minicloud-platform-docs).*

@@ -444,12 +444,12 @@ Both Go services push to `harbor.10.0.0.200.nip.io` and bump the kustomize overl
     git add services/platform-demo/overlays/dev/kustomization.yaml
     git commit -S -m "ci(platform-demo): bump dev image to ${SHA}"
     git push origin "${BRANCH}"
-    gh pr create --repo andrelair-platform/minicloud-gitops \
+    gh pr create --repo KanmegneTabouguie/minicloud-gitops \
       --base main --head "${BRANCH}" \
       --title "ci(platform-demo): bump dev image to ${SHA}" \
       --body "Automated image promotion from CI run ${{ github.run_id }}."
     gh pr merge "${BRANCH}" \
-      --repo andrelair-platform/minicloud-gitops \
+      --repo KanmegneTabouguie/minicloud-gitops \
       --squash --delete-branch
 ```
 

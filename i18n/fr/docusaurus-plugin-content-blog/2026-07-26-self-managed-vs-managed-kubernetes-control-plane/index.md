@@ -213,4 +213,4 @@ Pouvoir dire « j'ai exploité le plan de contrôle moi-même » n'est pas une h
 
 ---
 
-*minicloud est un projet continu de plateforme Kubernetes bare-metal. L'architecture complète, les runbooks et la documentation phase par phase sont sur [andrelair-platform.github.io/minicloud-platform-docs](https://andrelair-platform.github.io/minicloud-platform-docs).*
+*minicloud est un projet continu de plateforme Kubernetes bare-metal. L'architecture complète, les runbooks et la documentation phase par phase sont sur [kanmegnetabouguie.github.io/minicloud-platform-docs](https://kanmegnetabouguie.github.io/minicloud-platform-docs).*

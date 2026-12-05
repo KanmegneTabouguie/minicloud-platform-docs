@@ -606,4 +606,4 @@ Pour le cas d'usage actuel — un cluster bare-metal de 5 nœuds servant une éq
 
 ---
 
-La configuration complète se trouve dans le dépôt [minicloud-gitops](https://github.com/andrelair-platform/minicloud-gitops) sous `helm-values/jitsi-values.yaml` et `manifests/jitsi/`.
+La configuration complète se trouve dans le dépôt [minicloud-gitops](https://github.com/KanmegneTabouguie/minicloud-gitops) sous `helm-values/jitsi-values.yaml` et `manifests/jitsi/`.

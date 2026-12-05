@@ -136,7 +136,7 @@ The commit message IS the audit record. Reference the upstream changelog URL so 
 
 ## Layer 3 — Renovate Bot (Automated Upgrade PRs)
 
-Renovate Bot runs on `andrelair-platform/minicloud-gitops` via the [Mend Renovate GitHub App](https://developer.mend.io/github/andrelair-platform).
+Renovate Bot runs on `KanmegneTabouguie/minicloud-gitops` via the [Mend Renovate GitHub App](https://developer.mend.io/github/andrelair-platform).
 
 It scans the repository weekly (weekends) and opens pull requests when upstream releases a new version of any tracked chart or image. Each PR includes the upstream changelog — making the upgrade motivation visible without any manual research.
 
@@ -187,7 +187,7 @@ Renovate maintains a live **Dependency Dashboard** issue in `minicloud-gitops`. 
 - Any PRs currently open
 - Rate-limited or ignored updates
 
-Find it at: `github.com/andrelair-platform/minicloud-gitops/issues` — look for the issue titled "Dependency Dashboard" opened by `renovate[bot]`.
+Find it at: `github.com/KanmegneTabouguie/minicloud-gitops/issues` — look for the issue titled "Dependency Dashboard" opened by `renovate[bot]`.
 
 ---
 
@@ -213,7 +213,7 @@ With all three layers in place, every dependency on the platform has a complete 
 
 ```bash
 # Check Renovate dashboard issue
-gh issue list --repo andrelair-platform/minicloud-gitops --label renovate
+gh issue list --repo KanmegneTabouguie/minicloud-gitops --label renovate
 
 # Or check latest chart version manually
 helm repo add <name> <url>

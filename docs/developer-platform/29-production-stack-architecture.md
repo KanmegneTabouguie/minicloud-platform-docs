@@ -93,7 +93,7 @@ provides to the IS* (the final edge).
 ## 2. Platform Technology Topology (detailed reference)
 
 The full icon topology — **generated from code**
-([`platform_overview.py`](https://github.com/andrelair-platform/minicloud-platform-docs/blob/main/diagrams/src/platform_overview.py),
+([`platform_overview.py`](https://github.com/KanmegneTabouguie/minicloud-platform-docs/blob/main/diagrams/src/platform_overview.py),
 mingrammer `diagrams`). It's **logical** (a capability map, not a liveness claim). Preview below (PNG,
 instant); open the **[▶ vector SVG →](/img/architecture/minicloud-platform.svg)** ·
 **[PNG →](/img/architecture/minicloud-platform.png)** (both self-contained).
@@ -133,7 +133,7 @@ hard pin.
 
 The layer *below* the workloads — the **network/boot plumbing** the cluster stands on, and why the
 controller is a single point of failure for it
-([`platform_network_boot.py`](https://github.com/andrelair-platform/minicloud-platform-docs/blob/main/diagrams/src/platform_network_boot.py)).
+([`platform_network_boot.py`](https://github.com/KanmegneTabouguie/minicloud-platform-docs/blob/main/diagrams/src/platform_network_boot.py)).
 Open the **[▶ vector SVG →](/img/architecture/platform-network-boot.svg)** ·
 **[PNG →](/img/architecture/platform-network-boot.png)**.
 
@@ -142,7 +142,7 @@ Open the **[▶ vector SVG →](/img/architecture/platform-network-boot.svg)** �
 **Legend** — **CURRENT** (left, red): the controller is the *whole L0 tier* — gateway + NAT + MAAS
 DHCP/PXE + MinIO + Tailscale on one box, reached through a **USB→ethernet dongle** (the fragile link, red
 edge); the **built-in gigabit NIC sits unused** (green *Niveau 0, 0€* move). Node IPs are **static** and
-nodes now **boot disk-first** ([minicloud-ansible #31](https://github.com/andrelair-platform/minicloud-ansible/pull/31)),
+nodes now **boot disk-first** ([minicloud-ansible #31](https://github.com/KanmegneTabouguie/minicloud-ansible/pull/31)),
 so the cluster forms over the L2 switch **even if the controller is off** — only *internet* (the `10.0.0.1`
 gateway) waits for it. **TARGET** (right, green): *Niveau 1* — a **dedicated gateway** owns NAT/routing at
 `10.0.0.254` (the nodes' default route repointed via one Ansible file,
@@ -187,7 +187,7 @@ Cloudflare Tunnel moved from a controller systemd service to a 2-replica Kuberne
 Promotion is **trunk-based**: CI on `main` builds + proves **one immutable artifact** (pushed to
 **ghcr.io** — the single registry since Harbor was decommissioned 2026-11-16), **Kargo** promotes it
 `dev → prod`, and Argo CD deploys it. There is no `staging` environment/branch. See the
-[Delivery Workflow](https://andrelair-platform.github.io/minicloud-platform-docs/developer-platform/delivery-workflow)
+[Delivery Workflow](https://kanmegnetabouguie.github.io/minicloud-platform-docs/developer-platform/delivery-workflow)
 and Kargo pages for the full model.
 :::
 

@@ -26,7 +26,7 @@ until later phases.
 ## Architecture
 
 ```text
-                    GitHub: andrelair-platform/minicloud-gitops
+                    GitHub: KanmegneTabouguie/minicloud-gitops
                     ┌──────────────────────────────────────────┐
                     │  bootstrap/root-app.yaml  (App-of-Apps)  │
                     │  apps/homer.yaml                         │
@@ -68,7 +68,7 @@ UI at `http://argocd.10.0.0.200.nip.io`, login `admin` /
 | Sync policy | `automated: prune+selfHeal=true, syncOptions=[CreateNamespace, ServerSideApply]` | Real GitOps — drift gets corrected automatically. ServerSideApply tracks ownership cleanly during adoption. |
 | Auth | Built-in admin from auto-generated `argocd-initial-admin-secret`, dumped to `~/.argocd-admin` | Same out-of-band pattern as Harbor / Grafana. Authentik SSO deployed in Phase 23. |
 | UI access | `argocd.10.0.0.200.nip.io` via existing NGINX Ingress (HTTP, `server.insecure=true`) | Matches Homer / Harbor / Grafana / podinfo pattern. TLS in Phase 15. |
-| GitOps repo | New public **`andrelair-platform/minicloud-gitops`** | Public is fine — no secrets in this repo. Anything sensitive lives in `~/.*` files on the controller. |
+| GitOps repo | New public **`KanmegneTabouguie/minicloud-gitops`** | Public is fine — no secrets in this repo. Anything sensitive lives in `~/.*` files on the controller. |
 | Repo location | Separate repo (not a monorepo) | Each repo has one purpose, clean ArgoCD path, independent CI |
 
 ---
@@ -206,7 +206,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/andrelair-platform/minicloud-gitops.git
+    repoURL: https://github.com/KanmegneTabouguie/minicloud-gitops.git
     targetRevision: main
     path: apps
     directory:
@@ -233,7 +233,7 @@ metadata:
 spec:
   project: default
   source:
-    repoURL: https://github.com/andrelair-platform/minicloud-gitops.git
+    repoURL: https://github.com/KanmegneTabouguie/minicloud-gitops.git
     targetRevision: main
     path: manifests/homer
   destination:

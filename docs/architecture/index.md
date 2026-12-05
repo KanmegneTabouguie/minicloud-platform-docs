@@ -133,7 +133,7 @@ Access decisions live in exactly one place and are enforced in another — never
 
 - **SoR (System of Record)** = the **ktayl-iam catalog** (`application → role → group`) — *decides and
   records* who is allowed what. The authoritative model is
-  [ktayl-iam `access-role-model.md` (IGA-02)](https://github.com/andrelair-platform/ktayl-iam/blob/main/docs/access-role-model.md).
+  [ktayl-iam `access-role-model.md` (IGA-02)](https://github.com/KanmegneTabouguie/ktayl-iam/blob/main/docs/access-role-model.md).
 - **PEP (Policy Enforcement Point)** = **Authentik** — *enforces* it at login via the OIDC `groups`
   claim / forward-auth; it does not own the decision.
 - **Map** = the **[Platform Access Matrix](../security-enterprise/18-platform-access-matrix.md)** —

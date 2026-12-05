@@ -10,7 +10,7 @@ sidebar_position: 19
 > via an LDAP outpost — an employee uses the **same password** for SSO and for e-mail, and rotates it
 > once in Authentik. This page is the map; the full design + security review + rollback live in the ADR.
 
-**Detailed design (source of truth):** [`minicloud-gitops/docs/mail-ldap-federation.md`](https://github.com/andrelair-platform/minicloud-gitops/blob/main/docs/mail-ldap-federation.md) · **Tracks:** [minicloud-gitops#1686](https://github.com/andrelair-platform/minicloud-gitops/issues/1686) · **Ops script:** `minicloud-ops/scripts/stalwart/stalwart-mail-ops.sh`
+**Detailed design (source of truth):** [`minicloud-gitops/docs/mail-ldap-federation.md`](https://github.com/KanmegneTabouguie/minicloud-gitops/blob/main/docs/mail-ldap-federation.md) · **Tracks:** [minicloud-gitops#1686](https://github.com/KanmegneTabouguie/minicloud-gitops/issues/1686) · **Ops script:** `minicloud-ops/scripts/stalwart/stalwart-mail-ops.sh`
 
 ---
 

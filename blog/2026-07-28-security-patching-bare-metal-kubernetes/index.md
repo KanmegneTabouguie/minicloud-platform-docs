@@ -172,9 +172,9 @@ The global config lists all seven repos:
 ```json
 {
   "repositories": [
-    "andrelair-platform/minicloud-gitops",
-    "andrelair-platform/minicloud-backstage",
-    "andrelair-platform/minicloud-open-webui",
+    "KanmegneTabouguie/minicloud-gitops",
+    "KanmegneTabouguie/minicloud-backstage",
+    "KanmegneTabouguie/minicloud-open-webui",
     "andrelair-platform/minicloud-onlyoffice",
     "andrelair-platform/minicloud-plane",
     "andrelair-platform/platform-demo",

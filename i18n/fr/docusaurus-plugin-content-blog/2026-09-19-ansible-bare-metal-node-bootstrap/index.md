@@ -9,7 +9,7 @@ description: "Le GitOps réconcilie tout ce qui est à l'intérieur du cluster �
 
 ArgoCD réconcilie tout ce qui est *à l'intérieur* de mon cluster : 95 applications, de Vault à la passerelle IA, toutes déclarées dans Git et synchronisées en continu. Mais ArgoCD ne peut pas formater un disque, installer `open-iscsi` ni corriger une route par défaut. Il existe une couche **en dessous** du GitOps — le système d'exploitation de chaque nœud bare-metal — et si cette couche n'est pas codifiée, « l'infrastructure reproductible » n'est qu'une demi-vérité.
 
-Pour le système d'information ktayl-solution, cette couche appartient à un petit dépôt : **[`minicloud-ansible`](https://github.com/andrelair-platform/minicloud-ansible)**. Environ 200 lignes de tâches réparties en quatre rôles, qui font une seule chose et la font bien : rendre les prérequis OS d'un cluster k3s à 6 nœuds **reproductibles et auditables**. Cet article explique comment je l'utilise pour exploiter la plateforme de l'organisation.
+Pour le système d'information ktayl-solution, cette couche appartient à un petit dépôt : **[`minicloud-ansible`](https://github.com/KanmegneTabouguie/minicloud-ansible)**. Environ 200 lignes de tâches réparties en quatre rôles, qui font une seule chose et la font bien : rendre les prérequis OS d'un cluster k3s à 6 nœuds **reproductibles et auditables**. Cet article explique comment je l'utilise pour exploiter la plateforme de l'organisation.
 
 {/* truncate */}
 
@@ -131,4 +131,4 @@ Il est tentant de voir 200 lignes d'Ansible à côté de 95 applications GitOps 
 
 Le GitOps est sous les projecteurs parce qu'il fait tourner les applications que l'entreprise voit. Mais ces applications ne tournent que parce que, en dessous, chaque nœud est ennuyeusement, prouvablement correct — et c'est le travail que ce petit dépôt fait pour l'organisation, à chaque fois qu'un nœud arrive ou repart.
 
-*Le dépôt est public : [`andrelair-platform/minicloud-ansible`](https://github.com/andrelair-platform/minicloud-ansible).*
+*Le dépôt est public : [`KanmegneTabouguie/minicloud-ansible`](https://github.com/KanmegneTabouguie/minicloud-ansible).*

@@ -8,7 +8,7 @@ sidebar_label: DNS Naming & ExternalDNS
 
 > **Map page** — the summary + the reference table live here; the full decision record lives with the
 > infrastructure code. **Full ADR:**
-> [`minicloud-gitops/docs/dns-naming-and-externaldns.md`](https://github.com/andrelair-platform/minicloud-gitops/blob/main/docs/dns-naming-and-externaldns.md).
+> [`minicloud-gitops/docs/dns-naming-and-externaldns.md`](https://github.com/KanmegneTabouguie/minicloud-gitops/blob/main/docs/dns-naming-and-externaldns.md).
 
 The platform has one enterprise-wide DNS convention and automates org DNS through **ExternalDNS**. The
 organisation (**ktayl-solution IS**) is namespaced under **`ktayl.devandre.sbs`** so it never collides

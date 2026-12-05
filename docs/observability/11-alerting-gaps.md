@@ -503,7 +503,7 @@ etc.) indicates a genuine storage failure.
   labels:
     severity: critical
   annotations:
-    runbook_url: "https://andrelair-platform.github.io/minicloud-platform-docs/docs/runbooks/kine-sqlite"
+    runbook_url: "https://kanmegnetabouguie.github.io/minicloud-platform-docs/docs/runbooks/kine-sqlite"
     summary: "Kine/SQLite error on {{ $labels.name }}: {{ $labels.error_code }}"
     description: |
       k3s control plane database (kine/SQLite) is reporting an unexpected error.

@@ -21,17 +21,17 @@ This is the output side of the engineering discipline — the registers below ar
 
 | Register | What it holds | Source (click through) |
 |---|---|---|
-| **Proof catalog** | the competency → concrete-proof matrix (target: 30–50 proofs) | [`docs/evidence/proof-catalog.md`](https://github.com/andrelair-platform/minicloud-gitops/blob/main/docs/evidence/proof-catalog.md) |
-| **KPI scorecard** | business · technical · AI KPIs the synthetic enterprise makes measurable | [`docs/evidence/kpi-scorecard.md`](https://github.com/andrelair-platform/minicloud-gitops/blob/main/docs/evidence/kpi-scorecard.md) |
-| **System-design patterns** | each classic pattern + the proof you built + the 30-second interview framing | [`docs/evidence/system-design-patterns.md`](https://github.com/andrelair-platform/minicloud-gitops/blob/main/docs/evidence/system-design-patterns.md) |
-| **Case-study template** | the 9-step architect's dossier (Problem → Options → Trade-offs → … → Lesson) | [`docs/evidence/case-study-template.md`](https://github.com/andrelair-platform/minicloud-gitops/blob/main/docs/evidence/case-study-template.md) |
+| **Proof catalog** | the competency → concrete-proof matrix (target: 30–50 proofs) | [`docs/evidence/proof-catalog.md`](https://github.com/KanmegneTabouguie/minicloud-gitops/blob/main/docs/evidence/proof-catalog.md) |
+| **KPI scorecard** | business · technical · AI KPIs the synthetic enterprise makes measurable | [`docs/evidence/kpi-scorecard.md`](https://github.com/KanmegneTabouguie/minicloud-gitops/blob/main/docs/evidence/kpi-scorecard.md) |
+| **System-design patterns** | each classic pattern + the proof you built + the 30-second interview framing | [`docs/evidence/system-design-patterns.md`](https://github.com/KanmegneTabouguie/minicloud-gitops/blob/main/docs/evidence/system-design-patterns.md) |
+| **Case-study template** | the 9-step architect's dossier (Problem → Options → Trade-offs → … → Lesson) | [`docs/evidence/case-study-template.md`](https://github.com/KanmegneTabouguie/minicloud-gitops/blob/main/docs/evidence/case-study-template.md) |
 
 ## Related — productization
 
 The brick → product map and the external-validation log (the one honest "real user" layer) live alongside:
 
-- [`docs/productization/product-backlog.md`](https://github.com/andrelair-platform/minicloud-gitops/blob/main/docs/productization/product-backlog.md) — platform brick → candidate product.
-- [`docs/productization/validation-log.md`](https://github.com/andrelair-platform/minicloud-gitops/blob/main/docs/productization/validation-log.md) — expert validation sessions (role · brick · feedback · changes).
+- [`docs/productization/product-backlog.md`](https://github.com/KanmegneTabouguie/minicloud-gitops/blob/main/docs/productization/product-backlog.md) — platform brick → candidate product.
+- [`docs/productization/validation-log.md`](https://github.com/KanmegneTabouguie/minicloud-gitops/blob/main/docs/productization/validation-log.md) — expert validation sessions (role · brick · feedback · changes).
 
 ## Discipline
 

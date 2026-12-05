@@ -223,16 +223,16 @@ app and AI-enabling an app are decoupled.**
 
 | Image | Repo | Harbor tag pattern | Used by |
 |---|---|---|---|
-| `markitdown-proxy` | [minicloud-markitdown-proxy](https://github.com/andrelair-platform/minicloud-markitdown-proxy) | `library/markitdown-proxy:<sha>-amd64` | Open WebUI (DOCLING_SERVER_URL), rag-ingest |
-| `rag-ingest` | [minicloud-rag-ingest](https://github.com/andrelair-platform/minicloud-rag-ingest) | `library/rag-ingest:<sha>-amd64` | Document ingestion pipeline |
+| `markitdown-proxy` | [minicloud-markitdown-proxy](https://github.com/KanmegneTabouguie/minicloud-markitdown-proxy) | `library/markitdown-proxy:<sha>-amd64` | Open WebUI (DOCLING_SERVER_URL), rag-ingest |
+| `rag-ingest` | [minicloud-rag-ingest](https://github.com/KanmegneTabouguie/minicloud-rag-ingest) | `library/rag-ingest:<sha>-amd64` | Document ingestion pipeline |
 
 ### Patched open-source images (upstream + fixes)
 
 | Image | Repo | Harbor tag pattern | Why patched |
 |---|---|---|---|
 | `postgresql-noavx512` | [minicloud-postgresql-noavx512](https://github.com/andrelair-platform/minicloud-postgresql-noavx512) | `library/postgresql-noavx512:<version>-noavx512` | pgvector 0.8.4 AVX-512 SIGILL on i7-8565U/i7-10510U |
-| `litellm-custom` | [minicloud-litellm-custom](https://github.com/andrelair-platform/minicloud-litellm-custom) | `library/litellm:<version>` | Prisma non-root fix + libatomic + google-generativeai |
-| `backstage` | [minicloud-backstage](https://github.com/andrelair-platform/minicloud-backstage) | `library/backstage:<sha>-amd64` | Custom plugins + Authentik OIDC wiring |
+| `litellm-custom` | [minicloud-litellm-custom](https://github.com/KanmegneTabouguie/minicloud-litellm-custom) | `library/litellm:<version>` | Prisma non-root fix + libatomic + google-generativeai |
+| `backstage` | [minicloud-backstage](https://github.com/KanmegneTabouguie/minicloud-backstage) | `library/backstage:<sha>-amd64` | Custom plugins + Authentik OIDC wiring |
 
 ### Open-source images used as-is (no patch)
 

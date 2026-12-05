@@ -11,7 +11,7 @@ Go microservice managing the **full lifecycle of insurance policies** — creati
 
 Part of **CERT-1** (CdCF §4 — Policy Management). Sprint S001–S002 complete.
 
-**Full documentation:** [andrelair-platform.github.io/ktayl-policy-service](https://andrelair-platform.github.io/ktayl-policy-service/)
+**Full documentation:** [kanmegnetabouguie.github.io/ktayl-policy-service](https://kanmegnetabouguie.github.io/ktayl-policy-service/)
 
 ---
 
@@ -42,7 +42,7 @@ POLICE (1) ─── appeler ──── (0,n) PRIME
 
 All monetary values (insured amount, deductible, premium amount) are stored as **eurocents** (`int64`) to avoid floating-point errors.
 
-→ [Full MCD / MLD / MPD](https://andrelair-platform.github.io/ktayl-policy-service/data-model/mcd)
+→ [Full MCD / MLD / MPD](https://kanmegnetabouguie.github.io/ktayl-policy-service/data-model/mcd)
 
 ## Sprint status
 
@@ -55,7 +55,7 @@ All monetary values (insured amount, deductible, premium amount) are stored as *
 
 ## Links
 
-- [Service documentation](https://andrelair-platform.github.io/ktayl-policy-service/)
+- [Service documentation](https://kanmegnetabouguie.github.io/ktayl-policy-service/)
 - [GitHub repository](https://github.com/andrelair-platform/ktayl-policy-service)
 - [Platform backlog #203](https://github.com/andrelair-platform/platform-backlog/issues/203)
 

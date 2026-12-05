@@ -9,14 +9,14 @@ sidebar_label: Annotation Workflow
 > How the platform runs a human-in-the-loop annotation loop **without adding
 > infrastructure** — using **Langfuse** (already deployed) instead of Argilla.
 > Backlog: **#313** (LLMOps layer 7, data management). Companion to the
-> [LLMOps Stack Assessment](https://andrelair-platform.github.io/minicloud-platform-docs/docs/ai-ml/llmops-stack-assessment).
+> [LLMOps Stack Assessment](https://kanmegnetabouguie.github.io/minicloud-platform-docs/docs/ai-ml/llmops-stack-assessment).
 
 ## Decision — Langfuse, not Argilla
 
 Argilla v2 requires **ElasticSearch (~1–2 GB JVM RAM) + PostgreSQL + Redis**.
 There is no ES/OpenSearch in the cluster, and the cluster is **CPU-only with
 tight quotas** — adding an ES stack for an occasional annotation tool is
-disproportionate (see [Compute Constraints](https://andrelair-platform.github.io/minicloud-platform-docs/docs/ai-ml/compute-constraints)
+disproportionate (see [Compute Constraints](https://kanmegnetabouguie.github.io/minicloud-platform-docs/docs/ai-ml/compute-constraints)
 and the "no app just to install it" principle).
 
 **Langfuse v3.201.1 (already running) provides the same human-in-the-loop

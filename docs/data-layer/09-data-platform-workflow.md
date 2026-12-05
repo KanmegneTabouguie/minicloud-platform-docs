@@ -10,7 +10,7 @@ sidebar_position: 9
 Supersedes the [Slice 1](./data-platform-slice1) snapshot and realises most of the
 [Target Architecture](./data-platform-target). The hybrid lakehouse + semantic layer + orchestration are
 **running in the live cluster** (`data-platform` namespace). Decisions:
-[ADR-006..010](https://github.com/andrelair-platform/ktayl-data-platform/tree/main/docs/architecture/adr).
+[ADR-006..010](https://github.com/KanmegneTabouguie/ktayl-data-platform/tree/main/docs/architecture/adr).
 :::
 
 ![Data Platform workflow](/img/architecture/data-platform-workflow.png)
@@ -81,7 +81,7 @@ kubectl --context minicloud get deploy dagster -n data-platform
 
 **Production-adopted (right-sized)** — runs in the live `data-platform` namespace. What's deliberately
 deferred, and the **exact trigger** for each, is the standing
-**[ADR-011 deferred-capability trigger register](https://github.com/andrelair-platform/ktayl-data-platform/blob/main/docs/architecture/adr/ADR-011-right-sizing-deferred-capability-triggers.md)**:
+**[ADR-011 deferred-capability trigger register](https://github.com/KanmegneTabouguie/ktayl-data-platform/blob/main/docs/architecture/adr/ADR-011-right-sizing-deferred-capability-triggers.md)**:
 
 | Deferred | Category | Trigger (not before) |
 |---|---|---|
@@ -89,6 +89,6 @@ deferred, and the **exact trigger** for each, is the standing
 | Dagster **daemon** (schedules/sensors) | tooling | you want the graph to run itself — **the designated next move** (cheap, in-process) |
 | Dagster **K8sRunLauncher / HA** | tooling | runs become heavy/parallel or risk UI contention (separate trigger from the daemon) |
 | **CDC** (Debezium→NATS) | tooling | tables large / near-real-time need — then handle deletes + late updates + schema drift in dbt |
-| **GWP / combined ratio** (cross-domain KPIs) | **data-blocked** | ktayl-core **Phase-1b** (premiums/coverages) + claims in the warehouse — [issue #28](https://github.com/andrelair-platform/ktayl-data-platform/issues/28). *Not* a tooling trigger. |
+| **GWP / combined ratio** (cross-domain KPIs) | **data-blocked** | ktayl-core **Phase-1b** (premiums/coverages) + claims in the warehouse — [issue #28](https://github.com/KanmegneTabouguie/ktayl-data-platform/issues/28). *Not* a tooling trigger. |
 
 The one upgrade that already earned its place — **persistent run history on CNPG** — is built.

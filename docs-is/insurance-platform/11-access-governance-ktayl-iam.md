@@ -143,8 +143,8 @@ employee self-service. Shaped like IGA-06 plus the human/sponsor/expiry rules, c
 
 **The HR boundary (decisive):** the console **never creates employees** and **IAM never writes to
 ERPNext** — employee identity + J/M/L lives in the HR system and *feeds* IAM. Full model: the repo's
-[`operation-authorization-model.md`](https://github.com/andrelair-platform/ktayl-iam/blob/main/docs/operation-authorization-model.md)
-+ [`external-collaborator-onboarding.md`](https://github.com/andrelair-platform/ktayl-iam/blob/main/docs/external-collaborator-onboarding.md).
+[`operation-authorization-model.md`](https://github.com/KanmegneTabouguie/ktayl-iam/blob/main/docs/operation-authorization-model.md)
++ [`external-collaborator-onboarding.md`](https://github.com/KanmegneTabouguie/ktayl-iam/blob/main/docs/external-collaborator-onboarding.md).
 
 :::note Revised by ADR-012/013 (2026-11-20)
 The original "external collaborators are IAM-only identities with **no workforce record**" boundary was
@@ -180,8 +180,8 @@ IAM carries an `hr_worker_ref` (replaces the earlier mislabelled `supplier_ref`)
 (ADR-009). `cadre`/`non-cadre` = native `Employee Grade` (internal-only); `gender`/`date_of_birth` were made
 non-mandatory for externals. Decisions: ADR-012 (engagement model) + ADR-013 (webhook transport + service-key
 bind-back), repo
-[`architecture/adr/000-index.md`](https://github.com/andrelair-platform/ktayl-iam/blob/main/docs/architecture/adr/000-index.md);
-the n8n workflow + wiring: [`integration/n8n/`](https://github.com/andrelair-platform/ktayl-iam/tree/main/integration/n8n).
+[`architecture/adr/000-index.md`](https://github.com/KanmegneTabouguie/ktayl-iam/blob/main/docs/architecture/adr/000-index.md);
+the n8n workflow + wiring: [`integration/n8n/`](https://github.com/KanmegneTabouguie/ktayl-iam/tree/main/integration/n8n).
 **Prod enablement** waits on adding the IAM-callback base-URL to the event (dev/prod routing).
 
 ## As-built — the console redesign (shadcn/ui, persona-gated, a11y-gated)
@@ -191,7 +191,7 @@ a role-aware app shell, **lifecycle-over-lists** (a request is a card with a sta
 people resolved to **name · matricule**, real states/toasts/confirm dialogs, and an **axe accessibility gate
 in CI** (RGAA / BC02). Authorization is by **capability flags** (`can('collaborators:manage')`), not a raw
 `isAdmin`, so an `IT Operator` split is a config change. Spec:
-[`frontend-redesign.md`](https://github.com/andrelair-platform/ktayl-iam/blob/main/docs/frontend-redesign.md).
+[`frontend-redesign.md`](https://github.com/KanmegneTabouguie/ktayl-iam/blob/main/docs/frontend-redesign.md).
 
 :::note OIDC session-login fix
 A `super.logIn()`-missing bug in `OidcAuthGuard` meant the token exchange succeeded but the session never

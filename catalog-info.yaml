@@ -17,14 +17,14 @@ metadata:
     - bare-metal
     - portfolio
   links:
-    - url: https://andrelair-platform.github.io/minicloud-platform-docs/
+    - url: https://kanmegnetabouguie.github.io/minicloud-platform-docs/
       title: Live docs (Docusaurus)
       icon: docs
-    - url: https://github.com/andrelair-platform
+    - url: https://github.com/KanmegneTabouguie
       title: GitHub organization
       icon: github
 spec:
-  owner: andrelair-platform
+  owner: KanmegneTabouguie
 ---
 apiVersion: backstage.io/v1alpha1
 kind: Component
@@ -35,21 +35,21 @@ metadata:
     phase-by-phase technical write-ups, decision records, and
     architectural diagrams. Auto-deploys to GitHub Pages on push to main.
   annotations:
-    backstage.io/source-location: url:https://github.com/andrelair-platform/minicloud-platform-docs
-    github.com/project-slug: andrelair-platform/minicloud-platform-docs
+    backstage.io/source-location: url:https://github.com/KanmegneTabouguie/minicloud-platform-docs
+    github.com/project-slug: KanmegneTabouguie/minicloud-platform-docs
   tags:
     - documentation
     - docusaurus
     - typescript
   links:
-    - url: https://andrelair-platform.github.io/minicloud-platform-docs/
+    - url: https://kanmegnetabouguie.github.io/minicloud-platform-docs/
       title: Live docs site
       icon: docs
-    - url: https://github.com/andrelair-platform/minicloud-platform-docs/actions
+    - url: https://github.com/KanmegneTabouguie/minicloud-platform-docs/actions
       title: CI runs
       icon: github
 spec:
   type: documentation
   lifecycle: production
-  owner: andrelair-platform
+  owner: KanmegneTabouguie
   system: minicloud-platform

@@ -9,7 +9,7 @@ description: "GitOps reconciles everything inside the cluster — but not the op
 
 ArgoCD reconciles everything *inside* my cluster: 95 applications, from Vault to the AI gateway, all declared in Git and continuously synced. But ArgoCD cannot format a disk, install `open-iscsi`, or fix a default route. There is a layer **below** GitOps — the operating system on each bare-metal node — and if that layer isn't codified, "reproducible infrastructure" is a half-truth.
 
-For the ktayl-solution information system, that layer is owned by one small repo: **[`minicloud-ansible`](https://github.com/andrelair-platform/minicloud-ansible)**. It's about 200 lines of task code across four roles, and it does exactly one job well: make the node OS prerequisites for a 6-node k3s cluster **reproducible and auditable**. This post is how I use it to operate the organisation's platform.
+For the ktayl-solution information system, that layer is owned by one small repo: **[`minicloud-ansible`](https://github.com/KanmegneTabouguie/minicloud-ansible)**. It's about 200 lines of task code across four roles, and it does exactly one job well: make the node OS prerequisites for a 6-node k3s cluster **reproducible and auditable**. This post is how I use it to operate the organisation's platform.
 
 {/* truncate */}
 
@@ -131,4 +131,4 @@ It's tempting to see 200 lines of Ansible next to 95 GitOps applications and cal
 
 GitOps gets the spotlight because it runs the applications the business sees. But the applications only run because, underneath them, every node is boringly, provably correct — and that's the job this little repo does for the organisation, every single time a node comes or goes.
 
-*The repo is public: [`andrelair-platform/minicloud-ansible`](https://github.com/andrelair-platform/minicloud-ansible).*
+*The repo is public: [`KanmegneTabouguie/minicloud-ansible`](https://github.com/KanmegneTabouguie/minicloud-ansible).*

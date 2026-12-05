@@ -85,4 +85,4 @@ S4 (payment) is wired identically and covered by the L2 integration + unit tests
 
 The gate **fails CLOSED**: if yente is down/stale, a screen returns **HOLD**, never a silent allow (NFR-SCR-02). Authority is **server-side**; every match that could block a bind/payment goes to **human review** (HITL) — the AI triage (S6) never auto-clears a true hit.
 
-Detailed design lives with the code: [`ktayl-compliance/docs`](https://github.com/andrelair-platform/ktayl-compliance) — ADR-001 (adopt-vs-build), the screening architecture (C4 + threat model + the gates), the SPEC (the S0→S6 slice plan). The module source is in [`ktayl-core`](https://github.com/andrelair-platform/ktayl-core) (`src/main/java/com/ktayl/core/screening`).
+Detailed design lives with the code: [`ktayl-compliance/docs`](https://github.com/andrelair-platform/ktayl-compliance) — ADR-001 (adopt-vs-build), the screening architecture (C4 + threat model + the gates), the SPEC (the S0→S6 slice plan). The module source is in [`ktayl-core`](https://github.com/KanmegneTabouguie/ktayl-core) (`src/main/java/com/ktayl/core/screening`).

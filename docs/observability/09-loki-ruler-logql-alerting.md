@@ -118,10 +118,10 @@ sources:
       releaseName: loki
       valueFiles:
         - $values/helm-values/loki-values.yaml
-  - repoURL: https://github.com/andrelair-platform/minicloud-gitops.git
+  - repoURL: https://github.com/KanmegneTabouguie/minicloud-gitops.git
     targetRevision: main
     ref: values          # provides $values alias for the first source
-  - repoURL: https://github.com/andrelair-platform/minicloud-gitops.git
+  - repoURL: https://github.com/KanmegneTabouguie/minicloud-gitops.git
     targetRevision: main
     path: manifests/loki  # deploys the loki-rules ConfigMap
 ```

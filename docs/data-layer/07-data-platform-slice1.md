@@ -17,10 +17,10 @@ ingest now reads `ktayl-core`; the code moved from `manifests/` to
 
 > Two-layer model: this is the **ktayl-solution IS** analytics platform, not Retrieva.
 >
-> **Detailed docs (the library):** [ktayl-data-platform docs site](https://andrelair-platform.github.io/ktayl-data-platform/) —
+> **Detailed docs (the library):** [ktayl-data-platform docs site](https://kanmegnetabouguie.github.io/ktayl-data-platform/) —
 > architecture, system design (C4 + NFRs + threat model), design patterns, and data model.
-> **Code** (dbt + ingest + Metabase provisioner): [`andrelair-platform/ktayl-data-platform`](https://github.com/andrelair-platform/ktayl-data-platform).
-> **Deployment** (k8s manifests, CronJobs, ArgoCD): [`minicloud-gitops/manifests/data-platform/`](https://github.com/andrelair-platform/minicloud-gitops/tree/main/manifests/data-platform)
+> **Code** (dbt + ingest + Metabase provisioner): [`KanmegneTabouguie/ktayl-data-platform`](https://github.com/KanmegneTabouguie/ktayl-data-platform).
+> **Deployment** (k8s manifests, CronJobs, ArgoCD): [`minicloud-gitops/manifests/data-platform/`](https://github.com/KanmegneTabouguie/minicloud-gitops/tree/main/manifests/data-platform)
 > — the CronJobs git-clone the code repo at runtime (deployment-vs-code separation). This page is the map.
 
 ## The doctrine (why light-first, why one slice)
@@ -74,9 +74,9 @@ kubectl exec -n data-platform dp-postgres-1 -- psql -U postgres -d analytics -c 
 ```
 
 Metabase is provisioned as code by the idempotent `metabase/provision_dashboard.py` in the
-[ktayl-data-platform repo](https://github.com/andrelair-platform/ktayl-data-platform); the access model
+[ktayl-data-platform repo](https://github.com/KanmegneTabouguie/ktayl-data-platform); the access model
 (Authentik forward-auth at the ingress) is covered on the
-[docs site](https://andrelair-platform.github.io/ktayl-data-platform/).
+[docs site](https://kanmegnetabouguie.github.io/ktayl-data-platform/).
 
 ## Gotchas + hardening TODOs
 

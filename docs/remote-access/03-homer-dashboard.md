@@ -339,7 +339,7 @@ This works for one-off local development. **Do NOT use it in production** — Ar
 
 ### Production method (Phase 12 onwards — GitOps-managed)
 
-Homer is one of the workloads managed by ArgoCD's app-of-apps pattern. Source-of-truth lives in `andrelair-platform/minicloud-gitops` at `manifests/homer/`. Two edits are needed for every tile change:
+Homer is one of the workloads managed by ArgoCD's app-of-apps pattern. Source-of-truth lives in `KanmegneTabouguie/minicloud-gitops` at `manifests/homer/`. Two edits are needed for every tile change:
 
 1. **Edit `manifests/homer/01-configmap.yaml`** — add/remove/modify the `services` block
 2. **Bump `manifests/homer/02-deployment.yaml`** — change the `config-checksum` annotation value (e.g. `v10-minio-tile` → `v11-github-tile`)

@@ -17,13 +17,13 @@ const config: Config = {
   // Set the production url of your site here.
   // Overridable by env so the same source builds for GitHub Pages (default) OR a self-hosted
   // target (e.g. the cluster at docs.devandre.sbs with DOCS_BASE_URL=/) — provider-independence.
-  url: process.env.DOCS_URL || 'https://andrelair-platform.github.io',
+  url: process.env.DOCS_URL || 'https://kanmegnetabouguie.github.io',
   // Set the /<baseUrl>/ pathname under which your site is served
   // For GitHub pages deployment, it is often '/<projectName>/'
   baseUrl: process.env.DOCS_BASE_URL || '/minicloud-platform-docs/',
 
   // GitHub pages deployment config.
-  organizationName: 'andrelair-platform',
+  organizationName: 'KanmegneTabouguie',
   projectName: 'minicloud-platform-docs',
   trailingSlash: false,
 
@@ -190,7 +190,7 @@ const config: Config = {
           items: [
             {label: 'Portfolio', href: 'https://www.devandre.sbs'},
             {label: 'Blog', to: '/blog'},
-            {label: 'GitHub', href: 'https://github.com/AndreLiar'},
+            {label: 'GitHub', href: 'https://github.com/KanmegneTabouguie'},
             {label: 'LinkedIn', href: 'https://www.linkedin.com/in/andre-kanmegne-dev'},
           ],
         },

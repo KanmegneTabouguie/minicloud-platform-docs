@@ -80,7 +80,7 @@ Every DB-owning repo now carries an **always-fresh ER doc committed under `docs/
 committed doc drifted** — so the docs can't lie. The ERDs below are generated from the **migrations**
 (the same source of truth as production), not hand-drawn. Each link opens the committed `README.md`, whose
 Mermaid ER diagram **renders natively on GitHub**. The standard is now enforced constitution:
-[`schema-erd.md`](https://github.com/andrelair-platform/minicloud-gitops/blob/main/.claude/rules/schema-erd.md).
+[`schema-erd.md`](https://github.com/KanmegneTabouguie/minicloud-gitops/blob/main/.claude/rules/schema-erd.md).
 
 This table is **auto-generated** by `scripts/gen-erd-index.py` (discovers every repo committing a
 `docs/data-model/`); a new DB repo appears here with no manual step. Do not hand-edit between the markers.
@@ -88,12 +88,12 @@ This table is **auto-generated** by `scripts/gen-erd-index.py` (discovers every 
 {/* ERD-INDEX:START */}
 | Repo | Migration toolchain | Tables | Committed ERD |
 |---|---|---:|---|
-| ktayl-claims | Flyway | 2 | [docs/data-model](https://github.com/andrelair-platform/ktayl-claims/blob/main/docs/data-model/README.md) |
-| ktayl-core | Flyway | 25 | [docs/data-model](https://github.com/andrelair-platform/ktayl-core/blob/main/docs/data-model/README.md) |
-| ktayl-iam | TypeORM | 10 | [backend/docs/data-model](https://github.com/andrelair-platform/ktayl-iam/blob/main/backend/docs/data-model/README.md) |
-| ktayl-underwriting | Alembic | 8 | [docs/data-model](https://github.com/andrelair-platform/ktayl-underwriting/blob/main/docs/data-model/README.md) |
-| retrieva-backend | Drizzle | 41 | [docs/data-model](https://github.com/andrelair-platform/retrieva-backend/blob/main/docs/data-model/README.md) |
-| ktayl-data-platform | **dbt (carve-out)** | — | [docs/data-model](https://github.com/andrelair-platform/ktayl-data-platform/blob/main/docs/data-model/README.md) — self-documented by committed dbt **model contracts** (`models/**/_*.yml`) + CI `dbt parse`; tbls is the wrong tool for a *derived* warehouse (not a migration-owned schema) |
+| ktayl-claims | Flyway | 2 | [docs/data-model](https://github.com/KanmegneTabouguie/ktayl-claims/blob/main/docs/data-model/README.md) |
+| ktayl-core | Flyway | 25 | [docs/data-model](https://github.com/KanmegneTabouguie/ktayl-core/blob/main/docs/data-model/README.md) |
+| ktayl-iam | TypeORM | 10 | [backend/docs/data-model](https://github.com/KanmegneTabouguie/ktayl-iam/blob/main/backend/docs/data-model/README.md) |
+| ktayl-underwriting | Alembic | 8 | [docs/data-model](https://github.com/KanmegneTabouguie/ktayl-underwriting/blob/main/docs/data-model/README.md) |
+| retrieva-backend | Drizzle | 41 | [docs/data-model](https://github.com/retrieva-app/retrieva-backend/blob/main/docs/data-model/README.md) |
+| ktayl-data-platform | **dbt (carve-out)** | — | [docs/data-model](https://github.com/KanmegneTabouguie/ktayl-data-platform/blob/main/docs/data-model/README.md) — self-documented by committed dbt **model contracts** (`models/**/_*.yml`) + CI `dbt parse`; tbls is the wrong tool for a *derived* warehouse (not a migration-owned schema) |
 {/* ERD-INDEX:END */}
 
 **Two generation modes** (both committed, both drift-gated):

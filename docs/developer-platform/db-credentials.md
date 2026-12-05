@@ -9,7 +9,7 @@ sidebar_label: 🔑 DB credentials
 :::note Verified against the live cluster (2026-11-21)
 The companion to the [DBeaver DB cockpit](/platform/developer-platform/dbeaver-db-access): that page is
 *how you connect*; this one is *where the password comes from*. The **discipline** behind it is the
-auto-loaded rule [`db-credentials.md`](https://github.com/andrelair-platform/minicloud-gitops/blob/main/.claude/rules/db-credentials.md).
+auto-loaded rule [`db-credentials.md`](https://github.com/KanmegneTabouguie/minicloud-gitops/blob/main/.claude/rules/db-credentials.md).
 :::
 
 Credentials live in **three places, by role** — never conflate them.
@@ -52,7 +52,7 @@ needs no human key.
   password, then `managed.roles` + a `-role` ExternalSecret wired (no-outage: CNPG re-applied the identical
   value). **Every CNPG cluster on the platform now sources its credential from Vault.**
 
-Full rule (authoritative): [`db-credentials.md`](https://github.com/andrelair-platform/minicloud-gitops/blob/main/.claude/rules/db-credentials.md).
+Full rule (authoritative): [`db-credentials.md`](https://github.com/KanmegneTabouguie/minicloud-gitops/blob/main/.claude/rules/db-credentials.md).
 
 ## Retrieve any DB password (works in every case — reads the runtime Secret)
 ```bash
@@ -89,4 +89,4 @@ Recovering only `litellm` to yesterday means restoring the cluster to a **tempor
 extracting the `litellm` DB. So: consolidate low-risk apps as **DB + role per app on a shared CNPG cluster**
 (with per-role connection limits); keep **Authentik** and **Vaultwarden** on **dedicated** clusters (their
 outage/recovery must be independent). The authoritative decision rule + per-workload table:
-[`datastore-selection.md`](https://github.com/andrelair-platform/minicloud-gitops/blob/main/.claude/rules/datastore-selection.md).
+[`datastore-selection.md`](https://github.com/KanmegneTabouguie/minicloud-gitops/blob/main/.claude/rules/datastore-selection.md).

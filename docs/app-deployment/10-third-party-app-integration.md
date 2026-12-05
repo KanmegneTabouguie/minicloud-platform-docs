@@ -72,7 +72,7 @@ as operating a populated business process, and this catalog says which is which.
 | App | What I did | Custom code? | Evidence |
 |---|---|---|---|
 | **LiteLLM** | Deployed as the **AI gateway**; configured multi-provider routing, virtual keys, department budgets, Presidio PII/DLP pre-call hook, Prometheus cost metrics | — | `apps/workloads/litellm.yaml`, `litellm-manifests.yaml` |
-| **Open WebUI** | Deployed; **Authentik OIDC**; RAG chat | ✅ **[`minicloud-open-webui`](https://github.com/andrelair-platform/minicloud-open-webui)** — CA cert + **French BM25** preprocessor | `apps/workloads/open-webui.yaml` |
+| **Open WebUI** | Deployed; **Authentik OIDC**; RAG chat | ✅ **[`minicloud-open-webui`](https://github.com/KanmegneTabouguie/minicloud-open-webui)** — CA cert + **French BM25** preprocessor | `apps/workloads/open-webui.yaml` |
 | **Langfuse** | Deployed; **Authentik OIDC**; ClickHouse + Valkey analytics backend; traces every LLM call | — | `apps/workloads/langfuse.yaml`, `helm-values/…/langfuse-values.yaml` |
 | **Flowise / MLflow / Qdrant** | Deployed; visual LLM flows / experiment tracking / vector store for RAG | — | `ai` namespace manifests |
 
@@ -85,7 +85,7 @@ as operating a populated business process, and this catalog says which is which.
 | **Harbor** | Deployed; proxy-cache mirrors (docker/ghcr/quay/k8s) + tag-retention + scheduled GC; Trivy scanning | — | `apps/platform/harbor.yaml`, `helm-values/…/harbor-values.yaml` |
 | **Grafana + Prometheus** | Deployed (kube-prometheus-stack); **Authentik OIDC**; custom dashboards (LiteLLM cost, cert expiry, backup DR) | — | `apps/platform/kube-prometheus-stack.yaml` |
 | **Loki · Tempo · OTel** | Deployed; logs/traces pipeline; OTTL transforms; Alertmanager routing | — | `apps/platform/{loki,tempo,otelcol}.yaml` |
-| **Backstage** | Deployed; developer portal | ✅ **[`minicloud-backstage`](https://github.com/andrelair-platform/minicloud-backstage)** — custom image, K8s/ArgoCD/TechDocs/Grafana plugins, Software Templates | `apps/workloads/backstage.yaml` |
+| **Backstage** | Deployed; developer portal | ✅ **[`minicloud-backstage`](https://github.com/KanmegneTabouguie/minicloud-backstage)** — custom image, K8s/ArgoCD/TechDocs/Grafana plugins, Software Templates | `apps/workloads/backstage.yaml` |
 | **Vaultwarden** | Deployed (Timshel fork for the SSO button); **Authentik SSO**; human credential store | — | `apps/workloads/vaultwarden.yaml` |
 | **ArgoCD · cert-manager · ESO · Cilium · Gatekeeper · Falco · KEDA · NATS · Velero · Kargo** | Deployed + configured the GitOps, security, networking, autoscaling, messaging and backup control plane the whole fleet depends on | — | `apps/platform/*.yaml` |
 
@@ -98,10 +98,10 @@ fleet a portfolio artifact isn't the software — it's that **every app was take
 chart to a GitOps-delivered, SSO-gated, secrets-managed, TLS-terminated, network-isolated, backed-up
 service**, and a handful were **extended with real custom code** in their own repos
 ([`minicloud-erpnext`](https://github.com/andrelair-platform/minicloud-erpnext),
-[`minicloud-open-webui`](https://github.com/andrelair-platform/minicloud-open-webui),
+[`minicloud-open-webui`](https://github.com/KanmegneTabouguie/minicloud-open-webui),
 [`minicloud-onlyoffice`](https://github.com/andrelair-platform/minicloud-onlyoffice),
-[`minicloud-backstage`](https://github.com/andrelair-platform/minicloud-backstage),
+[`minicloud-backstage`](https://github.com/KanmegneTabouguie/minicloud-backstage),
 [`minicloud-plane`](https://github.com/andrelair-platform/minicloud-plane)). The version-controlled
 proof of the deployment + integration work lives in
-**[`minicloud-gitops`](https://github.com/andrelair-platform/minicloud-gitops)** (`apps/`, `helm-values/`,
+**[`minicloud-gitops`](https://github.com/KanmegneTabouguie/minicloud-gitops)** (`apps/`, `helm-values/`,
 `services/`).
