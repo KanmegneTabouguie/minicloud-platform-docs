@@ -17,10 +17,10 @@ const config: Config = {
   // Set the production url of your site here.
   // Overridable by env so the same source builds for GitHub Pages (default) OR a self-hosted
   // target (e.g. the cluster at docs.devandre.sbs with DOCS_BASE_URL=/) — provider-independence.
-  url: process.env.DOCS_URL || 'https://kanmegnetabouguie.github.io',
+  url: process.env.DOCS_URL || 'https://docs.devandre.sbs',
   // Set the /<baseUrl>/ pathname under which your site is served
   // For GitHub pages deployment, it is often '/<projectName>/'
-  baseUrl: process.env.DOCS_BASE_URL || '/minicloud-platform-docs/',
+  baseUrl: process.env.DOCS_BASE_URL || '/',
 
   // GitHub pages deployment config.
   organizationName: 'KanmegneTabouguie',
