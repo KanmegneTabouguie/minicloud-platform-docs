@@ -10,7 +10,7 @@ sidebar_position: 8
 The dev→**Harbor** / prod→**ghcr** *hybrid registry* described below is **retired**. **ghcr.io is now the
 single registry for dev AND prod.** Harbor was fully torn down (ArgoCD app removed, 48 Gi PVCs reclaimed,
 all 6 nodes cut off its pull-through proxy, `HARBOR_*` org secrets deleted), and the fleet CI was migrated
-to push **only** to `ghcr.io/andrelair-platform/<repo>:<sha>` (keyless cosign + SBOM; no Tailscale/CA/Harbor
+to push **only** to `ghcr.io/KanmegneTabouguie/<repo>:<sha>` (keyless cosign + SBOM; no Tailscale/CA/Harbor
 steps). The "Harbor" mentions on this and the other roadmap pages are **historical build-journey context**.
 Current rule of record: `minicloud-gitops/.claude/rules/gitops.md` *Container registry — ghcr.io ONLY*.
 :::
@@ -23,12 +23,12 @@ The deliverable of this phase is **the pipeline**, not a particular tool.
 The pipeline is:
 
 ```text
-push to andrelair-platform/platform-demo
+push to KanmegneTabouguie/platform-demo
     │
     ▼
 GitHub Actions
     │  go test ./...
-    │  buildx → push to ghcr.io/andrelair-platform/platform-demo:<git-sha>
+    │  buildx → push to ghcr.io/KanmegneTabouguie/platform-demo:<git-sha>
     │  GitHub Contents API → bump image tag in
     │     KanmegneTabouguie/minicloud-gitops/manifests/platform-demo/00-deployment.yaml
     ▼
@@ -50,7 +50,7 @@ live `/version` response **within ~3 minutes**.
 The original 22-phase plan called for installing **GitLab** as a self-hosted
 Git+CI host. We **deliberately deferred that** for two reasons:
 
-1. **GitHub already exists and works.** The `andrelair-platform` org hosts
+1. **GitHub already exists and works.** The `KanmegneTabouguie` org hosts
    five repos (docs, ansible, opentofu, gitops, platform-demo). GitHub
    Actions runs free CI on public repos. Adding a second Git host adds
    sync burden and provides nothing GitHub doesn't already do better.
@@ -81,7 +81,7 @@ public-facing registries.
 
 `ghcr.io` is the natural fit when source code lives in a GitHub org:
 
-* Image namespace mirrors the repo namespace (`ghcr.io/andrelair-platform/platform-demo`)
+* Image namespace mirrors the repo namespace (`ghcr.io/KanmegneTabouguie/platform-demo`)
 * The default workflow `GITHUB_TOKEN` can push to ghcr.io for the same
   repo's package — no additional credentials needed for image push
 * Free, unlimited public images
@@ -94,9 +94,9 @@ public-facing registries.
 
 | Component | Source | Deployed to |
 |---|---|---|
-| **`platform-demo` Go service** | New repo `andrelair-platform/platform-demo` | `gitops-demo` namespace, hostname `platform-demo.10.0.0.200.nip.io` |
+| **`platform-demo` Go service** | New repo `KanmegneTabouguie/platform-demo` | `gitops-demo` namespace, hostname `platform-demo.10.0.0.200.nip.io` |
 | **CI workflow** | `.github/workflows/ci.yml` in platform-demo repo | runs on every push to `main` |
-| **Image** | Built from `Containerfile` (multi-stage, distroless static) | `ghcr.io/andrelair-platform/platform-demo:<sha>` |
+| **Image** | Built from `Containerfile` (multi-stage, distroless static) | `ghcr.io/KanmegneTabouguie/platform-demo:<sha>` |
 | **Bootstrap manifests** | `manifests/platform-demo/` in `minicloud-gitops` | bootstrap with `ghcr.io/stefanprodan/podinfo:6.11.2` until first CI run replaces it |
 | **Pull credentials** | `kubernetes.io/dockerconfigjson` Secret named `ghcr-pull` in `gitops-demo` ns | created out-of-band; never lives in git |
 
@@ -224,7 +224,7 @@ also contains the workflow's GITHUB_TOKEN.
 
 ## Authentication setup (the painful part)
 
-The `andrelair-platform` org has restrictive defaults that surfaced two
+The `KanmegneTabouguie` org has restrictive defaults that surfaced two
 real production-grade problems:
 
 ### Problem 1 — Org policy blocks deploy keys, fine-grained PATs, and public ghcr packages
@@ -291,7 +291,7 @@ spec:
         - name: ghcr-pull
       containers:
         - name: platform-demo
-          image: ghcr.io/andrelair-platform/platform-demo:<sha>
+          image: ghcr.io/KanmegneTabouguie/platform-demo:<sha>
 ```
 
 The Secret is created **out-of-band** via `kubectl` and never lives in git.
@@ -336,9 +336,9 @@ $ curl -s http://platform-demo.10.0.0.200.nip.io/ | jq
 ## Done When
 
 ```text
-✔ andrelair-platform/platform-demo repo exists with Go source + Containerfile + workflow
+✔ KanmegneTabouguie/platform-demo repo exists with Go source + Containerfile + workflow
 ✔ CI green: test → build-and-push → bump-gitops all pass on main
-✔ ghcr.io/andrelair-platform/platform-demo:<sha> exists for the latest commit
+✔ ghcr.io/KanmegneTabouguie/platform-demo:<sha> exists for the latest commit
 ✔ minicloud-gitops/manifests/platform-demo/00-deployment.yaml shows the latest sha
 ✔ ArgoCD Application platform-demo is Synced + Healthy
 ✔ http://platform-demo.10.0.0.200.nip.io/ returns JSON with the same sha

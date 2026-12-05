@@ -80,7 +80,7 @@ What ArgoCD's **repo-server** does with that, step by step:
 1. **Checkout** `minicloud-gitops@main` and read the chart at `path:`. It sees `Chart.yaml` → this is a
    Helm source.
 2. **Resolve the dependency.** The wrapper `dependencies:` on the shared library chart
-   `minicloud-app-deployment` (`repository: oci://ghcr.io/andrelair-platform`, version-pinned). The
+   `minicloud-app-deployment` (`repository: oci://ghcr.io/KanmegneTabouguie`, version-pinned). The
    repo-server runs **`helm dependency build`**, which reads the **committed `Chart.lock`** and pulls that
    exact library version from the **ghcr OCI registry**. That registry is authenticated by a registered
    ArgoCD repo credential (`ghcr-oci-repo`, `type: helm`, `enableOCI: true`, delivered by ESO from Vault)

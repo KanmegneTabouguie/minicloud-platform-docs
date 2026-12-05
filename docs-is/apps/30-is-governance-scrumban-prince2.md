@@ -107,7 +107,7 @@ All IS delivery work lives in GitHub. GitHub Projects is not a separate tool —
 | No separate login for engineers | Same GitHub account — zero context switch |
 | 162+ backlog issues already there | GitHub Projects activated on top of existing `platform-backlog` repo — no migration |
 
-**Project:** `andrelair-platform/platform-backlog` → [minicloud platform roadmap](https://github.com/orgs/andrelair-platform/projects/1)
+**Project:** `KanmegneTabouguie/platform-backlog` → [minicloud platform roadmap](https://github.com/orgs/andrelair-platform/projects/1)
 
 #### GitHub Projects Field Configuration
 

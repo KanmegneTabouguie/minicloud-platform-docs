@@ -1,6 +1,6 @@
 # minicloud Copilot
 
-**EPIC:** [#260](https://github.com/andrelair-platform/platform-backlog/issues/260) · **Status:** 📋 Backlog (5 connectors) · **Sprint:** TBD
+**EPIC:** [#260](https://github.com/KanmegneTabouguie/platform-backlog/issues/260) · **Status:** 📋 Backlog (5 connectors) · **Sprint:** TBD
 
 minicloud Copilot is the self-hosted equivalent of Microsoft 365 Copilot. Every data source and AI component already exists on the platform — these 5 connectors wire them together so that AI assistance is embedded in the daily tools employees already use (email, chat, meetings, documents, search).
 
@@ -49,7 +49,7 @@ All connectors write to the same Qdrant instance. Open WebUI becomes the unified
 
 ---
 
-## Connector 1 — Email AI ([#261](https://github.com/andrelair-platform/platform-backlog/issues/261))
+## Connector 1 — Email AI ([#261](https://github.com/KanmegneTabouguie/platform-backlog/issues/261))
 
 **Stalwart IMAP → n8n → LiteLLM → Matrix + ERPNext + SMTP**
 
@@ -67,7 +67,7 @@ All connectors write to the same Qdrant instance. Open WebUI becomes the unified
 
 ---
 
-## Connector 2 — Meeting Notes ([#262](https://github.com/andrelair-platform/platform-backlog/issues/262))
+## Connector 2 — Meeting Notes ([#262](https://github.com/KanmegneTabouguie/platform-backlog/issues/262))
 
 **Jitsi → Whisper → LiteLLM → Nextcloud + Matrix**
 
@@ -84,7 +84,7 @@ All connectors write to the same Qdrant instance. Open WebUI becomes the unified
 
 ---
 
-## Connector 3 — Document Grounding ([#263](https://github.com/andrelair-platform/platform-backlog/issues/263))
+## Connector 3 — Document Grounding ([#263](https://github.com/KanmegneTabouguie/platform-backlog/issues/263))
 
 **Nextcloud webhook → markitdown-proxy → rag-ingest → Qdrant**
 
@@ -103,7 +103,7 @@ This is the fastest connector to ship — no new containers, just wiring existin
 
 ---
 
-## Connector 4 — Chat AI Assistant ([#264](https://github.com/andrelair-platform/platform-backlog/issues/264))
+## Connector 4 — Chat AI Assistant ([#264](https://github.com/KanmegneTabouguie/platform-backlog/issues/264))
 
 **Matrix @ai bot → LiteLLM → Element Web**
 
@@ -120,7 +120,7 @@ For document questions (message contains `?` + policy keywords) → RAG lookup f
 
 ---
 
-## Connector 5 — Enterprise Search UI ([#265](https://github.com/andrelair-platform/platform-backlog/issues/265))
+## Connector 5 — Enterprise Search UI ([#265](https://github.com/KanmegneTabouguie/platform-backlog/issues/265))
 
 **Open WebUI + Qdrant → unified search across all 4 data sources**
 

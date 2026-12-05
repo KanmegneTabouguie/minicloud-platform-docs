@@ -28,7 +28,7 @@ A service's deployment is just "configure the library + add your few extras."
 
 ```text
 minicloud-gitops/services/<svc>/helm/
-├── Chart.yaml           ← dependencies: [minicloud-app-deployment <ver>, repository: oci://ghcr.io/andrelair-platform]
+├── Chart.yaml           ← dependencies: [minicloud-app-deployment <ver>, repository: oci://ghcr.io/KanmegneTabouguie]
 ├── Chart.lock           ← COMMIT it (ArgoCD's repo-server runs `helm dependency build` from it)
 ├── .helmignore          ← must NOT list charts/ (would break the render); charts/ is gitignored instead
 ├── values.yaml          ← config under `minicloud-app-deployment:` (image, ports, env, resources, probes) + wrapper-local keys

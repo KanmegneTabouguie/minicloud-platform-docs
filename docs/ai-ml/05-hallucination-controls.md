@@ -195,7 +195,7 @@ r"(couvert|garanti|exclu)\s+(jusqu|à hauteur|pour)"   # coverage assertions
 | No specific claim | No citation check (not needed) |
 | Department not in high-stakes list | Hook skipped entirely |
 
-The citation check is **non-blocking** — it never rejects a response. It surfaces the trace for human review so domain experts can verify the claim and, if wrong, add the correct version to the Langfuse golden dataset (see issue [#43](https://github.com/andrelair-platform/platform-backlog/issues/43) — evaluation framework).
+The citation check is **non-blocking** — it never rejects a response. It surfaces the trace for human review so domain experts can verify the claim and, if wrong, add the correct version to the Langfuse golden dataset (see issue [#43](https://github.com/KanmegneTabouguie/platform-backlog/issues/43) — evaluation framework).
 
 ### Self-evaluation confidence
 

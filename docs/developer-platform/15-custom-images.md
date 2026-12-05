@@ -230,7 +230,7 @@ app and AI-enabling an app are decoupled.**
 
 | Image | Repo | Harbor tag pattern | Why patched |
 |---|---|---|---|
-| `postgresql-noavx512` | [minicloud-postgresql-noavx512](https://github.com/andrelair-platform/minicloud-postgresql-noavx512) | `library/postgresql-noavx512:<version>-noavx512` | pgvector 0.8.4 AVX-512 SIGILL on i7-8565U/i7-10510U |
+| `postgresql-noavx512` | [minicloud-postgresql-noavx512](https://github.com/KanmegneTabouguie/minicloud-postgresql-noavx512) | `library/postgresql-noavx512:<version>-noavx512` | pgvector 0.8.4 AVX-512 SIGILL on i7-8565U/i7-10510U |
 | `litellm-custom` | [minicloud-litellm-custom](https://github.com/KanmegneTabouguie/minicloud-litellm-custom) | `library/litellm:<version>` | Prisma non-root fix + libatomic + google-generativeai |
 | `backstage` | [minicloud-backstage](https://github.com/KanmegneTabouguie/minicloud-backstage) | `library/backstage:<sha>-amd64` | Custom plugins + Authentik OIDC wiring |
 
@@ -504,7 +504,7 @@ If the patch fails, update the file path in the ConfigMap.
 
 ## Adding a new custom image
 
-1. Create a new repo under `andrelair-platform/minicloud-<name>`.
+1. Create a new repo under `KanmegneTabouguie/minicloud-<name>`.
 2. Add `Dockerfile` + source code + `.github/workflows/ci.yml` (copy
    the pattern from any of the four repos above).
 3. Set the four required secrets on the new repo.

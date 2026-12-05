@@ -8,7 +8,7 @@ sidebar_label: 🐳 Docker course
 
 :::note Map, not library
 This page is the **pointer**. The full course + knowledge base lives in its own repo
-(**[`andrelair-platform/ktayl-docker-course`](https://github.com/andrelair-platform/ktayl-docker-course)**)
+(**[`KanmegneTabouguie/ktayl-docker-course`](https://github.com/KanmegneTabouguie/ktayl-docker-course)**)
 — per `documentation.md` (the org site is a map; detailed libraries live in their own repo).
 :::
 
@@ -37,7 +37,7 @@ promotion*), **Gatekeeper** admission (non-root / allowed-registries / NET_RAW),
 Trivy** supply chain. A reader finishes able to reason about any service here: why it's containerised, how
 its image is built, where it lives, how it reaches prod, how it's secured, and how Kubernetes runs it.
 
-→ **Start:** [the repo README](https://github.com/andrelair-platform/ktayl-docker-course#readme) → Module 0.
+→ **Start:** [the repo README](https://github.com/KanmegneTabouguie/ktayl-docker-course#readme) → Module 0.
 
 :::info Simulation
 `ktayl-solution` is a fictional insurer used as an engineering laboratory; the course uses synthetic data

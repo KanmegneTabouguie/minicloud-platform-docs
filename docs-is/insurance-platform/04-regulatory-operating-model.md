@@ -35,7 +35,7 @@ evidence accrues to a **control library** owned by Regulatory & Compliance (#15)
 
 | Artifact | What it is | Where |
 |---|---|---|
-| **Obligations Register** | the authoritative map — every framework × owner/systems/data/controls/ACPR-EIOPA ref/**applicability caveat**/status | [`ktayl-compliance/docs/obligations-register.md`](https://github.com/andrelair-platform/ktayl-compliance/blob/main/docs/obligations-register.md) (epic RC-05) |
+| **Obligations Register** | the authoritative map — every framework × owner/systems/data/controls/ACPR-EIOPA ref/**applicability caveat**/status | [`ktayl-compliance/docs/obligations-register.md`](https://github.com/KanmegneTabouguie/ktayl-compliance/blob/main/docs/obligations-register.md) (epic RC-05) |
 | **AI-Act Gate** | classify every AI use case by risk tier → proportionate controls, at design time | [AI Act Gate](/platform/ai-ml/ai-act-gate) |
 
 ## Framework → domain ownership (who owns / consumes what)

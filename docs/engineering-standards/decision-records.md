@@ -32,9 +32,9 @@ from the filename — **click through for the authoritative content**, which alw
 |  | Brief | [`docs/brief.md`](https://github.com/KanmegneTabouguie/ktayl-claims/blob/main/docs/brief.md) |
 |  | Clm V1 Sprint Plan | [`docs/clm-v1-sprint-plan.md`](https://github.com/KanmegneTabouguie/ktayl-claims/blob/main/docs/clm-v1-sprint-plan.md) |
 |  | Prd | [`docs/prd.md`](https://github.com/KanmegneTabouguie/ktayl-claims/blob/main/docs/prd.md) |
-| **ktayl-compliance** | Adr 001 Aml Sanctions Screening Build Approach | [`docs/architecture/adr/ADR-001-aml-sanctions-screening-build-approach.md`](https://github.com/andrelair-platform/ktayl-compliance/blob/main/docs/architecture/adr/ADR-001-aml-sanctions-screening-build-approach.md) |
-|  | Obligations Register | [`docs/obligations-register.md`](https://github.com/andrelair-platform/ktayl-compliance/blob/main/docs/obligations-register.md) |
-|  | Resilience Testing Programme | [`docs/resilience-testing-programme.md`](https://github.com/andrelair-platform/ktayl-compliance/blob/main/docs/resilience-testing-programme.md) |
+| **ktayl-compliance** | Adr 001 Aml Sanctions Screening Build Approach | [`docs/architecture/adr/ADR-001-aml-sanctions-screening-build-approach.md`](https://github.com/KanmegneTabouguie/ktayl-compliance/blob/main/docs/architecture/adr/ADR-001-aml-sanctions-screening-build-approach.md) |
+|  | Obligations Register | [`docs/obligations-register.md`](https://github.com/KanmegneTabouguie/ktayl-compliance/blob/main/docs/obligations-register.md) |
+|  | Resilience Testing Programme | [`docs/resilience-testing-programme.md`](https://github.com/KanmegneTabouguie/ktayl-compliance/blob/main/docs/resilience-testing-programme.md) |
 | **ktayl-core** | Architecture | [`docs/architecture.md`](https://github.com/KanmegneTabouguie/ktayl-core/blob/main/docs/architecture.md) |
 |  | Adr 001 Stack Spring Modulith | [`docs/architecture/adr/ADR-001-stack-spring-modulith.md`](https://github.com/KanmegneTabouguie/ktayl-core/blob/main/docs/architecture/adr/ADR-001-stack-spring-modulith.md) |
 |  | Adr 002 Payment Psp Stripe Sepa | [`docs/architecture/adr/ADR-002-payment-psp-stripe-sepa.md`](https://github.com/KanmegneTabouguie/ktayl-core/blob/main/docs/architecture/adr/ADR-002-payment-psp-stripe-sepa.md) |
@@ -75,10 +75,10 @@ from the filename — **click through for the authoritative content**, which alw
 |  | Adr 015 Dataops Monitoring Alerting Now Dq Framework On Trigger | [`docs/architecture/adr/ADR-015-dataops-monitoring-alerting-now-dq-framework-on-trigger.md`](https://github.com/KanmegneTabouguie/ktayl-data-platform/blob/main/docs/architecture/adr/ADR-015-dataops-monitoring-alerting-now-dq-framework-on-trigger.md) |
 |  | Data Catalog | [`docs/data-catalog.md`](https://github.com/KanmegneTabouguie/ktayl-data-platform/blob/main/docs/data-catalog.md) |
 |  | Prd | [`docs/prd.md`](https://github.com/KanmegneTabouguie/ktayl-data-platform/blob/main/docs/prd.md) |
-| **ktayl-dms** | Adr 001 Dms Role And Optimised Build | [`docs/architecture/adr/ADR-001-dms-role-and-optimised-build.md`](https://github.com/andrelair-platform/ktayl-dms/blob/main/docs/architecture/adr/ADR-001-dms-role-and-optimised-build.md) |
-|  | Adr 002 Ocr Engine Indra | [`docs/architecture/adr/ADR-002-ocr-engine-indra.md`](https://github.com/andrelair-platform/ktayl-dms/blob/main/docs/architecture/adr/ADR-002-ocr-engine-indra.md) |
-|  | Esign Flow | [`docs/esign-flow.md`](https://github.com/andrelair-platform/ktayl-dms/blob/main/docs/esign-flow.md) |
-|  | Retention Policy | [`docs/retention-policy.md`](https://github.com/andrelair-platform/ktayl-dms/blob/main/docs/retention-policy.md) |
+| **ktayl-dms** | Adr 001 Dms Role And Optimised Build | [`docs/architecture/adr/ADR-001-dms-role-and-optimised-build.md`](https://github.com/KanmegneTabouguie/ktayl-dms/blob/main/docs/architecture/adr/ADR-001-dms-role-and-optimised-build.md) |
+|  | Adr 002 Ocr Engine Indra | [`docs/architecture/adr/ADR-002-ocr-engine-indra.md`](https://github.com/KanmegneTabouguie/ktayl-dms/blob/main/docs/architecture/adr/ADR-002-ocr-engine-indra.md) |
+|  | Esign Flow | [`docs/esign-flow.md`](https://github.com/KanmegneTabouguie/ktayl-dms/blob/main/docs/esign-flow.md) |
+|  | Retention Policy | [`docs/retention-policy.md`](https://github.com/KanmegneTabouguie/ktayl-dms/blob/main/docs/retention-policy.md) |
 | **ktayl-iam** | Access Role Model | [`docs/access-role-model.md`](https://github.com/KanmegneTabouguie/ktayl-iam/blob/main/docs/access-role-model.md) |
 |  | App Authz Bindings | [`docs/app-authz-bindings.md`](https://github.com/KanmegneTabouguie/ktayl-iam/blob/main/docs/app-authz-bindings.md) |
 |  | Index | [`docs/architecture/adr/000-index.md`](https://github.com/KanmegneTabouguie/ktayl-iam/blob/main/docs/architecture/adr/000-index.md) |
@@ -92,13 +92,13 @@ from the filename — **click through for the authoritative content**, which alw
 |  | Iga V3 Lifecycle Sprint Plan | [`docs/iga-v3-lifecycle-sprint-plan.md`](https://github.com/KanmegneTabouguie/ktayl-iam/blob/main/docs/iga-v3-lifecycle-sprint-plan.md) |
 |  | Operation Authorization Model | [`docs/operation-authorization-model.md`](https://github.com/KanmegneTabouguie/ktayl-iam/blob/main/docs/operation-authorization-model.md) |
 |  | Prd | [`docs/prd.md`](https://github.com/KanmegneTabouguie/ktayl-iam/blob/main/docs/prd.md) |
-| **ktayl-integration** | Adr 0001 Api Management Strategy | [`docs/architecture/adr/ADR-0001-api-management-strategy.md`](https://github.com/andrelair-platform/ktayl-integration/blob/main/docs/architecture/adr/ADR-0001-api-management-strategy.md) |
-|  | Legacy Wrapper Initiative Spec | [`docs/legacy-wrapper-initiative-spec.md`](https://github.com/andrelair-platform/ktayl-integration/blob/main/docs/legacy-wrapper-initiative-spec.md) |
-| **ktayl-itsm** | Index | [`docs/architecture/adr/000-index.md`](https://github.com/andrelair-platform/ktayl-itsm/blob/main/docs/architecture/adr/000-index.md) |
-|  | Brief | [`docs/brief.md`](https://github.com/andrelair-platform/ktayl-itsm/blob/main/docs/brief.md) |
-|  | Deployment Architecture | [`docs/deployment-architecture.md`](https://github.com/andrelair-platform/ktayl-itsm/blob/main/docs/deployment-architecture.md) |
-|  | Itsm V1 Sprint Plan | [`docs/itsm-v1-sprint-plan.md`](https://github.com/andrelair-platform/ktayl-itsm/blob/main/docs/itsm-v1-sprint-plan.md) |
-|  | Prd | [`docs/prd.md`](https://github.com/andrelair-platform/ktayl-itsm/blob/main/docs/prd.md) |
+| **ktayl-integration** | Adr 0001 Api Management Strategy | [`docs/architecture/adr/ADR-0001-api-management-strategy.md`](https://github.com/KanmegneTabouguie/ktayl-integration/blob/main/docs/architecture/adr/ADR-0001-api-management-strategy.md) |
+|  | Legacy Wrapper Initiative Spec | [`docs/legacy-wrapper-initiative-spec.md`](https://github.com/KanmegneTabouguie/ktayl-integration/blob/main/docs/legacy-wrapper-initiative-spec.md) |
+| **ktayl-itsm** | Index | [`docs/architecture/adr/000-index.md`](https://github.com/KanmegneTabouguie/ktayl-itsm/blob/main/docs/architecture/adr/000-index.md) |
+|  | Brief | [`docs/brief.md`](https://github.com/KanmegneTabouguie/ktayl-itsm/blob/main/docs/brief.md) |
+|  | Deployment Architecture | [`docs/deployment-architecture.md`](https://github.com/KanmegneTabouguie/ktayl-itsm/blob/main/docs/deployment-architecture.md) |
+|  | Itsm V1 Sprint Plan | [`docs/itsm-v1-sprint-plan.md`](https://github.com/KanmegneTabouguie/ktayl-itsm/blob/main/docs/itsm-v1-sprint-plan.md) |
+|  | Prd | [`docs/prd.md`](https://github.com/KanmegneTabouguie/ktayl-itsm/blob/main/docs/prd.md) |
 | **ktayl-underwriting** | Index | [`docs/architecture/adr/000-index.md`](https://github.com/KanmegneTabouguie/ktayl-underwriting/blob/main/docs/architecture/adr/000-index.md) |
 |  | Brief | [`docs/brief.md`](https://github.com/KanmegneTabouguie/ktayl-underwriting/blob/main/docs/brief.md) |
 |  | Fde Underwriting Playbook | [`docs/fde-underwriting-playbook.md`](https://github.com/KanmegneTabouguie/ktayl-underwriting/blob/main/docs/fde-underwriting-playbook.md) |
@@ -107,13 +107,13 @@ from the filename — **click through for the authoritative content**, which alw
 | **minicloud-backstage** | Architecture | [`docs/architecture.md`](https://github.com/KanmegneTabouguie/minicloud-backstage/blob/main/docs/architecture.md) |
 |  | Ci | [`docs/ci.md`](https://github.com/KanmegneTabouguie/minicloud-backstage/blob/main/docs/ci.md) |
 |  | Plugins | [`docs/plugins.md`](https://github.com/KanmegneTabouguie/minicloud-backstage/blob/main/docs/plugins.md) |
-| **minicloud-cloud** | Adr 0001 Oci Dr Second Failure Domain | [`docs/adr-0001-oci-dr-second-failure-domain.md`](https://github.com/andrelair-platform/minicloud-cloud/blob/main/docs/adr-0001-oci-dr-second-failure-domain.md) |
-|  | Adr 0002 External Heartbeat Status Page | [`docs/adr-0002-external-heartbeat-status-page.md`](https://github.com/andrelair-platform/minicloud-cloud/blob/main/docs/adr-0002-external-heartbeat-status-page.md) |
-|  | Runbook Data Lake Phase1 | [`docs/runbook-data-lake-phase1.md`](https://github.com/andrelair-platform/minicloud-cloud/blob/main/docs/runbook-data-lake-phase1.md) |
-| **minicloud-erpnext** | Catalog | [`docs/catalog.md`](https://github.com/andrelair-platform/minicloud-erpnext/blob/main/docs/catalog.md) |
-|  | Facturx | [`docs/facturx.md`](https://github.com/andrelair-platform/minicloud-erpnext/blob/main/docs/facturx.md) |
-|  | Hr Workflows Initiative | [`docs/hr-workflows-initiative.md`](https://github.com/andrelair-platform/minicloud-erpnext/blob/main/docs/hr-workflows-initiative.md) |
-|  | Ops | [`docs/ops.md`](https://github.com/andrelair-platform/minicloud-erpnext/blob/main/docs/ops.md) |
+| **minicloud-cloud** | Adr 0001 Oci Dr Second Failure Domain | [`docs/adr-0001-oci-dr-second-failure-domain.md`](https://github.com/KanmegneTabouguie/minicloud-cloud/blob/main/docs/adr-0001-oci-dr-second-failure-domain.md) |
+|  | Adr 0002 External Heartbeat Status Page | [`docs/adr-0002-external-heartbeat-status-page.md`](https://github.com/KanmegneTabouguie/minicloud-cloud/blob/main/docs/adr-0002-external-heartbeat-status-page.md) |
+|  | Runbook Data Lake Phase1 | [`docs/runbook-data-lake-phase1.md`](https://github.com/KanmegneTabouguie/minicloud-cloud/blob/main/docs/runbook-data-lake-phase1.md) |
+| **minicloud-erpnext** | Catalog | [`docs/catalog.md`](https://github.com/KanmegneTabouguie/minicloud-erpnext/blob/main/docs/catalog.md) |
+|  | Facturx | [`docs/facturx.md`](https://github.com/KanmegneTabouguie/minicloud-erpnext/blob/main/docs/facturx.md) |
+|  | Hr Workflows Initiative | [`docs/hr-workflows-initiative.md`](https://github.com/KanmegneTabouguie/minicloud-erpnext/blob/main/docs/hr-workflows-initiative.md) |
+|  | Ops | [`docs/ops.md`](https://github.com/KanmegneTabouguie/minicloud-erpnext/blob/main/docs/ops.md) |
 | **minicloud-gitops** | Architecture Audit | [`docs/architecture-audit.md`](https://github.com/KanmegneTabouguie/minicloud-gitops/blob/main/docs/architecture-audit.md) |
 |  | Argocd Webhook Instant Sync | [`docs/argocd-webhook-instant-sync.md`](https://github.com/KanmegneTabouguie/minicloud-gitops/blob/main/docs/argocd-webhook-instant-sync.md) |
 |  | Cnpg Standard | [`docs/cnpg-standard.md`](https://github.com/KanmegneTabouguie/minicloud-gitops/blob/main/docs/cnpg-standard.md) |

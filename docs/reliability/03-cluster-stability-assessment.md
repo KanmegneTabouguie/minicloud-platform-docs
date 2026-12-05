@@ -137,7 +137,7 @@ the **€10/mo/provider** cap and free-tier-first rule from `cloud-adoption.md`.
 off-cluster; no impact on the running platform.
 
 :::note ⛔ Decision accepted, provisioning gated — 2026-09-23 (Option A)
-ADR written: [minicloud-cloud `adr-0001-oci-dr-second-failure-domain`](https://github.com/andrelair-platform/minicloud-cloud/blob/main/docs/adr-0001-oci-dr-second-failure-domain.md)
+ADR written: [minicloud-cloud `adr-0001-oci-dr-second-failure-domain`](https://github.com/KanmegneTabouguie/minicloud-cloud/blob/main/docs/adr-0001-oci-dr-second-failure-domain.md)
 — decision + design (A1.Flex always-free, Tailscale-join, restore-target-first) recorded. **Provisioning
 is blocked on prerequisites the owner must supply**: an OCI tenancy, an API key in Vault
 `secret/platform/oci`, a region with A1.Flex capacity, and an SSH key. Once those exist, the OpenTofu
@@ -165,7 +165,7 @@ and hosting it on the DR target couples the two most safety-critical externals).
 → always-free only; 12-month tiers + credits are second-copies and bursts, each with a written exit test).
 
 :::note 🟡 Decision proposed, provisioning not started — 2026-09-26
-ADR written: [minicloud-cloud `adr-0002-external-heartbeat-status-page`](https://github.com/andrelair-platform/minicloud-cloud/blob/main/docs/adr-0002-external-heartbeat-status-page.md)
+ADR written: [minicloud-cloud `adr-0002-external-heartbeat-status-page`](https://github.com/KanmegneTabouguie/minicloud-cloud/blob/main/docs/adr-0002-external-heartbeat-status-page.md)
 — design + option analysis + security items + exit test recorded. **Awaiting owner approval** of the
 option (B recommended), a public hostname (`status.devandre.sbs`), and the probe target list; then the
 Lambda handler + `aws-heartbeat.tf` + `tofu plan` follow. €0 steady-state (AWS always-free), inside the

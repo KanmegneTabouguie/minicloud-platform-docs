@@ -93,4 +93,4 @@ Collections available to users:
 - [LiteLLM AI Gateway](ai-gateway) — model routing + cost controls
 - [RAG Pipeline](rag-pipeline) — document retrieval
 - [Langfuse](langfuse) — conversation traces and cost tracking
-- [minicloud-crew-agent](https://github.com/andrelair-platform/minicloud-ops) — multi-agent workflows
+- [minicloud-crew-agent](https://github.com/KanmegneTabouguie/minicloud-ops) — multi-agent workflows

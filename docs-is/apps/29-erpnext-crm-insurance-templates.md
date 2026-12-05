@@ -128,7 +128,7 @@ To recreate these on a fresh ERPNext site:
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/andrelair-platform/minicloud-erpnext /tmp/erpnext-apps
+git clone https://github.com/KanmegneTabouguie/minicloud-erpnext /tmp/erpnext-apps
 
 # 2. Copy scripts into the gunicorn pod
 POD=$(kubectl get pod -n erp -l app.kubernetes.io/name=erpnext-gunicorn \

@@ -8,7 +8,7 @@
 
 **Live site:** [https://kanmegnetabouguie.github.io/minicloud-platform-docs/](https://kanmegnetabouguie.github.io/minicloud-platform-docs/)
 
-**Part of the [andrelair-platform](https://github.com/andrelair-platform) GitHub organization** — see also: [minicloud-ansible](https://github.com/KanmegneTabouguie/minicloud-ansible) · [minicloud-opentofu](https://github.com/KanmegneTabouguie/minicloud-opentofu) · [minicloud-gitops](https://github.com/KanmegneTabouguie/minicloud-gitops) · [platform-demo](https://github.com/andrelair-platform/platform-demo)
+**Part of the [KanmegneTabouguie](https://github.com/KanmegneTabouguie) GitHub organization** — see also: [minicloud-ansible](https://github.com/KanmegneTabouguie/minicloud-ansible) · [minicloud-opentofu](https://github.com/KanmegneTabouguie/minicloud-opentofu) · [minicloud-gitops](https://github.com/KanmegneTabouguie/minicloud-gitops) · [platform-demo](https://github.com/KanmegneTabouguie/platform-demo)
 
 ---
 
@@ -167,4 +167,4 @@ No manual deploy step needed.
 
 ## License
 
-[MIT](LICENSE) © andrelair-platform
+[MIT](LICENSE) © KanmegneTabouguie

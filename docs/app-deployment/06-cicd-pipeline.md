@@ -69,21 +69,21 @@ jobs:
           context: .
           push: ${{ github.event_name == 'push' }}
           tags: |
-            ghcr.io/andrelair-platform/myapp:${{ github.sha }}
+            ghcr.io/KanmegneTabouguie/myapp:${{ github.sha }}
 
       - name: Scan image
         uses: aquasecurity/trivy-action@master
         with:
-          image-ref: ghcr.io/andrelair-platform/myapp:${{ github.sha }}
+          image-ref: ghcr.io/KanmegneTabouguie/myapp:${{ github.sha }}
           severity: CRITICAL,HIGH
 
       - name: Sign image
         if: github.event_name == 'push'
-        run: cosign sign --yes ghcr.io/andrelair-platform/myapp:${{ github.sha }}
+        run: cosign sign --yes ghcr.io/KanmegneTabouguie/myapp:${{ github.sha }}
 
       - name: Generate SBOM
         if: github.event_name == 'push'
-        run: syft ghcr.io/andrelair-platform/myapp:${{ github.sha }} -o spdx-json=sbom.spdx.json
+        run: syft ghcr.io/KanmegneTabouguie/myapp:${{ github.sha }} -o spdx-json=sbom.spdx.json
 ```
 
 Adapt the test command to the service stack (`npm test`, `pytest`, `go test ./...`, etc.). Keep the

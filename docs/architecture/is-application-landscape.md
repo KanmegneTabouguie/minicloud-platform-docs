@@ -81,7 +81,7 @@ flowchart TB
 - **IS one-screen view:** [Architecture at a Glance](/is/insurance-platform/architecture-at-a-glance)
 - **App catalogue:** [Business Applications Catalog](/is/insurance-platform/business-applications-catalog)
 - **Digital Workplace:** [Digital Workplace Architecture](/is/apps/digital-workplace-architecture)
-- **Per-product boards/repos:** the `ktayl-*` repos on [github.com/andrelair-platform](https://github.com/andrelair-platform)
+- **Per-product boards/repos:** the `ktayl-*` repos on [github.com/KanmegneTabouguie](https://github.com/KanmegneTabouguie)
   (one GitHub Project per product — see the product-boards table in the governance rules).
 
 ## Why so many "Scaffold" domains?

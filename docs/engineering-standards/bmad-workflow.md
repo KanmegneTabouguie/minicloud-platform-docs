@@ -268,7 +268,7 @@ bash scripts/bmad-to-github.sh bmad/stories/cert-1/m1-m2 \
   --milestone "CERT-1 M1-M2 — ktayl-policy-service (Go)"
 
 # Options
-#   --repo    org/repo   default: andrelair-platform/platform-backlog
+#   --repo    org/repo   default: KanmegneTabouguie/platform-backlog
 #   --project N          default: 1 (minicloud platform roadmap)
 #   --dry-run            print actions, create nothing
 ```
@@ -289,13 +289,13 @@ Each sprint has one GitHub Milestone on `platform-backlog`. The milestone title 
 ```bash
 # Create a milestone before running the bridge script
 gh milestone create \
-  --repo andrelair-platform/platform-backlog \
+  --repo KanmegneTabouguie/platform-backlog \
   --title "CERT-1 M3-M5 — ktayl-claims-service (Java)" \
   --description "Sprint M3-M5: claims service core + Spring Batch COREP" \
   --due-date "2027-01-31"
 
 # Verify it was created
-gh api repos/andrelair-platform/platform-backlog/milestones \
+gh api repos/KanmegneTabouguie/platform-backlog/milestones \
   --jq '.[] | [.number, .title] | @tsv'
 ```
 
@@ -329,7 +329,7 @@ Labels are auto-created (grey) by the bridge script if they don't exist. To upda
 gh label edit "cert-1" \
   --color "7c3aed" \
   --description "CERT-1 / RNCP39583 deliverable" \
-  --repo andrelair-platform/platform-backlog
+  --repo KanmegneTabouguie/platform-backlog
 ```
 
 ---
@@ -374,7 +374,7 @@ The `[S001-slug]` prefix is missing from the issue title. This happens if issues
 
 ```bash
 gh issue edit <number> \
-  --repo andrelair-platform/platform-backlog \
+  --repo KanmegneTabouguie/platform-backlog \
   --title "[S001-short-slug] Original title here"
 ```
 

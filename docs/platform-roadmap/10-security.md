@@ -141,7 +141,7 @@ spec:
   isCA: true
   commonName: minicloud Internal Root CA
   subject:
-    organizations: [andrelair-platform]
+    organizations: [KanmegneTabouguie]
     organizationalUnits: [minicloud platform]
   duration: 87600h          # 10 years
   renewBefore: 2160h        # renew at 90 days remaining

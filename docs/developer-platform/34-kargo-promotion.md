@@ -273,7 +273,7 @@ none of these problems, which is why it stays the promotion key.
 prod pins a SHA (e.g. `bf4b617`). To find *what* that is without opening Git:
 
 ```bash
-IMG=ghcr.io/andrelair-platform/platform-demo
+IMG=ghcr.io/KanmegneTabouguie/platform-demo
 crane ls "$IMG" | grep '^v'                 # SemVer aliases that exist
 crane digest "$IMG:v0.1.2"                  # digest of the release …
 crane digest "$IMG:bf4b617"                 # … equals the prod SHA's digest → prod IS v0.1.2

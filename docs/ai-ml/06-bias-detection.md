@@ -279,7 +279,7 @@ Alert: neutrality < 0.70 for Sinistres/Souscription/Juridique â†’ Alertmanager â
 
 ```bash
 # Verify counterfactual gate passed in last CI run
-gh run list --repo andrelair-platform/platform-backlog \
+gh run list --repo KanmegneTabouguie/platform-backlog \
   --workflow ci.yml --limit 5 --json status,conclusion,name
 
 # Check neutrality score trend in Langfuse

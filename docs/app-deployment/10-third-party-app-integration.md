@@ -48,15 +48,15 @@ capability this page evidences.
 | **Stalwart Mail** | Deployed; configured SMTP/IMAP/JMAP; wired **Amazon SES** outbound relay + the inbound SES→S3→SQS pipeline; Alertmanager STARTTLS integration | — | `helm-values/…/…`, `apps/workloads/stalwart.yaml`; docs: *Collaboration / Mail* |
 | **Matrix Synapse + Element** | Deployed; **Authentik OIDC** SSO; dedicated `postgresql-synapse`; federation config | — | `apps/workloads/matrix-synapse.yaml`, `helm-values/…/synapse-values.yaml` |
 | **Jitsi Meet** | Deployed; JVB on `hostNetwork` (pinned node) for WebRTC; **Authentik forward-auth** | — | `apps/workloads/jitsi.yaml`, `helm-values/…/jitsi-values.yaml` |
-| **Nextcloud + OnlyOffice** | Deployed; **Authentik OIDC** (`user_oidc` auto-provision); document editing | ✅ **OnlyOffice** ([`minicloud-onlyoffice`](https://github.com/andrelair-platform/minicloud-onlyoffice) — CA cert + `NODE_EXTRA_CA_CERTS`) | `apps/workloads/nextcloud.yaml` |
+| **Nextcloud + OnlyOffice** | Deployed; **Authentik OIDC** (`user_oidc` auto-provision); document editing | ✅ **OnlyOffice** ([`minicloud-onlyoffice`](https://github.com/KanmegneTabouguie/minicloud-onlyoffice) — CA cert + `NODE_EXTRA_CA_CERTS`) | `apps/workloads/nextcloud.yaml` |
 | **Docuseal** | Deployed; e-signature (eIDAS Simple); insurance templates | — | `apps/workloads/docuseal.yaml` |
 
 ## Business applications
 
 | App | What I did | Custom code? | Evidence |
 |---|---|---|---|
-| **ERPNext / Frappe** | Deployed; **configured for a French insurer** — 845-account PCG 2025 chart, TSCA tax templates, Factur-X Minimum PoC; HR as source of truth | ✅ **[`minicloud-erpnext`](https://github.com/andrelair-platform/minicloud-erpnext)** — custom **DSN + SEPA payroll** apps (`erpnext_dsn`, `erpnext_sepa`), 108 unit tests / ~76% coverage | `apps/workloads/erpnext.yaml`, `helm-values/…/erpnext-values.yaml` |
-| **Plane CE** | Deployed; project management for non-technical stakeholders | ✅ **[`minicloud-plane`](https://github.com/andrelair-platform/minicloud-plane)** — Go API + webhook→NATS bridge + Backstage plugin | `apps/workloads/plane.yaml` |
+| **ERPNext / Frappe** | Deployed; **configured for a French insurer** — 845-account PCG 2025 chart, TSCA tax templates, Factur-X Minimum PoC; HR as source of truth | ✅ **[`minicloud-erpnext`](https://github.com/KanmegneTabouguie/minicloud-erpnext)** — custom **DSN + SEPA payroll** apps (`erpnext_dsn`, `erpnext_sepa`), 108 unit tests / ~76% coverage | `apps/workloads/erpnext.yaml`, `helm-values/…/erpnext-values.yaml` |
+| **Plane CE** | Deployed; project management for non-technical stakeholders | ✅ **[`minicloud-plane`](https://github.com/KanmegneTabouguie/minicloud-plane)** — Go API + webhook→NATS bridge + Backstage plugin | `apps/workloads/plane.yaml` |
 | **n8n** | Deployed; workflow automation (5Gi RWO) | — | `apps/workloads/n8n.yaml` |
 | **Temporal** | Deployed; durable workflow engine; PostgreSQL backend; **Authentik OIDC** | — | `apps/workloads/temporal.yaml` |
 
@@ -97,11 +97,11 @@ Roughly **95 ArgoCD applications** run on this platform; most are third-party ch
 fleet a portfolio artifact isn't the software — it's that **every app was taken from an off-the-shelf
 chart to a GitOps-delivered, SSO-gated, secrets-managed, TLS-terminated, network-isolated, backed-up
 service**, and a handful were **extended with real custom code** in their own repos
-([`minicloud-erpnext`](https://github.com/andrelair-platform/minicloud-erpnext),
+([`minicloud-erpnext`](https://github.com/KanmegneTabouguie/minicloud-erpnext),
 [`minicloud-open-webui`](https://github.com/KanmegneTabouguie/minicloud-open-webui),
-[`minicloud-onlyoffice`](https://github.com/andrelair-platform/minicloud-onlyoffice),
+[`minicloud-onlyoffice`](https://github.com/KanmegneTabouguie/minicloud-onlyoffice),
 [`minicloud-backstage`](https://github.com/KanmegneTabouguie/minicloud-backstage),
-[`minicloud-plane`](https://github.com/andrelair-platform/minicloud-plane)). The version-controlled
+[`minicloud-plane`](https://github.com/KanmegneTabouguie/minicloud-plane)). The version-controlled
 proof of the deployment + integration work lives in
 **[`minicloud-gitops`](https://github.com/KanmegneTabouguie/minicloud-gitops)** (`apps/`, `helm-values/`,
 `services/`).

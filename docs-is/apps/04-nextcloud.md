@@ -250,7 +250,7 @@ RUN update-ca-certificates
 ENV NODE_EXTRA_CA_CERTS=/usr/local/share/ca-certificates/minicloud-ca.crt
 ```
 
-Source: [andrelair-platform/minicloud-onlyoffice](https://github.com/andrelair-platform/minicloud-onlyoffice)  
+Source: [KanmegneTabouguie/minicloud-onlyoffice](https://github.com/KanmegneTabouguie/minicloud-onlyoffice)  
 CI pushes to: `harbor.10.0.0.200.nip.io/library/onlyoffice:<sha>-amd64`  
 GitOps update: CI bumps the image tag in `manifests/nextcloud/10-onlyoffice.yaml` on every push to `main`.
 

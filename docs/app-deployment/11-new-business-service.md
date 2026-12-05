@@ -73,7 +73,7 @@ You cannot deploy or verify without platform access. Get these first (see
 - **kubectl** with the `minicloud-oidc` context (daily use) — login via Authentik. Confirm it works:
   `kubectl --context minicloud get ns` returns the namespace list.
 - **`gh`** (GitHub CLI) authenticated; **`helm`** installed.
-- Your **app repo created `public`** in the `andrelair-platform` org. *(This matters: the 7 org-level CI
+- Your **app repo created `public`** in the `KanmegneTabouguie` org. *(This matters: the 7 org-level CI
   secrets reach **public** repos only — a private repo's CI silently no-ops with empty tokens. Make it public.)*
 
 ## Step 0 — pick your stack, then clone a reference service
@@ -85,7 +85,7 @@ closest reference** that already has every platform wire done, and reuse its str
 | Your stack | Reference service (clone its shape) |
 |---|---|
 | **Python / FastAPI** | [`ktayl-underwriting`](https://github.com/KanmegneTabouguie/ktayl-underwriting) (backend + a Next.js workbench — dual-workload) |
-| **Go** | [`ktayl-policy-service`](https://github.com/andrelair-platform/ktayl-policy-service) |
+| **Go** | [`ktayl-policy-service`](https://github.com/KanmegneTabouguie/ktayl-policy-service) |
 | **Java / Spring** | [`ktayl-core`](https://github.com/KanmegneTabouguie/ktayl-core) |
 | **Express / NestJS (TS)** | [`retrieva-backend`](https://github.com/retrieva-app/retrieva-backend) |
 
@@ -93,13 +93,13 @@ Create your repo and seed it from the reference (you want its *structure*, not i
 
 ```bash
 # example: a new Python/FastAPI service called "billing"
-gh repo create andrelair-platform/ktayl-billing --public
+gh repo create KanmegneTabouguie/ktayl-billing --public
 git clone https://github.com/KanmegneTabouguie/ktayl-underwriting ktayl-billing-seed
 cd ktayl-billing-seed && rm -rf .git          # drop the reference's history
 # rename the reference's name everywhere in the CODE repo, then push to your new repo:
 grep -rl 'underwriting' . | xargs sed -i '' 's/underwriting/billing/g'   # macOS sed; Linux: sed -i '...'
 git init && git add -A && git commit -m "chore: seed from ktayl-underwriting" && git branch -M main
-git remote add origin https://github.com/andrelair-platform/ktayl-billing && git push -u origin main
+git remote add origin https://github.com/KanmegneTabouguie/ktayl-billing && git push -u origin main
 ```
 
 The reference gives you: a working CI pipeline, the Dockerfile with the CA-trust pattern, the test layout,
@@ -113,10 +113,10 @@ Bring the repo to the house standard **before** merging its first story (referen
 - Root files: `README.md` (with CI/CD + architecture sections), `LICENSE` (MIT), `CONTRIBUTING.md`.
 - **GitHub About** — run the real commands (replace `<repo>`):
   ```bash
-  gh api repos/andrelair-platform/<repo> --method PATCH \
+  gh api repos/KanmegneTabouguie/<repo> --method PATCH \
     -f description="<one sentence, mentions the stack>" \
     -f homepage="https://kanmegnetabouguie.github.io/<repo>/"
-  gh api repos/andrelair-platform/<repo>/topics --method PUT \
+  gh api repos/KanmegneTabouguie/<repo>/topics --method PUT \
     -f 'names[]=python' -f 'names[]=kubernetes' -f 'names[]=microservice' -f 'names[]=insurance'
   ```
 - **release-please** — these **5 files** (copy them from the reference, change `package-name`):
@@ -135,7 +135,7 @@ Your `.github/workflows/` came with the clone in Step 0 (already renamed by the 
   `TS_OAUTH_CLIENT_ID`, `TS_OAUTH_SECRET`, `MINICLOUD_CA_CERT`, `HARBOR_USER`, `HARBOR_PASSWORD`,
   `GITOPS_TOKEN`, `GPG_PRIVATE_KEY`.
 - **Dual-push:** `dev` branch → Harbor only; `main` → **both** Harbor (dev tag) **and**
-  `ghcr.io/andrelair-platform/<repo>:<sha>` (prod), with keyless **cosign** signature + **SBOM** on the
+  `ghcr.io/KanmegneTabouguie/<repo>:<sha>` (prod), with keyless **cosign** signature + **SBOM** on the
   ghcr image.
 - **CA-in-image:** never commit the CA — inject it at build time (`ARG CA_CERT` + `--build-arg`). The
   `MINICLOUD_CA_CERT` secret is **raw PEM — never `base64 -d` it**.

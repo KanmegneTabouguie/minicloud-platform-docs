@@ -6,7 +6,7 @@ sidebar_position: 8
 
 # GitHub Advanced Security (GHAS)
 
-GHAS is the application security layer for the `andrelair-platform` GitHub organisation. It covers static code analysis, dependency vulnerability scanning, and secret leak prevention — all native to GitHub, zero additional tooling required.
+GHAS is the application security layer for the `KanmegneTabouguie` GitHub organisation. It covers static code analysis, dependency vulnerability scanning, and secret leak prevention — all native to GitHub, zero additional tooling required.
 
 ---
 
@@ -168,7 +168,7 @@ Before merging any `actions/*` major version bump, audit the workflow file:
 grep -r "github-script" .github/workflows/
 
 # Check the PR description — Dependabot includes a release notes summary
-gh pr view <N> --repo andrelair-platform/<repo> --json body --jq '.body'
+gh pr view <N> --repo KanmegneTabouguie/<repo> --json body --jq '.body'
 ```
 
 For `actions/github-script` specifically: the v9 breaking changes are:
@@ -183,18 +183,18 @@ For `actions/github-script` specifically: the v9 breaking changes are:
 
 ```bash
 # All open Dependabot PRs across the org
-gh search prs --owner andrelair-platform --author app/dependabot --state open \
+gh search prs --owner KanmegneTabouguie --author app/dependabot --state open \
   --json repository,title,url --jq '.[] | "\(.repository.nameWithOwner) | \(.title) | \(.url)"'
 
 # PRs in a specific repo
-gh pr list --repo andrelair-platform/ktayl-solution-web \
+gh pr list --repo KanmegneTabouguie/ktayl-solution-web \
   --author app/dependabot --json number,title,mergeable
 ```
 
 ### Merging a safe patch PR
 
 ```bash
-gh pr merge <N> --repo andrelair-platform/<repo> --merge
+gh pr merge <N> --repo KanmegneTabouguie/<repo> --merge
 ```
 
 ### Handling conflicts between simultaneous Dependabot PRs
@@ -202,13 +202,13 @@ gh pr merge <N> --repo andrelair-platform/<repo> --merge
 When two Dependabot PRs both modify `package.json` and `package-lock.json`, one will conflict after the other is merged. Tell Dependabot to rebase:
 
 ```bash
-gh pr comment <N> --repo andrelair-platform/<repo> --body "@dependabot rebase"
+gh pr comment <N> --repo KanmegneTabouguie/<repo> --body "@dependabot rebase"
 ```
 
 Dependabot processes the comment within a few minutes and force-pushes an updated branch. Poll until the conflict clears, then merge:
 
 ```bash
-gh pr view <N> --repo andrelair-platform/<repo> --json mergeable --jq '.mergeable'
+gh pr view <N> --repo KanmegneTabouguie/<repo> --json mergeable --jq '.mergeable'
 # MERGEABLE → safe to merge
 ```
 
@@ -216,7 +216,7 @@ gh pr view <N> --repo andrelair-platform/<repo> --json mergeable --jq '.mergeabl
 
 ```bash
 # All unfixed Dependabot security alerts across the org
-gh api /orgs/andrelair-platform/dependabot/alerts \
+gh api /orgs/KanmegneTabouguie/dependabot/alerts \
   --jq '.[] | select(.state=="open") | {
     repo: .repository.name,
     pkg: .dependency.package.name,
@@ -231,7 +231,7 @@ If Dependabot flags a vulnerability that doesn't affect this platform (e.g. a CV
 
 ```bash
 gh api --method PATCH \
-  /repos/andrelair-platform/<repo>/dependabot/alerts/<alert-id> \
+  /repos/KanmegneTabouguie/<repo>/dependabot/alerts/<alert-id> \
   -f state=dismissed \
   -f dismissed_reason=not_used \
   -f dismissed_comment="This code path is not reachable in our deployment"
@@ -292,7 +292,7 @@ Detects API keys, tokens, and passwords in commits and blocks pushes containing 
 
 ### Step 1 — Enable org-level settings
 
-In the GitHub org (`andrelair-platform`) → Settings → Security & analysis:
+In the GitHub org (`KanmegneTabouguie`) → Settings → Security & analysis:
 
 ```
 ✅ Dependency graph             — on (free, always available)
@@ -503,15 +503,15 @@ GHAS secures the **application code and its dependencies**. The AI hooks secure 
 
 ```bash
 # View open Dependabot alerts across all repos
-gh api /orgs/andrelair-platform/dependabot/alerts \
+gh api /orgs/KanmegneTabouguie/dependabot/alerts \
   --jq '.[] | select(.state=="open") | {repo: .repository.name, pkg: .dependency.package.name, severity: .security_advisory.severity}'
 
 # View open code scanning alerts
-gh api /repos/andrelair-platform/platform-demo/code-scanning/alerts \
+gh api /repos/KanmegneTabouguie/platform-demo/code-scanning/alerts \
   --jq '.[] | select(.state=="open") | {rule: .rule.id, severity: .rule.severity, file: .most_recent_instance.location.path}'
 
 # Check secret scanning alerts (should always be 0)
-gh api /orgs/andrelair-platform/secret-scanning/alerts \
+gh api /orgs/KanmegneTabouguie/secret-scanning/alerts \
   --jq '.[] | select(.state=="open") | {repo: .repository.name, type: .secret_type}'
 
 # List Dependabot PRs waiting for review

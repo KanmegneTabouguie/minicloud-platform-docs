@@ -92,7 +92,7 @@ Paperless (post-consume) ──publish {doc_id}──▶ NATS JetStream  DMS_DOC
 
 | Aspect | As-built |
 |---|---|
-| Service | **Python 3.12 + FastAPI**, a NATS JetStream durable consumer. Repo `ktayl-dms/classifier/`, image `ghcr.io/andrelair-platform/dms-classifier`, deployed via `services/dms-classifier/helm` + `apps/is/dms/dms-classifier-dev.yaml` |
+| Service | **Python 3.12 + FastAPI**, a NATS JetStream durable consumer. Repo `ktayl-dms/classifier/`, image `ghcr.io/KanmegneTabouguie/dms-classifier`, deployed via `services/dms-classifier/helm` + `apps/is/dms/dms-classifier-dev.yaml` |
 | OCR | the self-hosted **indra** service (CPU-only, ~76 MB model, in-ns) — quality drives match accuracy |
 | Governed AI | **Presidio** PII-masking **before** the LLM; LiteLLM team key; starts on an on-cluster model |
 | Decision gates | confidence threshold · the candidate must **exist** in the SoR · a **confused-deputy** check (a number that validates but belongs to a *different* client → HITL) |
@@ -123,7 +123,7 @@ Word/Excel/PowerPoint/ODF documents become full-text searchable via the **Paperl
 
 A daily CronJob (`python -m app.retention`, runs the classifier image — 12-factor #12) gives every DMS document a durable **offsite R2 copy** classified by its legal retention class + keep-until year (DORA Art. 11-12 business-continuity). It is **archive-only — it has no delete path at all** and ships **DRY-RUN by default**; it's **gated off** until the owner reviews the policy + a dry-run.
 
-The retention standard (French/EU insurer — full matrix in [`ktayl-dms/docs/retention-policy.md`](https://github.com/andrelair-platform/ktayl-dms/blob/main/docs/retention-policy.md)):
+The retention standard (French/EU insurer — full matrix in [`ktayl-dms/docs/retention-policy.md`](https://github.com/KanmegneTabouguie/ktayl-dms/blob/main/docs/retention-policy.md)):
 
 | Class | Window | Basis |
 |---|---|---|
@@ -136,7 +136,7 @@ It encodes both the **regulatory minimum** (how long we *must* keep) and the **G
 
 ### E-signature (design sketch) — Docuseal
 
-The DMS↔Docuseal e-sign flow (a document flagged for signature → Docuseal submission → completion webhook → NATS → the signed PDF captured back into Paperless) is a **design sketch** ([`ktayl-dms/docs/esign-flow.md`](https://github.com/andrelair-platform/ktayl-dms/blob/main/docs/esign-flow.md)), **not built** — it crosses a service + legal-evidence boundary (signed-record assurance level, eIDAS), so it's a scoped Path-B epic for board #24, not a blind build.
+The DMS↔Docuseal e-sign flow (a document flagged for signature → Docuseal submission → completion webhook → NATS → the signed PDF captured back into Paperless) is a **design sketch** ([`ktayl-dms/docs/esign-flow.md`](https://github.com/KanmegneTabouguie/ktayl-dms/blob/main/docs/esign-flow.md)), **not built** — it crosses a service + legal-evidence boundary (signed-record assurance level, eIDAS), so it's a scoped Path-B epic for board #24, not a blind build.
 
 ## Status & roadmap
 
@@ -144,4 +144,4 @@ The DMS↔Docuseal e-sign flow (a document flagged for signature → Docuseal su
 - **Phase 2 (live):** the **dms-classifier** — AI document↔record matching with HITL, M2M auth to the SoR (verified), KEDA scale-to-zero + Kargo (verified).
 - **Phase 3:** office-OCR (**live** — Gotenberg/Tika) · retention archival (**live, archive-only, dry-run, gated off**) · e-signature (**design sketch**, not built).
 
-Detailed design + decisions live with the code: [`ktayl-dms/docs`](https://github.com/andrelair-platform/ktayl-dms) — ADR-001 (DMS role), `retention-policy.md`, `esign-flow.md`; the M2M wiring is in `services/dms-classifier/helm` + the ktayl-core issuer/netpol.
+Detailed design + decisions live with the code: [`ktayl-dms/docs`](https://github.com/KanmegneTabouguie/ktayl-dms) — ADR-001 (DMS role), `retention-policy.md`, `esign-flow.md`; the M2M wiring is in `services/dms-classifier/helm` + the ktayl-core issuer/netpol.

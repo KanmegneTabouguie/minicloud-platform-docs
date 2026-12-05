@@ -140,7 +140,7 @@ For minicloud's deployment (LiteLLM → Ollama chat completions API), user messa
 
 ## What this is NOT — the LoRA path we chose not to take
 
-The hackathon source repo (`andrelair-platform/hackathon_ynov`, forked from `H04K/hackathon_ynov`) contained `models/phi3_financial/` with actual LoRA adapter files (`.safetensors`). These **are** fine-tuning artifacts — they represent learned weight deltas applied on top of a base model after domain-specific training data was fed through gradient descent.
+The hackathon source repo (`KanmegneTabouguie/hackathon_ynov`, forked from `H04K/hackathon_ynov`) contained `models/phi3_financial/` with actual LoRA adapter files (`.safetensors`). These **are** fine-tuning artifacts — they represent learned weight deltas applied on top of a base model after domain-specific training data was fed through gradient descent.
 
 We could not use them directly because:
 
@@ -236,7 +236,7 @@ The model is accessible through Open WebUI at `https://chat.devandre.sbs` — se
 
 ## Prompt versioning and CI/CD gate
 
-The Modelfile is stored in `andrelair-platform/hackathon_ynov` under `ollama_server/Modelfile`. Every change to the system prompt or inference parameters goes through a git commit — `git log` gives the full prompt history.
+The Modelfile is stored in `KanmegneTabouguie/hackathon_ynov` under `ollama_server/Modelfile`. Every change to the system prompt or inference parameters goes through a git commit — `git log` gives the full prompt history.
 
 ### Automated eval gate (live)
 

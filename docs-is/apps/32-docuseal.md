@@ -89,5 +89,5 @@ Docuseal produces signatures compliant with **eIDAS Regulation (EU 910/2014)** a
 
 ## Related issues
 
-- [#75 — e-Signature platform: Docuseal](https://github.com/andrelair-platform/platform-backlog/issues/75) ✅ Done
-- [#76 — Paperless-ngx DMS (signed document archive)](https://github.com/andrelair-platform/platform-backlog/issues/76)
+- [#75 — e-Signature platform: Docuseal](https://github.com/KanmegneTabouguie/platform-backlog/issues/75) ✅ Done
+- [#76 — Paperless-ngx DMS (signed document archive)](https://github.com/KanmegneTabouguie/platform-backlog/issues/76)

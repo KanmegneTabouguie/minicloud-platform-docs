@@ -82,4 +82,4 @@ Platform secrets (CI tokens, app secrets) live in HashiCorp Vault at `vault.deva
 
 ## Related issues
 
-- [Vaultwarden SSO deployment (completed 2026-07-10)](https://github.com/andrelair-platform/platform-backlog/issues/121)
+- [Vaultwarden SSO deployment (completed 2026-07-10)](https://github.com/KanmegneTabouguie/platform-backlog/issues/121)

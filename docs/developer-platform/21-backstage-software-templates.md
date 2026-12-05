@@ -97,7 +97,7 @@ One template run creates everything needed to ship:
 
 | Artifact | Location | Notes |
 |---|---|---|
-| GitHub repo | `andrelair-platform/<name>` | `main`, `dev`, `staging` branches |
+| GitHub repo | `KanmegneTabouguie/<name>` | `main`, `dev`, `staging` branches |
 | CI workflow | `.github/workflows/ci.yml` | Canonical golden path — Tailscale OAuth, Trivy, Cosign, SBOM, crazy-max GPG |
 | Go HTTP server | `main.go` + `Containerfile` | Distroless image, `/healthz` + `/readyz` endpoints |
 | Kustomize base | `services/<name>/base/` in minicloud-gitops | Deployment + ServiceAccount + Service |
@@ -229,7 +229,7 @@ The generated repo gets all 7 required secrets automatically when you add them v
 `TS_OAUTH_CLIENT_ID`, `TS_OAUTH_SECRET`, `MINICLOUD_CA_CERT`, `HARBOR_USER`, `HARBOR_PASSWORD`, `GITOPS_TOKEN`, `GPG_PRIVATE_KEY`
 
 :::tip Organization secrets
-Consider adding these as organization-level secrets in the `andrelair-platform` GitHub org so every new repo inherits them automatically — no per-repo setup required.
+Consider adding these as organization-level secrets in the `KanmegneTabouguie` GitHub org so every new repo inherits them automatically — no per-repo setup required.
 :::
 
 ---

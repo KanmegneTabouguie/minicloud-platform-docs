@@ -8,7 +8,7 @@ sidebar_label: Prompt Eval CI/CD
 
 Automated prompt regression gate for the `phi3-financial` model. Any change to the Ollama `Modelfile` (system prompt) or `scripts/eval.py` triggers the suite on GitHub Actions. The merge is blocked if pass rate < 100%.
 
-Repo: `andrelair-platform/hackathon_ynov`
+Repo: `KanmegneTabouguie/hackathon_ynov`
 
 ---
 

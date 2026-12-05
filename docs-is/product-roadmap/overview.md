@@ -178,17 +178,17 @@ ktayl-policy-service (Q1) ──► IP data model extension
 
 | Deliverable | Stack | Issue | Description |
 |---|---|---|---|
-| **ktayl-uwb-api** | Go | [#81](https://github.com/andrelair-platform/platform-backlog/issues/81) | Rules engine, authority routing, pricing, quote generation |
-| **ktayl-uwb-ui** | React / TypeScript | [#81](https://github.com/andrelair-platform/platform-backlog/issues/81) | Underwriter Workbench single-screen — AI findings + decision buttons |
-| **UW AI agents** | Python / CrewAI | [#81](https://github.com/andrelair-platform/platform-backlog/issues/81) | Document + Risk + Compliance agents (extends minicloud-crew-agent) |
-| **underwriting-workflow** | Temporal | [#81](https://github.com/andrelair-platform/platform-backlog/issues/81) | State machine: SUBMITTED → INTAKE → EXTRACTED → ASSESSED → BOUND |
-| **ktayl-ip-portal** | Go / React | [#222](https://github.com/andrelair-platform/platform-backlog/issues/222) | International programs portal — PO ↔ SO hub, IP policy sync, reserve coordination |
-| **IP bordereau module** | ERPNext / Frappe | [#222](https://github.com/andrelair-platform/platform-backlog/issues/222) | IP cession bordereaux → ERPNext accounting écritures |
-| **SO claims feed** | Go (in ip-portal) | [#222](https://github.com/andrelair-platform/platform-backlog/issues/222) | Inbound claim notifications from Servicing Offices |
-| **Premium collection lifecycle** | n8n + ERPNext | [#91](https://github.com/andrelair-platform/platform-backlog/issues/91) | UW trigger → SEPA mandate → online payment → suspension |
-| **ORIAS broker verification** | Python | [#104](https://github.com/andrelair-platform/platform-backlog/issues/104) | Automated credential check before accepting broker business |
-| **UW authority matrix** | Go (in uwb-api) | [#231](https://github.com/andrelair-platform/platform-backlog/issues/231) | Binding authority per LOB, enforced routing, escalation chain |
-| **Actuarial pricing engine** | Python | [#101](https://github.com/andrelair-platform/platform-backlog/issues/101) | Statistical premium rating per LOB — replaces manual Excel tariff grids |
+| **ktayl-uwb-api** | Go | [#81](https://github.com/KanmegneTabouguie/platform-backlog/issues/81) | Rules engine, authority routing, pricing, quote generation |
+| **ktayl-uwb-ui** | React / TypeScript | [#81](https://github.com/KanmegneTabouguie/platform-backlog/issues/81) | Underwriter Workbench single-screen — AI findings + decision buttons |
+| **UW AI agents** | Python / CrewAI | [#81](https://github.com/KanmegneTabouguie/platform-backlog/issues/81) | Document + Risk + Compliance agents (extends minicloud-crew-agent) |
+| **underwriting-workflow** | Temporal | [#81](https://github.com/KanmegneTabouguie/platform-backlog/issues/81) | State machine: SUBMITTED → INTAKE → EXTRACTED → ASSESSED → BOUND |
+| **ktayl-ip-portal** | Go / React | [#222](https://github.com/KanmegneTabouguie/platform-backlog/issues/222) | International programs portal — PO ↔ SO hub, IP policy sync, reserve coordination |
+| **IP bordereau module** | ERPNext / Frappe | [#222](https://github.com/KanmegneTabouguie/platform-backlog/issues/222) | IP cession bordereaux → ERPNext accounting écritures |
+| **SO claims feed** | Go (in ip-portal) | [#222](https://github.com/KanmegneTabouguie/platform-backlog/issues/222) | Inbound claim notifications from Servicing Offices |
+| **Premium collection lifecycle** | n8n + ERPNext | [#91](https://github.com/KanmegneTabouguie/platform-backlog/issues/91) | UW trigger → SEPA mandate → online payment → suspension |
+| **ORIAS broker verification** | Python | [#104](https://github.com/KanmegneTabouguie/platform-backlog/issues/104) | Automated credential check before accepting broker business |
+| **UW authority matrix** | Go (in uwb-api) | [#231](https://github.com/KanmegneTabouguie/platform-backlog/issues/231) | Binding authority per LOB, enforced routing, escalation chain |
+| **Actuarial pricing engine** | Python | [#101](https://github.com/KanmegneTabouguie/platform-backlog/issues/101) | Statistical premium rating per LOB — replaces manual Excel tariff grids |
 
 ---
 
@@ -201,55 +201,55 @@ needs its own design pass before build).
 
 | Deliverable | Stack | Issue |
 |---|---|---|
-| Loss adjuster management | Go / React | [#212](https://github.com/andrelair-platform/platform-backlog/issues/212) |
-| Subrogation management | Go | [#214](https://github.com/andrelair-platform/platform-backlog/issues/214) |
-| SIU fraud investigation | Workflow + ALFA | [#217](https://github.com/andrelair-platform/platform-backlog/issues/217) |
-| Contentieux / litigation | Case management | [#226](https://github.com/andrelair-platform/platform-backlog/issues/226) |
+| Loss adjuster management | Go / React | [#212](https://github.com/KanmegneTabouguie/platform-backlog/issues/212) |
+| Subrogation management | Go | [#214](https://github.com/KanmegneTabouguie/platform-backlog/issues/214) |
+| SIU fraud investigation | Workflow + ALFA | [#217](https://github.com/KanmegneTabouguie/platform-backlog/issues/217) |
+| Contentieux / litigation | Case management | [#226](https://github.com/KanmegneTabouguie/platform-backlog/issues/226) |
 
 ### Reinsurance & Actuarial
 
 | Deliverable | Stack | Issue |
 |---|---|---|
-| Reinsurance management | Go | [#102](https://github.com/andrelair-platform/platform-backlog/issues/102) |
-| Reinsurer bordereau portal | Go / React | [#209](https://github.com/andrelair-platform/platform-backlog/issues/209) |
-| Actuarial reserving tool | Python | [#207](https://github.com/andrelair-platform/platform-backlog/issues/207) |
+| Reinsurance management | Go | [#102](https://github.com/KanmegneTabouguie/platform-backlog/issues/102) |
+| Reinsurer bordereau portal | Go / React | [#209](https://github.com/KanmegneTabouguie/platform-backlog/issues/209) |
+| Actuarial reserving tool | Python | [#207](https://github.com/KanmegneTabouguie/platform-backlog/issues/207) |
 
 ### LOB Extensions
 
 | Deliverable | Issue |
 |---|---|
-| Marine & Transport | [#218](https://github.com/andrelair-platform/platform-backlog/issues/218) |
-| Construction & Engineering | [#219](https://github.com/andrelair-platform/platform-backlog/issues/219) |
-| Financial Lines (D&O / RC Pro) | [#220](https://github.com/andrelair-platform/platform-backlog/issues/220) |
-| Collaborateurs | [#221](https://github.com/andrelair-platform/platform-backlog/issues/221) |
+| Marine & Transport | [#218](https://github.com/KanmegneTabouguie/platform-backlog/issues/218) |
+| Construction & Engineering | [#219](https://github.com/KanmegneTabouguie/platform-backlog/issues/219) |
+| Financial Lines (D&O / RC Pro) | [#220](https://github.com/KanmegneTabouguie/platform-backlog/issues/220) |
+| Collaborateurs | [#221](https://github.com/KanmegneTabouguie/platform-backlog/issues/221) |
 
 ### Data Platform & BI
 
 | Deliverable | Stack | Issue |
 |---|---|---|
-| Global Data Platform | ClickHouse + dbt + Metabase | [#152](https://github.com/andrelair-platform/platform-backlog/issues/152) |
-| Insurance KPI dashboard | Grafana / Metabase | [#82](https://github.com/andrelair-platform/platform-backlog/issues/82) |
-| GCP BigQuery | BigQuery (free tier) | [#168](https://github.com/andrelair-platform/platform-backlog/issues/168) |
+| Global Data Platform | ClickHouse + dbt + Metabase | [#152](https://github.com/KanmegneTabouguie/platform-backlog/issues/152) |
+| Insurance KPI dashboard | Grafana / Metabase | [#82](https://github.com/KanmegneTabouguie/platform-backlog/issues/82) |
+| GCP BigQuery | BigQuery (free tier) | [#168](https://github.com/KanmegneTabouguie/platform-backlog/issues/168) |
 
 ### Identity & Compliance
 
 | Deliverable | Stack | Issue |
 |---|---|---|
-| MidPoint IGA | Docker | [#205](https://github.com/andrelair-platform/platform-backlog/issues/205) |
-| AML/KYC compliance | Python | [#113](https://github.com/andrelair-platform/platform-backlog/issues/113) |
-| GDPR workflows | n8n | [#84](https://github.com/andrelair-platform/platform-backlog/issues/84) |
-| DDA/IDD training LMS | Moodle | [#114](https://github.com/andrelair-platform/platform-backlog/issues/114) |
-| PAM (Teleport + Vault SSH) | k3s | [#151](https://github.com/andrelair-platform/platform-backlog/issues/151) |
+| MidPoint IGA | Docker | [#205](https://github.com/KanmegneTabouguie/platform-backlog/issues/205) |
+| AML/KYC compliance | Python | [#113](https://github.com/KanmegneTabouguie/platform-backlog/issues/113) |
+| GDPR workflows | n8n | [#84](https://github.com/KanmegneTabouguie/platform-backlog/issues/84) |
+| DDA/IDD training LMS | Moodle | [#114](https://github.com/KanmegneTabouguie/platform-backlog/issues/114) |
+| PAM (Teleport + Vault SSH) | k3s | [#151](https://github.com/KanmegneTabouguie/platform-backlog/issues/151) |
 
 ### Distribution & Commercial
 
 | Deliverable | Stack | Issue |
 |---|---|---|
-| Commercial Insurance CRM | ERPNext CRM | [#92](https://github.com/andrelair-platform/platform-backlog/issues/92) |
-| Delegated underwriting authority | Workflow | [#225](https://github.com/andrelair-platform/platform-backlog/issues/225) |
-| Co-insurance / pool management | Go | [#224](https://github.com/andrelair-platform/platform-backlog/issues/224) |
-| Customer-facing AI chatbot | Python / LangGraph | [#115](https://github.com/andrelair-platform/platform-backlog/issues/115) |
-| VoIP / call center | Asterisk + FreePBX | [#105](https://github.com/andrelair-platform/platform-backlog/issues/105) |
+| Commercial Insurance CRM | ERPNext CRM | [#92](https://github.com/KanmegneTabouguie/platform-backlog/issues/92) |
+| Delegated underwriting authority | Workflow | [#225](https://github.com/KanmegneTabouguie/platform-backlog/issues/225) |
+| Co-insurance / pool management | Go | [#224](https://github.com/KanmegneTabouguie/platform-backlog/issues/224) |
+| Customer-facing AI chatbot | Python / LangGraph | [#115](https://github.com/KanmegneTabouguie/platform-backlog/issues/115) |
+| VoIP / call center | Asterisk + FreePBX | [#105](https://github.com/KanmegneTabouguie/platform-backlog/issues/105) |
 
 ---
 
@@ -259,14 +259,14 @@ Long-horizon items. No delivery date committed.
 
 | Item | Stack | Issue | Why it matters |
 |---|---|---|---|
-| Domain-specific LLM fine-tune | MLflow + vLLM | [#123](https://github.com/andrelair-platform/platform-backlog/issues/123) | French insurance & regulatory corpus — specialist model |
-| Catastrophe modelling | Python | [#215](https://github.com/andrelair-platform/platform-backlog/issues/215) | Nat cat aggregate exposure, Solvency II SCR |
-| COBOL actuarial rating engine | GnuCOBOL + REST wrapper | [#148](https://github.com/andrelair-platform/platform-backlog/issues/148) | Legacy system demo — IBM z/OS credential evidence |
-| Algorithmic Cyber Underwriter | Python / AI | [#150](https://github.com/andrelair-platform/platform-backlog/issues/150) | AI-driven cyber risk assessment + pricing |
-| Corporate risk intelligence agent | Python / LangGraph | [#210](https://github.com/andrelair-platform/platform-backlog/issues/210) | Pre-UW due diligence for CAC40 B2B prospects |
-| Alternative Risk Transfer | TBD | [#223](https://github.com/andrelair-platform/platform-backlog/issues/223) | Captive management, parametric covers, risk financing |
-| IFRS 17 reporting | ERPNext / dbt | [#206](https://github.com/andrelair-platform/platform-backlog/issues/206) | Insurance contract measurement + P&L disclosure |
-| Data Lakehouse | Apache Iceberg + Nessie | [#139](https://github.com/andrelair-platform/platform-backlog/issues/139) | Iceberg tables on MinIO + Nessie catalog |
+| Domain-specific LLM fine-tune | MLflow + vLLM | [#123](https://github.com/KanmegneTabouguie/platform-backlog/issues/123) | French insurance & regulatory corpus — specialist model |
+| Catastrophe modelling | Python | [#215](https://github.com/KanmegneTabouguie/platform-backlog/issues/215) | Nat cat aggregate exposure, Solvency II SCR |
+| COBOL actuarial rating engine | GnuCOBOL + REST wrapper | [#148](https://github.com/KanmegneTabouguie/platform-backlog/issues/148) | Legacy system demo — IBM z/OS credential evidence |
+| Algorithmic Cyber Underwriter | Python / AI | [#150](https://github.com/KanmegneTabouguie/platform-backlog/issues/150) | AI-driven cyber risk assessment + pricing |
+| Corporate risk intelligence agent | Python / LangGraph | [#210](https://github.com/KanmegneTabouguie/platform-backlog/issues/210) | Pre-UW due diligence for CAC40 B2B prospects |
+| Alternative Risk Transfer | TBD | [#223](https://github.com/KanmegneTabouguie/platform-backlog/issues/223) | Captive management, parametric covers, risk financing |
+| IFRS 17 reporting | ERPNext / dbt | [#206](https://github.com/KanmegneTabouguie/platform-backlog/issues/206) | Insurance contract measurement + P&L disclosure |
+| Data Lakehouse | Apache Iceberg + Nessie | [#139](https://github.com/KanmegneTabouguie/platform-backlog/issues/139) | Iceberg tables on MinIO + Nessie catalog |
 
 ---
 

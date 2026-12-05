@@ -37,7 +37,7 @@ It is **not** on by default and **not** per-every-PR — add the `preview` label
 ## Architecture — how it works
 
 ```
- PR labelled `preview`  (andrelair-platform/platform-demo)
+ PR labelled `preview`  (KanmegneTabouguie/platform-demo)
         │
         ▼  .github/workflows/preview.yml  (deploy-preview job)
    build pr-<n>-<sha> image  ──►  Harbor (dev registry)

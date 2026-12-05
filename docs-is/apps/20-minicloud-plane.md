@@ -65,7 +65,7 @@ Understanding this taxonomy clarifies the architectural choice:
 
 ---
 
-## Repository — `andrelair-platform/minicloud-plane`
+## Repository — `KanmegneTabouguie/minicloud-plane`
 
 ```
 minicloud-plane/
@@ -411,5 +411,5 @@ kubectl annotate externalsecret minicloud-plane-secrets \
   -n minicloud-plane-dev force-sync=$(date +%s) --overwrite
 
 # CI status
-gh run list --repo andrelair-platform/minicloud-plane --limit 5
+gh run list --repo KanmegneTabouguie/minicloud-plane --limit 5
 ```

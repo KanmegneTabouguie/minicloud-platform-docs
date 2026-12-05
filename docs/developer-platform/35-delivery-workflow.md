@@ -170,7 +170,7 @@ own `templates/`:
 
 ```
 services/<svc>/helm/
-  Chart.yaml        # dependencies: [minicloud-app-deployment @ X.Y.Z, oci://ghcr.io/andrelair-platform]
+  Chart.yaml        # dependencies: [minicloud-app-deployment @ X.Y.Z, oci://ghcr.io/KanmegneTabouguie]
   Chart.lock        # committed — ArgoCD runs `helm dependency build` to fetch the library
   values.yaml       # common: the "minicloud-app-deployment:" subchart block + wrapper-local keys
   values-dev.yaml   # dev overlay  (image.tag, hosts, replicas)        ← Kargo yaml-updates this

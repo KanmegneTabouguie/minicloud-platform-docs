@@ -136,7 +136,7 @@ The commit message IS the audit record. Reference the upstream changelog URL so 
 
 ## Layer 3 — Renovate Bot (Automated Upgrade PRs)
 
-Renovate Bot runs on `KanmegneTabouguie/minicloud-gitops` via the [Mend Renovate GitHub App](https://developer.mend.io/github/andrelair-platform).
+Renovate Bot runs on `KanmegneTabouguie/minicloud-gitops` via the [Mend Renovate GitHub App](https://developer.mend.io/github/KanmegneTabouguie).
 
 It scans the repository weekly (weekends) and opens pull requests when upstream releases a new version of any tracked chart or image. Each PR includes the upstream changelog — making the upgrade motivation visible without any manual research.
 
@@ -224,7 +224,7 @@ helm search repo <chart> --versions | head -5
 
 Go to the Dependency Dashboard issue in GitHub and check the box next to any package — Renovate opens a PR immediately regardless of schedule.
 
-Or trigger a full scan at: `https://developer.mend.io/github/andrelair-platform`
+Or trigger a full scan at: `https://developer.mend.io/github/KanmegneTabouguie`
 
 ### Add digest pinning to a new chart
 

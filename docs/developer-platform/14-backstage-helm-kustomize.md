@@ -53,7 +53,7 @@ metadata:
   annotations:
     backstage.io/kubernetes-id: platform-demo   # matches pod label
     argocd/app-name: platform-demo              # ArgoCD app name
-    github.com/project-slug: andrelair-platform/platform-demo
+    github.com/project-slug: KanmegneTabouguie/platform-demo
 ```
 
 **2. The pod label is set in the Kustomize base.**
@@ -148,7 +148,7 @@ metadata:
 spec:
   type: service
   lifecycle: production
-  owner: andrelair-platform
+  owner: KanmegneTabouguie
   system: minicloud-platform
 ```
 

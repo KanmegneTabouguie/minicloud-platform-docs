@@ -132,7 +132,7 @@ Work through each phase in order. Each checkbox is a discrete, verifiable step.
 
 ### Phase 2 — Modelfile Engineering (1–2 hours)
 
-- [ ] Create `ollama_server/Modelfile` in a new git repo (fork `andrelair-platform/hackathon_ynov` as template or create fresh).
+- [ ] Create `ollama_server/Modelfile` in a new git repo (fork `KanmegneTabouguie/hackathon_ynov` as template or create fresh).
 - [ ] Build the XML-structured system prompt using the 5-section template below.
 - [ ] Set inference parameters: `temperature 0.1`, `top_p 0.9`, `num_predict 1024`, `repeat_penalty 1.1` — adjust only after eval results show a need.
 - [ ] Test the Modelfile locally via port-forward before writing evals.

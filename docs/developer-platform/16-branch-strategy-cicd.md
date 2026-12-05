@@ -15,7 +15,7 @@ Kargo — see [Kargo — Multi-Stage Promotion](./34-kargo-promotion.md). (Kusto
 2026-09-24 — the repo is Helm-only.)
 :::
 
-All ~26 repositories in `andrelair-platform` follow one **trunk-based** standard: a long-lived `main`,
+All ~26 repositories in `KanmegneTabouguie` follow one **trunk-based** standard: a long-lived `main`,
 short-lived feature branches, and **no branch-per-environment**. Environments are *deploy targets*
 (namespaces/overlays), not git branches.
 
@@ -158,9 +158,9 @@ feature branch ──PR──► main  (signed, PR-gated)
 ```bash
 # 1. Create the repo, push initial code to main.
 # 2. Enable auto-delete of merged branches:
-gh api -X PATCH repos/andrelair-platform/<REPO> -F delete_branch_on_merge=true
+gh api -X PATCH repos/KanmegneTabouguie/<REPO> -F delete_branch_on_merge=true
 # 3. Apply the main-protection ruleset (signed commits + PR + no force-push):
-gh api repos/andrelair-platform/<REPO>/rulesets -X POST --input /tmp/main-ruleset.json
+gh api repos/KanmegneTabouguie/<REPO>/rulesets -X POST --input /tmp/main-ruleset.json
 # 4. CI trigger = main only:
 #      on: { push: { branches: [main] }, pull_request: { branches: [main] } }
 # 5. If the service warrants Kargo (build it + dev AND prod + env-agnostic + immutable prod tag),

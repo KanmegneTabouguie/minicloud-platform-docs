@@ -199,7 +199,7 @@ All security events land in Langfuse. Filter by `event.name` to see any threat c
 | Enumeration detection + response abstraction + Qdrant LUKS | #48 | Planned |
 | Identifier stripping + neutral error message + GDPR Art. 15 routing | #49 | Planned |
 
-All issues are tracked in [andrelair-platform/platform-backlog](https://github.com/andrelair-platform/platform-backlog/issues).
+All issues are tracked in [KanmegneTabouguie/platform-backlog](https://github.com/KanmegneTabouguie/platform-backlog/issues).
 
 ---
 

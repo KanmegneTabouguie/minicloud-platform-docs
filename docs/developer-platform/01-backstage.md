@@ -54,7 +54,7 @@ architecture without burning a weekend on plugins nobody will use.
 
 After this phase: `https://backstage.10.0.0.200.nip.io` shows a
 **Software Catalog** with 1 System (`minicloud-platform`) and 5
-Components (one per repo in `andrelair-platform`).
+Components (one per repo in `KanmegneTabouguie`).
 
 ---
 
@@ -279,7 +279,7 @@ backstage:
       title: minicloud platform
       baseUrl: https://backstage.10.0.0.200.nip.io
     organization:
-      name: andrelair-platform
+      name: KanmegneTabouguie
     backend:
       baseUrl: https://backstage.10.0.0.200.nip.io
       listen: { port: 7007 }
@@ -321,7 +321,7 @@ backstage:
         - type: url
           target: https://raw.githubusercontent.com/KanmegneTabouguie/minicloud-gitops/main/catalog-info.yaml
         - type: url
-          target: https://raw.githubusercontent.com/andrelair-platform/platform-demo/main/catalog-info.yaml
+          target: https://raw.githubusercontent.com/KanmegneTabouguie/platform-demo/main/catalog-info.yaml
 
   extraEnvVars:
     - name: POSTGRES_HOST
@@ -454,7 +454,7 @@ metadata:
   description: 3-node bare-metal Kubernetes platform on ThinkPads
   tags: [homelab, bare-metal, portfolio]
 spec:
-  owner: andrelair-platform
+  owner: KanmegneTabouguie
 ---
 apiVersion: backstage.io/v1alpha1
 kind: Component
@@ -470,7 +470,7 @@ metadata:
 spec:
   type: documentation
   lifecycle: production
-  owner: andrelair-platform
+  owner: KanmegneTabouguie
   system: minicloud-platform
 ```
 
@@ -483,8 +483,8 @@ metadata:
   name: platform-demo
   description: Phase 13 — tiny Go HTTP service end-to-end CI/CD demo
   annotations:
-    backstage.io/source-location: url:https://github.com/andrelair-platform/platform-demo
-    github.com/project-slug: andrelair-platform/platform-demo
+    backstage.io/source-location: url:https://github.com/KanmegneTabouguie/platform-demo
+    github.com/project-slug: KanmegneTabouguie/platform-demo
     argocd/app-name: platform-demo
     prometheus.io/rule: http_request_duration_seconds_count{namespace="gitops-demo"}
     grafana/dashboard-selector: namespace=gitops-demo
@@ -495,7 +495,7 @@ metadata:
 spec:
   type: service
   lifecycle: production
-  owner: andrelair-platform
+  owner: KanmegneTabouguie
   system: minicloud-platform
 ```
 
@@ -727,13 +727,13 @@ Add to `minicloud-gitops/catalog-info.yaml`:
 apiVersion: backstage.io/v1alpha1
 kind: Group
 metadata:
-  name: andrelair-platform
+  name: KanmegneTabouguie
   annotations:
     backstage.io/source-location: url:https://github.com/KanmegneTabouguie/minicloud-gitops
 spec:
   type: team
   profile:
-    displayName: andrelair-platform
+    displayName: KanmegneTabouguie
   children: []
 ---
 apiVersion: backstage.io/v1alpha1
@@ -747,7 +747,7 @@ spec:
     displayName: AndreLair
     email: kanmegnea@gmail.com
   memberOf:
-    - andrelair-platform
+    - KanmegneTabouguie
 ```
 
 Also add `User` and `Group` to `catalog.rules.allow` in the Helm values — without this, these kinds are silently rejected even if the entity is present in the source file.
@@ -820,7 +820,7 @@ kubectl exec -n backstage backstage-postgresql-0 -- bash -c \
 
 The token issuance was also confirmed in the backend logs:
 ```json
-{"message":"Issuing token for user:default/kanmegnea, with entities user:default/kanmegnea,group:default/andrelair-platform","plugin":"auth"}
+{"message":"Issuing token for user:default/kanmegnea, with entities user:default/kanmegnea,group:default/KanmegneTabouguie","plugin":"auth"}
 ```
 
 ---

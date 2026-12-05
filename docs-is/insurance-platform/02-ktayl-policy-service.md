@@ -56,8 +56,8 @@ All monetary values (insured amount, deductible, premium amount) are stored as *
 ## Links
 
 - [Service documentation](https://kanmegnetabouguie.github.io/ktayl-policy-service/)
-- [GitHub repository](https://github.com/andrelair-platform/ktayl-policy-service)
-- [Platform backlog #203](https://github.com/andrelair-platform/platform-backlog/issues/203)
+- [GitHub repository](https://github.com/KanmegneTabouguie/ktayl-policy-service)
+- [Platform backlog #203](https://github.com/KanmegneTabouguie/platform-backlog/issues/203)
 
 ## Related
 

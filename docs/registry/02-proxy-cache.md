@@ -54,13 +54,13 @@ A natural first reaction looking at the architecture: *"I already use GitHub for
 ### The full data-flow (where each tool plugs in)
 
 ```text
-Developer pushes code   ──► GitHub  (andrelair-platform/platform-demo)
+Developer pushes code   ──► GitHub  (KanmegneTabouguie/platform-demo)
                               │
                               ▼  (GitHub Actions builds image)
                        docker build .
                               │
                               ▼  (docker push)
-                       ghcr.io/andrelair-platform/platform-demo:<sha>
+                       ghcr.io/KanmegneTabouguie/platform-demo:<sha>
                               │
                               ▼  (gitops bump commits new SHA)
                        KanmegneTabouguie/minicloud-gitops
@@ -290,7 +290,7 @@ After Phase 16, platform-demo's CI pipeline writes the **Harbor URL**
 Harbor's `ghcr` proxy cache; the `ghcr-pull` imagePullSecret in the
 `gitops-demo` namespace was deleted.
 
-### CI workflow change (`andrelair-platform/platform-demo/.github/workflows/ci.yml`):
+### CI workflow change (`KanmegneTabouguie/platform-demo/.github/workflows/ci.yml`):
 
 ```yaml
 bump-gitops:
@@ -305,8 +305,8 @@ bump-gitops:
 ```diff
        containers:
          - name: platform-demo
--          image: ghcr.io/andrelair-platform/platform-demo:c2dd9cd
-+          image: harbor.10.0.0.200.nip.io/ghcr/andrelair-platform/platform-demo:c2dd9cd
+-          image: ghcr.io/KanmegneTabouguie/platform-demo:c2dd9cd
++          image: harbor.10.0.0.200.nip.io/ghcr/KanmegneTabouguie/platform-demo:c2dd9cd
 -      imagePullSecrets:
 -        - name: ghcr-pull
 ```
@@ -319,7 +319,7 @@ kubectl delete secret ghcr-pull -n gitops-demo
 
 After the next CI run (or the immediate ArgoCD sync from the manifest
 change), pods pull from Harbor. Verified end-to-end with the new SHA
-landing in `harbor.../ghcr/andrelair-platform/platform-demo` repository
+landing in `harbor.../ghcr/KanmegneTabouguie/platform-demo` repository
 inside Harbor's UI.
 
 ---
@@ -373,7 +373,7 @@ The "Done When" checklist above describes the install. This section is the **ope
 for proj in docker-hub ghcr quay k8s-registry; do
   case "$proj" in
     docker-hub)   IMG="library/alpine:3.20" ;;
-    ghcr)         IMG="andrelair-platform/platform-demo:latest" ;;
+    ghcr)         IMG="KanmegneTabouguie/platform-demo:latest" ;;
     quay)         IMG="jetstack/cert-manager-controller:v1.20.2" ;;
     k8s-registry) IMG="pause:3.10" ;;
   esac

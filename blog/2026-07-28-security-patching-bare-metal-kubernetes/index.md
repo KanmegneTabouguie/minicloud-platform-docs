@@ -175,10 +175,10 @@ The global config lists all seven repos:
     "KanmegneTabouguie/minicloud-gitops",
     "KanmegneTabouguie/minicloud-backstage",
     "KanmegneTabouguie/minicloud-open-webui",
-    "andrelair-platform/minicloud-onlyoffice",
-    "andrelair-platform/minicloud-plane",
-    "andrelair-platform/platform-demo",
-    "andrelair-platform/ktayl-solution-web"
+    "KanmegneTabouguie/minicloud-onlyoffice",
+    "KanmegneTabouguie/minicloud-plane",
+    "KanmegneTabouguie/platform-demo",
+    "KanmegneTabouguie/ktayl-solution-web"
   ],
   "onboarding": false,
   "requireConfig": "optional"

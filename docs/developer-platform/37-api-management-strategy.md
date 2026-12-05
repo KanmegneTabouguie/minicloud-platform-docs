@@ -25,7 +25,7 @@ This page is a **pointer** (map, not library). The authoritative decision, the a
 switch-trigger checklist live in the ADR:
 
 > **ADR-0001 — API Management Strategy**
-> [`ktayl-integration/docs/architecture/adr/ADR-0001-api-management-strategy.md`](https://github.com/andrelair-platform/ktayl-integration/blob/main/docs/architecture/adr/ADR-0001-api-management-strategy.md)
+> [`ktayl-integration/docs/architecture/adr/ADR-0001-api-management-strategy.md`](https://github.com/KanmegneTabouguie/ktayl-integration/blob/main/docs/architecture/adr/ADR-0001-api-management-strategy.md)
 > (the founding ADR of the Integration domain, board **#25 / INT-01**, which owns the gateway *build*).
 
 ## The decision in one line
